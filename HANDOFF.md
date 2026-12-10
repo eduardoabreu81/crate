@@ -84,8 +84,11 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
   modelo fixado: nome, uma frase, links, GIF, limitações; tag Utility; uma thread por extensão,
   novidades vão como resposta) e no Reddit, em r/ableton e r/abletonlive. Textos no kit:
   https://claude.ai/artifact/AuCzvXH7NtAcsMaTRJtb5M
-- **Próximos:** PR na `mattpetters/awesome-ableton-extensions` (precisa do link do post do Discord);
-  a partir de 16 dez, post semanal com quem mais subiu; medir downloads da release por ~2 semanas.
+- **PR aberto (10 dez):** https://github.com/mattpetters/awesome-ableton-extensions/pull/1 (fork
+  `eduardoabreu81/awesome-ableton-extensions`, branch `add-crate`). A thread do Discord é
+  https://discord.com/channels/1019528834317553664/1580679030867361893. O `gh` local não abre PR em
+  repositório alheio (token fine-grained): o PR foi aberto pelo site.
+- **Próximos:** a partir de 16 dez, post semanal com quem mais subiu; medir downloads da release por ~2 semanas.
   O selo "No. N no Crate" para autores fica para quando o Crate tiver downloads próprios
   (decisão do usuário).
 - Para refazer o GIF: marcar a versão do BBenCut instalado como 0.9.0, abrir o Crate (*Update*),
