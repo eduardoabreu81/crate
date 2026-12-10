@@ -63,9 +63,9 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
    (responde "rate limited" até desistir). Agora a falha vira um aviso e o site sai com o último
    catálogo commitado, mas o catálogo não se atualiza sozinho até existir o secret **`CRATE_TOKEN`**
    (token pessoal; para repositórios públicos basta um fine-grained sem permissões extras).
-   Falta também a primeira **release** com `crate-helper.exe` e `Crate-0.1.0.ablx`: o site e a
-   extensão mandam baixar o Helper em *releases/latest*.
-4. **Empacotar a extensão** para distribuir: `cd extension && npm run package` → `.ablx`.
+   **Release v0.1.0** publicada em 10 dez com `Crate-0.1.0.ablx` e `crate-helper.exe`;
+   *releases/latest* leva a ela (é para onde o site e a extensão mandam baixar o Helper).
+4. ~~Empacotar a extensão~~ feito (`cd extension && npm run package` → `.ablx`, anexado à release).
 5. **Fechamento do design:** revisão final independente e `DESIGN.md` (pendentes no processo do impeccable).
 6. **macOS:** pasta de extensões e helper ainda só para Windows.
 7. `.exe` sem assinatura digital: o Windows mostra aviso de editor desconhecido.
