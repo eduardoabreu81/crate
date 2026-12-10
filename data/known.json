@@ -71,6 +71,9 @@
  "SamKuler/live-smith": [
   "package.json"
  ],
+ "SurrealMachines/song-sections": [
+  "package.json"
+ ],
  "Verbalize-public/qa-ableton-extension-sdk": [
   "examples/starter-extension/package.json"
  ],
