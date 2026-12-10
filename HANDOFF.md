@@ -56,10 +56,13 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
    `%LOCALAPPDATA%\Ableton\Extensions\ben-casey.bbencut` (+ backup em `%LOCALAPPDATA%\Crate\backups`).
    Ficar ou remover pelo *Uninstall* do Live. Também há `eduardo-abreu.kit-forge` e o teste
    `manual-test.kit-forge-copy` (pode remover este).
-3. **Publicar:** o repositório `eduardoabreu81/crate` ainda não existe (nada foi commitado nem enviado).
-   O site, a extensão e o helper já apontam para ele (catálogo remoto e download do helper em
-   *releases/latest*). Depois: ativar GitHub Pages e conferir se o token do Actions faz busca de código;
-   se não fizer, criar o secret `CRATE_TOKEN` com um token pessoal.
+3. **Publicar:** repositório público `eduardoabreu81/crate` criado em 10 dez, primeiro commit enviado
+   (`main`). O workflow do push passou do `npm ci` e do build e falhou em `configure-pages`: o GitHub
+   Pages ainda não está ativado. Falta: ativar o Pages com origem *GitHub Actions*, rodar o workflow
+   (`workflow_dispatch`, que também faz o crawl) e ver se o token do Actions faz busca de código; se
+   não fizer, criar o secret `CRATE_TOKEN`. Também falta a primeira **release** com
+   `crate-helper.exe` e `Crate-0.1.0.ablx`: o site e a extensão mandam baixar o Helper em
+   *releases/latest*.
 4. **Empacotar a extensão** para distribuir: `cd extension && npm run package` → `.ablx`.
 5. **Fechamento do design:** revisão final independente e `DESIGN.md` (pendentes no processo do impeccable).
 6. **macOS:** pasta de extensões e helper ainda só para Windows.
