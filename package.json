@@ -1,0 +1,19 @@
+{
+  "name": "crate",
+  "private": true,
+  "type": "module",
+  "description": "Unofficial, automatically maintained index of Ableton Live extensions",
+  "scripts": {
+    "crawl": "tsx scripts/crawl.ts",
+    "build": "tsx scripts/build.ts",
+    "dev": "tsx scripts/build.ts --watch"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/archivo": "^5.3.1",
+    "@types/node": "^24.0.0",
+    "esbuild": "0.28.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.3"
+  }
+}

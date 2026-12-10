@@ -1,0 +1,4420 @@
+{
+ "generatedAt": "2026-12-09T04:05:34.507Z",
+ "sources": {
+  "github": 89,
+  "seeds": 15
+ },
+ "trendSince": null,
+ "extensions": [
+  {
+   "id": "gh:bencodec/BBenCut",
+   "name": "BBenCut",
+   "author": "Ben Casey",
+   "description": "An Ableton Live extension that applies BBCut breakbeat cutting algorithms to AudioClips in the Live's Arrangement View.",
+   "source": "github",
+   "getUrl": "https://github.com/bencodec/BBenCut/releases/download/1.0.0/BBenCut-1.0.0.ablx",
+   "url": "https://github.com/bencodec/BBenCut",
+   "repo": "bencodec/BBenCut",
+   "stars": 93,
+   "downloads": 4365,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio"
+   ],
+   "updatedAt": "2026-06-07T21:41:40Z",
+   "createdAt": "2026-05-26T16:46:58Z",
+   "latestVersion": "1.0.0",
+   "assets": [
+    {
+     "name": "BBenCut-1.0.0.ablx",
+     "url": "https://github.com/bencodec/BBenCut/releases/download/1.0.0/BBenCut-1.0.0.ablx",
+     "size": 4053893,
+     "downloads": 4365,
+     "tag": "1.0.0",
+     "publishedAt": "2026-05-26T17:23:00Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/bencodec/BBenCut",
+   "topics": [
+    "ableton",
+    "ableton-extensions"
+   ]
+  },
+  {
+   "id": "gh:olilarkin/paulstretch-for-live",
+   "name": "Paulstretch",
+   "author": "Oli Larkin",
+   "description": "Ableton Live Extension embedding Paulstretch",
+   "source": "github",
+   "getUrl": "https://github.com/olilarkin/paulstretch-for-live/releases/download/v1.1.0-rc.2/Paulstretch-1.1.0.ablx",
+   "url": "https://github.com/olilarkin/paulstretch-for-live",
+   "repo": "olilarkin/paulstretch-for-live",
+   "stars": 111,
+   "downloads": 3557,
+   "license": "GPL-2.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio"
+   ],
+   "updatedAt": "2026-07-02T12:00:23Z",
+   "createdAt": "2026-04-20T12:52:58Z",
+   "latestVersion": "v1.1.0-rc.2",
+   "assets": [
+    {
+     "name": "Paulstretch-1.1.0.ablx",
+     "url": "https://github.com/olilarkin/paulstretch-for-live/releases/download/v1.1.0-rc.2/Paulstretch-1.1.0.ablx",
+     "size": 661358,
+     "downloads": 592,
+     "tag": "v1.1.0-rc.2",
+     "publishedAt": "2026-07-02T12:00:47Z"
+    },
+    {
+     "name": "Paulstretch-1.1.0.ablx",
+     "url": "https://github.com/olilarkin/paulstretch-for-live/releases/download/v1.1.0-rc.1/Paulstretch-1.1.0.ablx",
+     "size": 620727,
+     "downloads": 210,
+     "tag": "v1.1.0-rc.1",
+     "publishedAt": "2026-06-07T18:39:41Z"
+    },
+    {
+     "name": "Paulstretch-1.0.0.ablx",
+     "url": "https://github.com/olilarkin/paulstretch-for-live/releases/download/v1.0.0/Paulstretch-1.0.0.ablx",
+     "size": 615295,
+     "downloads": 2755,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-01T23:02:23Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/olilarkin/paulstretch-for-live",
+   "topics": [
+    "ableton",
+    "extreme",
+    "timestretch",
+    "wasm"
+   ]
+  },
+  {
+   "id": "gh:Austin-Imbastari/yoink",
+   "name": "YT Ableton",
+   "author": "gudimbz",
+   "description": "Paste a YouTube link, trim it on a waveform, drop the sample into Ableton Live. Built on the Ableton Extensions SDK with a Y2K/Windows-2000 aesthetic.",
+   "source": "github",
+   "getUrl": "https://github.com/Austin-Imbastari/yoink/releases/download/v1.4.0/yt-ableton-1.4.0.ablx",
+   "url": "https://github.com/Austin-Imbastari/yoink",
+   "repo": "Austin-Imbastari/yoink",
+   "stars": 22,
+   "downloads": 1451,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Integration"
+   ],
+   "updatedAt": "2026-09-14T08:54:14Z",
+   "createdAt": "2026-06-08T11:53:45Z",
+   "latestVersion": "v1.4.0",
+   "assets": [
+    {
+     "name": "yt-ableton-1.4.0.ablx",
+     "url": "https://github.com/Austin-Imbastari/yoink/releases/download/v1.4.0/yt-ableton-1.4.0.ablx",
+     "size": 20366,
+     "downloads": 456,
+     "tag": "v1.4.0",
+     "publishedAt": "2026-09-14T08:50:23Z"
+    },
+    {
+     "name": "yt-ableton-1.3.5.ablx",
+     "url": "https://github.com/Austin-Imbastari/yoink/releases/download/v1.3.5/yt-ableton-1.3.5.ablx",
+     "size": 14869,
+     "downloads": 507,
+     "tag": "v1.3.5",
+     "publishedAt": "2026-06-21T18:50:08Z"
+    },
+    {
+     "name": "yt-ableton-1.3.4.ablx",
+     "url": "https://github.com/Austin-Imbastari/yoink/releases/download/v1.3.4/yt-ableton-1.3.4.ablx",
+     "size": 14856,
+     "downloads": 342,
+     "tag": "v1.3.4",
+     "publishedAt": "2026-06-10T11:32:15Z"
+    },
+    {
+     "name": "yt-ableton-1.3.3.ablx",
+     "url": "https://github.com/Austin-Imbastari/yoink/releases/download/v1.3.3/yt-ableton-1.3.3.ablx",
+     "size": 15043,
+     "downloads": 2,
+     "tag": "v1.3.3",
+     "publishedAt": "2026-06-10T11:17:28Z"
+    },
+    {
+     "name": "yt-ableton-1.3.2.ablx",
+     "url": "https://github.com/Austin-Imbastari/yoink/releases/download/v1.3.2/yt-ableton-1.3.2.ablx",
+     "size": 14858,
+     "downloads": 3,
+     "tag": "v1.3.2",
+     "publishedAt": "2026-06-10T11:03:27Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/Austin-Imbastari/yoink"
+  },
+  {
+   "id": "gh:federico-pepe/ableton-live-extensions",
+   "name": "Ableton Live Extensions",
+   "author": "Federico",
+   "description": "Ableton Extensions are a new way to enhance Live's capabilities with powerful tools that can speed up your workflow by automating repetitive tasks, sparkle or scramble new ideas and even more.  This repository is a collection of some of the extensions I've developed for you to try out, explore and edit.",
+   "source": "github",
+   "getUrl": "https://github.com/federico-pepe/ableton-live-extensions/releases/download/spotify-basic-pitch/Basic-Pitch-1.0.3.ablx",
+   "url": "https://github.com/federico-pepe/ableton-live-extensions",
+   "repo": "federico-pepe/ableton-live-extensions",
+   "stars": 170,
+   "downloads": 1368,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-28T16:25:11Z",
+   "createdAt": "2026-05-27T09:46:09Z",
+   "latestVersion": "spotify-basic-pitch",
+   "assets": [
+    {
+     "name": "Basic-Pitch-1.0.3.ablx",
+     "url": "https://github.com/federico-pepe/ableton-live-extensions/releases/download/spotify-basic-pitch/Basic-Pitch-1.0.3.ablx",
+     "size": 4422579,
+     "downloads": 933,
+     "tag": "spotify-basic-pitch",
+     "publishedAt": "2026-06-28T10:23:50Z"
+    },
+    {
+     "name": "Freesound-Sampler-1.1.3.ablx",
+     "url": "https://github.com/federico-pepe/ableton-live-extensions/releases/download/freesound-sampler/Freesound-Sampler-1.1.3.ablx",
+     "size": 24517,
+     "downloads": 435,
+     "tag": "freesound-sampler",
+     "publishedAt": "2026-06-15T21:05:18Z"
+    }
+   ],
+   "collection": [
+    "Doom",
+    "Snake",
+    "bird-game",
+    "Transpose Clips",
+    "ChromaFlux",
+    "Track Creator",
+    "Duplicate Track",
+    "Freesound Sampler",
+    "Arrangement Helper",
+    "Basic Pitch",
+    "Chord Voicing Helper",
+    "Chord Progression Helper"
+   ],
+   "pkgPaths": [
+    "extensions/doom/package.json",
+    "extensions/snake/package.json",
+    "extensions/bird-game/package.json",
+    "extensions/transposer/package.json",
+    "extensions/chroma-flux/package.json",
+    "extensions/track-creator/package.json",
+    "extensions/duplicate-track/package.json",
+    "extensions/freesound-sampler/package.json",
+    "extensions/arrangement-helper/package.json",
+    "extensions/spotify-basic-pitch/package.json",
+    "extensions/chord-voicings-helper/package.json",
+    "extensions/chord-progression-helper/package.json",
+    "extensions/session-arrangement-bridge/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/federico-pepe/ableton-live-extensions",
+   "topics": [
+    "ableton",
+    "ableton-extensions"
+   ]
+  },
+  {
+   "id": "gh:CarsonKompon/ableton-audio-separator",
+   "name": "Audio Separator",
+   "author": "Carson Kompon",
+   "description": "Ableton stem-splitting extension",
+   "source": "github",
+   "getUrl": "https://github.com/CarsonKompon/ableton-audio-separator/releases/download/v1.2.0/Audio-Separator-1.2.0.ablx",
+   "url": "https://github.com/CarsonKompon/ableton-audio-separator",
+   "repo": "CarsonKompon/ableton-audio-separator",
+   "stars": 21,
+   "downloads": 1114,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio"
+   ],
+   "updatedAt": "2026-06-09T20:47:15Z",
+   "createdAt": "2026-06-03T20:17:12Z",
+   "latestVersion": "v1.2.0",
+   "assets": [
+    {
+     "name": "Audio-Separator-1.2.0.ablx",
+     "url": "https://github.com/CarsonKompon/ableton-audio-separator/releases/download/v1.2.0/Audio-Separator-1.2.0.ablx",
+     "size": 15537,
+     "downloads": 767,
+     "tag": "v1.2.0",
+     "publishedAt": "2026-06-09T20:47:15Z"
+    },
+    {
+     "name": "Audio-Separator-1.1.2.ablx",
+     "url": "https://github.com/CarsonKompon/ableton-audio-separator/releases/download/v1.1.2/Audio-Separator-1.1.2.ablx",
+     "size": 11020,
+     "downloads": 159,
+     "tag": "v1.1.2",
+     "publishedAt": "2026-06-05T13:10:00Z"
+    },
+    {
+     "name": "Audio-Separator-1.1.1.ablx",
+     "url": "https://github.com/CarsonKompon/ableton-audio-separator/releases/download/v1.1.1/Audio-Separator-1.1.1.ablx",
+     "size": 10886,
+     "downloads": 68,
+     "tag": "v1.1.1",
+     "publishedAt": "2026-06-05T02:30:52Z"
+    },
+    {
+     "name": "Audio-Separator-1.1.0.ablx",
+     "url": "https://github.com/CarsonKompon/ableton-audio-separator/releases/download/v1.1.0/Audio-Separator-1.1.0.ablx",
+     "size": 10465,
+     "downloads": 36,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-04T21:46:22Z"
+    },
+    {
+     "name": "Audio-Separator-1.0.0.ablx",
+     "url": "https://github.com/CarsonKompon/ableton-audio-separator/releases/download/release/Audio-Separator-1.0.0.ablx",
+     "size": 10137,
+     "downloads": 84,
+     "tag": "release",
+     "publishedAt": "2026-06-03T20:23:36Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/CarsonKompon/ableton-audio-separator"
+  },
+  {
+   "id": "gh:madisonrickert/ablevsep",
+   "name": "AbleVSEP",
+   "author": "Madison Rickert",
+   "description": "Separate any audio clip into stems with any of MVSEP's 100+ models, right inside Ableton Live",
+   "source": "github",
+   "getUrl": "https://github.com/madisonrickert/ablevsep/releases/download/v1.2.0/AbleVSEP-1.2.0.ablx",
+   "url": "https://github.com/madisonrickert/ablevsep",
+   "repo": "madisonrickert/ablevsep",
+   "stars": 65,
+   "downloads": 1100,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "AI"
+   ],
+   "updatedAt": "2026-07-13T18:21:20Z",
+   "createdAt": "2026-06-06T06:28:39Z",
+   "latestVersion": "v1.2.0",
+   "assets": [
+    {
+     "name": "AbleVSEP-1.2.0.ablx",
+     "url": "https://github.com/madisonrickert/ablevsep/releases/download/v1.2.0/AbleVSEP-1.2.0.ablx",
+     "size": 23774,
+     "downloads": 571,
+     "tag": "v1.2.0",
+     "publishedAt": "2026-07-13T18:21:21Z"
+    },
+    {
+     "name": "AbleVSEP-1.1.1.ablx",
+     "url": "https://github.com/madisonrickert/ablevsep/releases/download/v1.1.1/AbleVSEP-1.1.1.ablx",
+     "size": 24075,
+     "downloads": 215,
+     "tag": "v1.1.1",
+     "publishedAt": "2026-06-18T22:59:25Z"
+    },
+    {
+     "name": "AbleVSEP-1.1.0.ablx",
+     "url": "https://github.com/madisonrickert/ablevsep/releases/download/v1.1.0/AbleVSEP-1.1.0.ablx",
+     "size": 22843,
+     "downloads": 162,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-09T12:04:36Z"
+    },
+    {
+     "name": "AbleVSEP-1.0.1.ablx",
+     "url": "https://github.com/madisonrickert/ablevsep/releases/download/v1.0.1/AbleVSEP-1.0.1.ablx",
+     "size": 14160,
+     "downloads": 140,
+     "tag": "v1.0.1",
+     "publishedAt": "2026-06-06T17:02:18Z"
+    },
+    {
+     "name": "AbleVSEP-1.0.0.ablx",
+     "url": "https://github.com/madisonrickert/ablevsep/releases/download/v1.0.0/AbleVSEP-1.0.0.ablx",
+     "size": 14313,
+     "downloads": 12,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-06T06:30:29Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/madisonrickert/ablevsep",
+   "topics": [
+    "ableton",
+    "ableton-extensions",
+    "ableton-live",
+    "ai-tools",
+    "extensions-sdk",
+    "mvsep",
+    "stem-separation",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:ancientplaces/bbc-sound-effects-ableton",
+   "name": "BBC Sound Effects",
+   "author": "Lee Howard",
+   "description": "Search the BBC Sound Effects archive and drop recordings directly into Ableton Live — as audio clips or into a Simpler instrument",
+   "source": "github",
+   "getUrl": "https://github.com/ancientplaces/bbc-sound-effects-ableton/releases/download/v0.1.0/bbc-sound-effects-0.1.0.ablx",
+   "url": "https://github.com/ancientplaces/bbc-sound-effects-ableton",
+   "repo": "ancientplaces/bbc-sound-effects-ableton",
+   "stars": 12,
+   "downloads": 1039,
+   "license": "NOASSERTION",
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Integration"
+   ],
+   "updatedAt": "2026-06-30T21:31:05Z",
+   "createdAt": "2026-06-03T10:58:22Z",
+   "latestVersion": "v0.1.0",
+   "assets": [
+    {
+     "name": "bbc-sound-effects-0.1.0.ablx",
+     "url": "https://github.com/ancientplaces/bbc-sound-effects-ableton/releases/download/v0.1.0/bbc-sound-effects-0.1.0.ablx",
+     "size": 15607,
+     "downloads": 1039,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-06-03T11:04:59Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/ancientplaces/bbc-sound-effects-ableton"
+  },
+  {
+   "id": "gh:dnvsfn/ableton-midnight-tools",
+   "name": "Midnight Tools",
+   "author": "E. T. Carter",
+   "description": "An Ableton Live 12 extension: right-click MIDI chord-rhythm transforms + a diatonic chord generator with per-chord editing, built on the official Extensions SDK.",
+   "source": "github",
+   "getUrl": "https://github.com/dnvsfn/ableton-midnight-tools/releases/download/v0.2.0/Midnight-Tools-0.2.0.ablx",
+   "url": "https://github.com/dnvsfn/ableton-midnight-tools",
+   "repo": "dnvsfn/ableton-midnight-tools",
+   "stars": 17,
+   "downloads": 889,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Generative"
+   ],
+   "updatedAt": "2026-07-09T00:01:00Z",
+   "createdAt": "2026-06-05T00:56:17Z",
+   "latestVersion": "v0.2.0",
+   "assets": [
+    {
+     "name": "Midnight-Tools-0.2.0.ablx",
+     "url": "https://github.com/dnvsfn/ableton-midnight-tools/releases/download/v0.2.0/Midnight-Tools-0.2.0.ablx",
+     "size": 25887,
+     "downloads": 511,
+     "tag": "v0.2.0",
+     "publishedAt": "2026-06-09T23:04:08Z"
+    },
+    {
+     "name": "Midnight-Tools-0.1.0.ablx",
+     "url": "https://github.com/dnvsfn/ableton-midnight-tools/releases/download/v0.1.0/Midnight-Tools-0.1.0.ablx",
+     "size": 21523,
+     "downloads": 378,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-06-08T00:22:29Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/dnvsfn/ableton-midnight-tools",
+   "topics": [
+    "ableton",
+    "ableton-extension",
+    "ableton-live",
+    "chords",
+    "midi",
+    "music-production",
+    "music-theory",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:idriss-sernn/samplebrain-live",
+   "name": "SampleBrain",
+   "author": "Sernn",
+   "description": "Concatenative synthesis extension for Ableton Live 12 — inspired by SampleBrain (Aphex Twin × Dave Griffiths)",
+   "source": "github",
+   "getUrl": "https://github.com/idriss-sernn/samplebrain-live/releases/download/v1.2.1/SampleBrain-1.2.1.ablx",
+   "url": "https://github.com/idriss-sernn/samplebrain-live",
+   "repo": "idriss-sernn/samplebrain-live",
+   "stars": 15,
+   "downloads": 736,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio"
+   ],
+   "updatedAt": "2026-06-15T22:10:17Z",
+   "createdAt": "2026-06-04T21:33:01Z",
+   "latestVersion": "v1.2.1",
+   "assets": [
+    {
+     "name": "SampleBrain-1.2.1.ablx",
+     "url": "https://github.com/idriss-sernn/samplebrain-live/releases/download/v1.2.1/SampleBrain-1.2.1.ablx",
+     "size": 53855,
+     "downloads": 451,
+     "tag": "v1.2.1",
+     "publishedAt": "2026-06-15T18:49:31Z"
+    },
+    {
+     "name": "SampleBrain-1.2.0.ablx",
+     "url": "https://github.com/idriss-sernn/samplebrain-live/releases/download/v1.2.0/SampleBrain-1.2.0.ablx",
+     "size": 53392,
+     "downloads": 76,
+     "tag": "v1.2.0",
+     "publishedAt": "2026-06-10T08:38:17Z"
+    },
+    {
+     "name": "SampleBrain-1.1.1.ablx",
+     "url": "https://github.com/idriss-sernn/samplebrain-live/releases/download/v1.1.1/SampleBrain-1.1.1.ablx",
+     "size": 44541,
+     "downloads": 34,
+     "tag": "v1.1.1",
+     "publishedAt": "2026-06-08T23:40:59Z"
+    },
+    {
+     "name": "SampleBrain-1.1.0.ablx",
+     "url": "https://github.com/idriss-sernn/samplebrain-live/releases/download/v1.1.0/SampleBrain-1.1.0.ablx",
+     "size": 43520,
+     "downloads": 72,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-05T23:35:12Z"
+    },
+    {
+     "name": "SampleBrain-1.0.0.ablx",
+     "url": "https://github.com/idriss-sernn/samplebrain-live/releases/download/v1.0.0/SampleBrain-1.0.0.ablx",
+     "size": 38128,
+     "downloads": 103,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-04T22:05:19Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/idriss-sernn/samplebrain-live"
+  },
+  {
+   "id": "gh:itscloverdale/ableton-device-manager",
+   "name": "Device Manager",
+   "author": "Alex Walsh",
+   "description": "Manage and bulk disable, enable, or delete every instance of any device across your entire Ableton Live project from a single searchable dialog.",
+   "source": "github",
+   "getUrl": "https://github.com/itscloverdale/ableton-device-manager/releases/download/v1.0.0/Device-Manager-1.0.0.ablx",
+   "url": "https://github.com/itscloverdale/ableton-device-manager",
+   "repo": "itscloverdale/ableton-device-manager",
+   "stars": 14,
+   "downloads": 735,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-04T01:40:09Z",
+   "createdAt": "2026-06-03T23:31:42Z",
+   "latestVersion": "v1.0.0",
+   "assets": [
+    {
+     "name": "Device-Manager-1.0.0.ablx",
+     "url": "https://github.com/itscloverdale/ableton-device-manager/releases/download/v1.0.0/Device-Manager-1.0.0.ablx",
+     "size": 7995,
+     "downloads": 735,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-04T01:05:30Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/itscloverdale/ableton-device-manager"
+  },
+  {
+   "id": "gh:robclouth/noise-canvas",
+   "name": "Noise Canvas",
+   "author": "robclouth",
+   "description": "Noise Canvas is a sound design tool in which you paint sounds or effects directly into a spectrogram. Kind of like Photoshop but for sound. Free download for Mac, Windows and Linux.",
+   "source": "github",
+   "getUrl": "https://github.com/robclouth/noise-canvas/releases/download/v1.0.3/noise-canvas.ablx",
+   "url": "https://github.com/robclouth/noise-canvas",
+   "repo": "robclouth/noise-canvas",
+   "stars": 330,
+   "downloads": 725,
+   "license": "AGPL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio"
+   ],
+   "updatedAt": "2026-10-23T10:15:46Z",
+   "createdAt": "2025-09-24T01:13:03Z",
+   "latestVersion": "v1.0.3",
+   "assets": [
+    {
+     "name": "noise-canvas.ablx",
+     "url": "https://github.com/robclouth/noise-canvas/releases/download/v1.0.3/noise-canvas.ablx",
+     "size": 37622081,
+     "downloads": 647,
+     "tag": "v1.0.3",
+     "publishedAt": "2026-08-24T10:20:48Z"
+    },
+    {
+     "name": "noise-canvas.ablx",
+     "url": "https://github.com/robclouth/noise-canvas/releases/download/v1.0.2/noise-canvas.ablx",
+     "size": 37609359,
+     "downloads": 44,
+     "tag": "v1.0.2",
+     "publishedAt": "2026-08-21T18:25:21Z"
+    },
+    {
+     "name": "noise-canvas.ablx",
+     "url": "https://github.com/robclouth/noise-canvas/releases/download/v1.0.1/noise-canvas.ablx",
+     "size": 37609122,
+     "downloads": 3,
+     "tag": "v1.0.1",
+     "publishedAt": "2026-08-21T18:21:08Z"
+    },
+    {
+     "name": "noise-canvas.ablx",
+     "url": "https://github.com/robclouth/noise-canvas/releases/download/v1.0.0/noise-canvas.ablx",
+     "size": 37609104,
+     "downloads": 31,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-08-21T17:28:11Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/robclouth/noise-canvas",
+   "topics": [
+    "ableton-live",
+    "audio",
+    "audio-editor",
+    "constant-q-transform",
+    "dsp",
+    "electron",
+    "glsl",
+    "music-production",
+    "resynthesis",
+    "sound-design",
+    "spectral-processing",
+    "spectrogram",
+    "typescript",
+    "webgl"
+   ]
+  },
+  {
+   "id": "gh:hueypeard/akstretch",
+   "name": "AKStretch",
+   "author": "AKStretch",
+   "description": "Ableton Live extension — cyclic OLA time stretch",
+   "source": "github",
+   "getUrl": "https://github.com/hueypeard/akstretch/releases/download/v1.0.0/AKStretch-1.0.0.ablx",
+   "url": "https://github.com/hueypeard/akstretch",
+   "repo": "hueypeard/akstretch",
+   "stars": 12,
+   "downloads": 685,
+   "license": "NOASSERTION",
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio"
+   ],
+   "updatedAt": "2026-06-03T16:09:14Z",
+   "createdAt": "2026-06-03T15:04:55Z",
+   "latestVersion": "v1.0.0",
+   "assets": [
+    {
+     "name": "AKStretch-1.0.0.ablx",
+     "url": "https://github.com/hueypeard/akstretch/releases/download/v1.0.0/AKStretch-1.0.0.ablx",
+     "size": 11535,
+     "downloads": 685,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-03T15:50:51Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/hueypeard/akstretch"
+  },
+  {
+   "id": "gh:madisonrickert/ableton-sheet-music-extension",
+   "name": "Sheet Music",
+   "author": "Madison Rickert",
+   "description": "View an Ableton Live MIDI clip as sheet music, transpose it for any instrument, and export MusicXML / PDF / PNG.",
+   "source": "github",
+   "getUrl": "https://github.com/madisonrickert/ableton-sheet-music-extension/releases/download/v1.2.0/Sheet-Music-1.2.0.ablx",
+   "url": "https://github.com/madisonrickert/ableton-sheet-music-extension",
+   "repo": "madisonrickert/ableton-sheet-music-extension",
+   "stars": 47,
+   "downloads": 662,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Workflow"
+   ],
+   "updatedAt": "2026-07-13T18:21:26Z",
+   "createdAt": "2026-06-04T00:37:19Z",
+   "latestVersion": "v1.2.0",
+   "assets": [
+    {
+     "name": "Sheet-Music-1.2.0.ablx",
+     "url": "https://github.com/madisonrickert/ableton-sheet-music-extension/releases/download/v1.2.0/Sheet-Music-1.2.0.ablx",
+     "size": 603532,
+     "downloads": 370,
+     "tag": "v1.2.0",
+     "publishedAt": "2026-07-13T18:21:26Z"
+    },
+    {
+     "name": "Sheet-Music-1.1.0.ablx",
+     "url": "https://github.com/madisonrickert/ableton-sheet-music-extension/releases/download/v1.1.0/Sheet-Music-1.1.0.ablx",
+     "size": 608866,
+     "downloads": 168,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-09T08:04:32Z"
+    },
+    {
+     "name": "Sheet-Music-1.0.1.ablx",
+     "url": "https://github.com/madisonrickert/ableton-sheet-music-extension/releases/download/v1.0.1/Sheet-Music-1.0.1.ablx",
+     "size": 584436,
+     "downloads": 84,
+     "tag": "v1.0.1",
+     "publishedAt": "2026-06-04T19:59:07Z"
+    },
+    {
+     "name": "Sheet-Music-1.0.0.ablx",
+     "url": "https://github.com/madisonrickert/ableton-sheet-music-extension/releases/download/v1.0.0/Sheet-Music-1.0.0.ablx",
+     "size": 584402,
+     "downloads": 40,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-04T00:43:03Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/madisonrickert/ableton-sheet-music-extension",
+   "topics": [
+    "ableton",
+    "ableton-extensions",
+    "ableton-live",
+    "extensions-sdk",
+    "midi",
+    "music-notation",
+    "musicxml",
+    "opensheetmusicdisplay",
+    "sheet-music",
+    "transposition",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:kennethreitz/ableton-pytheory",
+   "name": "Pytheory",
+   "author": "Kenneth Reitz",
+   "description": "pytheory (Music Theory for Humans) inside Ableton Live — key/chord detection and progression generation, via Pyodide",
+   "source": "github",
+   "getUrl": "https://github.com/kennethreitz/ableton-pytheory/releases/download/v0.5.0/pytheory-0.5.0.ablx",
+   "url": "https://github.com/kennethreitz/ableton-pytheory",
+   "repo": "kennethreitz/ableton-pytheory",
+   "stars": 32,
+   "downloads": 611,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Generative"
+   ],
+   "updatedAt": "2026-11-26T18:00:39Z",
+   "createdAt": "2026-06-12T13:57:32Z",
+   "latestVersion": "v0.5.0",
+   "assets": [
+    {
+     "name": "pytheory-0.5.0.ablx",
+     "url": "https://github.com/kennethreitz/ableton-pytheory/releases/download/v0.5.0/pytheory-0.5.0.ablx",
+     "size": 23632136,
+     "downloads": 32,
+     "tag": "v0.5.0",
+     "publishedAt": "2026-11-27T07:57:00Z"
+    },
+    {
+     "name": "pytheory-0.4.2.ablx",
+     "url": "https://github.com/kennethreitz/ableton-pytheory/releases/download/v0.4.2/pytheory-0.4.2.ablx",
+     "size": 23602414,
+     "downloads": 43,
+     "tag": "v0.4.2",
+     "publishedAt": "2026-11-08T16:00:44Z"
+    },
+    {
+     "name": "pytheory-0.4.1.ablx",
+     "url": "https://github.com/kennethreitz/ableton-pytheory/releases/download/v0.4.1/pytheory-0.4.1.ablx",
+     "size": 23580956,
+     "downloads": 380,
+     "tag": "v0.4.1",
+     "publishedAt": "2026-06-17T05:34:48Z"
+    },
+    {
+     "name": "pytheory-0.4.0.ablx",
+     "url": "https://github.com/kennethreitz/ableton-pytheory/releases/download/v0.4.0/pytheory-0.4.0.ablx",
+     "size": 23580295,
+     "downloads": 1,
+     "tag": "v0.4.0",
+     "publishedAt": "2026-06-17T05:25:09Z"
+    },
+    {
+     "name": "pytheory-0.3.0.ablx",
+     "url": "https://github.com/kennethreitz/ableton-pytheory/releases/download/v0.3.0/pytheory-0.3.0.ablx",
+     "size": 23559866,
+     "downloads": 47,
+     "tag": "v0.3.0",
+     "publishedAt": "2026-06-16T05:19:23Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/kennethreitz/ableton-pytheory"
+  },
+  {
+   "id": "gh:ramonsesma/live-studio",
+   "name": "Studio",
+   "author": "DFS Holding",
+   "description": "Live Studio — modular super-extension for Ableton Live Beta: 144 modules, 414 tools, AI copilot, ⌘K command palette.",
+   "source": "github",
+   "getUrl": "https://github.com/ramonsesma/live-studio/releases/download/v1.2.2/live-studio.ablx",
+   "url": "https://github.com/ramonsesma/live-studio",
+   "repo": "ramonsesma/live-studio",
+   "stars": 21,
+   "downloads": 548,
+   "license": "NOASSERTION",
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "AI"
+   ],
+   "updatedAt": "2026-07-09T17:24:17Z",
+   "createdAt": "2026-06-20T14:57:56Z",
+   "latestVersion": "v1.2.2",
+   "assets": [
+    {
+     "name": "live-studio.ablx",
+     "url": "https://github.com/ramonsesma/live-studio/releases/download/v1.2.2/live-studio.ablx",
+     "size": 466778,
+     "downloads": 417,
+     "tag": "v1.2.2",
+     "publishedAt": "2026-07-09T02:38:37Z"
+    },
+    {
+     "name": "live-studio.ablx",
+     "url": "https://github.com/ramonsesma/live-studio/releases/download/v1.2.1/live-studio.ablx",
+     "size": 466778,
+     "downloads": 2,
+     "tag": "v1.2.1",
+     "publishedAt": "2026-07-09T01:53:52Z"
+    },
+    {
+     "name": "live-studio.ablx",
+     "url": "https://github.com/ramonsesma/live-studio/releases/download/v1.2.0/live-studio.ablx",
+     "size": 461333,
+     "downloads": 48,
+     "tag": "v1.2.0",
+     "publishedAt": "2026-07-08T20:20:10Z"
+    },
+    {
+     "name": "live-studio.ablx",
+     "url": "https://github.com/ramonsesma/live-studio/releases/download/v1.1.3/live-studio.ablx",
+     "size": 435752,
+     "downloads": 7,
+     "tag": "v1.1.3",
+     "publishedAt": "2026-07-08T15:07:29Z"
+    },
+    {
+     "name": "live-studio.ablx",
+     "url": "https://github.com/ramonsesma/live-studio/releases/download/v1.1.2/live-studio.ablx",
+     "size": 435744,
+     "downloads": 2,
+     "tag": "v1.1.2",
+     "publishedAt": "2026-07-08T14:37:36Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/ramonsesma/live-studio",
+   "topics": [
+    "ableton",
+    "ableton-live",
+    "ai",
+    "daw",
+    "extension",
+    "midi",
+    "music-production",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:saarsena/theory-aide",
+   "name": "Theory Aide",
+   "author": "saarsena",
+   "description": "",
+   "source": "github",
+   "getUrl": "https://github.com/saarsena/theory-aide/releases/download/v0.2.1/Theory-Aide-0.2.1.ablx",
+   "url": "https://github.com/saarsena/theory-aide",
+   "repo": "saarsena/theory-aide",
+   "stars": 15,
+   "downloads": 533,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-07-26T06:41:00Z",
+   "createdAt": "2026-06-12T02:07:34Z",
+   "latestVersion": "v0.2.1",
+   "assets": [
+    {
+     "name": "Theory-Aide-0.2.1.ablx",
+     "url": "https://github.com/saarsena/theory-aide/releases/download/v0.2.1/Theory-Aide-0.2.1.ablx",
+     "size": 96490,
+     "downloads": 250,
+     "tag": "v0.2.1",
+     "publishedAt": "2026-07-04T18:11:20Z"
+    },
+    {
+     "name": "Theory-Aide-0.2.0.ablx",
+     "url": "https://github.com/saarsena/theory-aide/releases/download/v0.2.0/Theory-Aide-0.2.0.ablx",
+     "size": 97025,
+     "downloads": 28,
+     "tag": "v0.2.0",
+     "publishedAt": "2026-07-02T19:28:23Z"
+    },
+    {
+     "name": "Theory-Aide-0.1.8b.ablx",
+     "url": "https://github.com/saarsena/theory-aide/releases/download/v0.1.8b/Theory-Aide-0.1.8b.ablx",
+     "size": 92682,
+     "downloads": 31,
+     "tag": "v0.1.8b",
+     "publishedAt": "2026-06-26T20:58:30Z"
+    },
+    {
+     "name": "Theory-Aide-0.1.7.ablx",
+     "url": "https://github.com/saarsena/theory-aide/releases/download/v0.1.7/Theory-Aide-0.1.7.ablx",
+     "size": 91972,
+     "downloads": 73,
+     "tag": "v0.1.7",
+     "publishedAt": "2026-06-18T04:35:33Z"
+    },
+    {
+     "name": "Theory-Aide-0.1.6.ablx",
+     "url": "https://github.com/saarsena/theory-aide/releases/download/v0.1.6/Theory-Aide-0.1.6.ablx",
+     "size": 90129,
+     "downloads": 56,
+     "tag": "v0.1.6",
+     "publishedAt": "2026-06-15T21:08:12Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/saarsena/theory-aide"
+  },
+  {
+   "id": "gh:bassDaddyDevices/midi-daddy",
+   "name": "MIDI Daddy",
+   "author": "Chris Connelly",
+   "description": "Ableton Live Extension: chord progressions and matching melodies from a 19,529-file MIDI library, scale-aware via Live's Scale Mode.",
+   "source": "github",
+   "getUrl": "https://github.com/bassDaddyDevices/midi-daddy/releases/download/v0.1.0/MIDI-Daddy-0.1.0.ablx",
+   "url": "https://github.com/bassDaddyDevices/midi-daddy",
+   "repo": "bassDaddyDevices/midi-daddy",
+   "stars": 15,
+   "downloads": 518,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-27T07:37:22Z",
+   "createdAt": "2026-06-27T07:36:52Z",
+   "latestVersion": "v0.1.0",
+   "assets": [
+    {
+     "name": "MIDI-Daddy-0.1.0.ablx",
+     "url": "https://github.com/bassDaddyDevices/midi-daddy/releases/download/v0.1.0/MIDI-Daddy-0.1.0.ablx",
+     "size": 15771479,
+     "downloads": 518,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-06-27T07:37:22Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/bassDaddyDevices/midi-daddy"
+  },
+  {
+   "id": "gh:onsurbex/clean-silence-extension",
+   "name": "Clear Silence",
+   "author": "Jesús",
+   "description": "",
+   "source": "github",
+   "getUrl": "https://github.com/onsurbex/clean-silence-extension/releases/download/beta/clean-silence.ablx",
+   "url": "https://github.com/onsurbex/clean-silence-extension",
+   "repo": "onsurbex/clean-silence-extension",
+   "stars": 6,
+   "downloads": 475,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-09T20:27:35Z",
+   "createdAt": "2026-06-03T22:20:35Z",
+   "latestVersion": "beta",
+   "assets": [
+    {
+     "name": "clean-silence.ablx",
+     "url": "https://github.com/onsurbex/clean-silence-extension/releases/download/beta/clean-silence.ablx",
+     "size": 3444913,
+     "downloads": 475,
+     "tag": "beta",
+     "publishedAt": "2026-06-07T22:32:43Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/onsurbex/clean-silence-extension"
+  },
+  {
+   "id": "gh:seathasky/Repeat-It",
+   "name": "Repeat It",
+   "author": "Matthew Centonze",
+   "description": "An Ableton Live extension for adding or removing audio effects across selected tracks or all tracks.",
+   "source": "github",
+   "getUrl": "https://github.com/seathasky/Repeat-It/releases/download/v1.1.2/Repeat-It-1.1.2.ablx",
+   "url": "https://github.com/seathasky/Repeat-It",
+   "repo": "seathasky/Repeat-It",
+   "stars": 9,
+   "downloads": 427,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-28T07:59:19Z",
+   "createdAt": "2026-06-20T14:07:30Z",
+   "latestVersion": "v1.1.2",
+   "assets": [
+    {
+     "name": "Repeat-It-1.1.2.ablx",
+     "url": "https://github.com/seathasky/Repeat-It/releases/download/v1.1.2/Repeat-It-1.1.2.ablx",
+     "size": 261843,
+     "downloads": 296,
+     "tag": "v1.1.2",
+     "publishedAt": "2026-06-28T07:49:26Z"
+    },
+    {
+     "name": "Repeat-It-1.1.1.ablx",
+     "url": "https://github.com/seathasky/Repeat-It/releases/download/v1.1.1/Repeat-It-1.1.1.ablx",
+     "size": 261174,
+     "downloads": 16,
+     "tag": "v1.1.1",
+     "publishedAt": "2026-06-27T11:45:43Z"
+    },
+    {
+     "name": "Repeat-It-1.1.0.ablx",
+     "url": "https://github.com/seathasky/Repeat-It/releases/download/v1.1.0/Repeat-It-1.1.0.ablx",
+     "size": 260724,
+     "downloads": 28,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-24T18:11:25Z"
+    },
+    {
+     "name": "Repeat-It-1.0.9.ablx",
+     "url": "https://github.com/seathasky/Repeat-It/releases/download/v1.0.9/Repeat-It-1.0.9.ablx",
+     "size": 21050,
+     "downloads": 12,
+     "tag": "v1.0.9",
+     "publishedAt": "2026-06-23T15:35:20Z"
+    },
+    {
+     "name": "Repeat-It-1.0.8.ablx",
+     "url": "https://github.com/seathasky/Repeat-It/releases/download/v1.0.8/Repeat-It-1.0.8.ablx",
+     "size": 20673,
+     "downloads": 2,
+     "tag": "v1.0.8",
+     "publishedAt": "2026-06-23T13:33:15Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/seathasky/Repeat-It"
+  },
+  {
+   "id": "gh:freddyzhangxu/aibleton",
+   "name": "AIbleton",
+   "author": "Freddy Zhang",
+   "description": "AIbleton is an open-source agentic music production platform inside Ableton Live — chat, create, analyze, arrange, edit, and control your music with AI from a dialog in Live.",
+   "source": "github",
+   "getUrl": "https://github.com/freddyzhangxu/aibleton/releases/download/v0.9.23/AIbleton-0.9.23.ablx",
+   "url": "https://github.com/freddyzhangxu/aibleton",
+   "repo": "freddyzhangxu/aibleton",
+   "stars": 19,
+   "downloads": 380,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "AI"
+   ],
+   "updatedAt": "2026-11-21T00:45:56Z",
+   "createdAt": "2026-08-22T13:03:47Z",
+   "latestVersion": "v0.9.23",
+   "assets": [
+    {
+     "name": "AIbleton-0.9.23.ablx",
+     "url": "https://github.com/freddyzhangxu/aibleton/releases/download/v0.9.23/AIbleton-0.9.23.ablx",
+     "size": 647619,
+     "downloads": 49,
+     "tag": "v0.9.23",
+     "publishedAt": "2026-11-21T00:45:56Z"
+    },
+    {
+     "name": "AIbleton-0.9.22.ablx",
+     "url": "https://github.com/freddyzhangxu/aibleton/releases/download/v0.9.22/AIbleton-0.9.22.ablx",
+     "size": 647636,
+     "downloads": 40,
+     "tag": "v0.9.22",
+     "publishedAt": "2026-11-05T13:03:48Z"
+    },
+    {
+     "name": "AIbleton-0.9.21.ablx",
+     "url": "https://github.com/freddyzhangxu/aibleton/releases/download/v0.9.21/AIbleton-0.9.21.ablx",
+     "size": 630333,
+     "downloads": 48,
+     "tag": "v0.9.21",
+     "publishedAt": "2026-10-11T02:07:10Z"
+    },
+    {
+     "name": "AIbleton-0.9.20.ablx",
+     "url": "https://github.com/freddyzhangxu/aibleton/releases/download/v0.9.20/AIbleton-0.9.20.ablx",
+     "size": 611090,
+     "downloads": 31,
+     "tag": "v0.9.20",
+     "publishedAt": "2026-10-06T15:20:54Z"
+    },
+    {
+     "name": "AIbleton-0.9.19.ablx",
+     "url": "https://github.com/freddyzhangxu/aibleton/releases/download/v0.9.19/AIbleton-0.9.19.ablx",
+     "size": 593164,
+     "downloads": 46,
+     "tag": "v0.9.19",
+     "publishedAt": "2026-10-01T01:05:24Z"
+    }
+   ],
+   "pkgPaths": [
+    "AIbleton/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/freddyzhangxu/aibleton"
+  },
+  {
+   "id": "gh:ava-gunn/harmony-track",
+   "name": "Harmony Track",
+   "author": "Ava",
+   "description": "An Ableton Live extension that analyzes chords and generates a harmony guide track.",
+   "source": "github",
+   "getUrl": "https://github.com/ava-gunn/harmony-track/releases/download/v1.2.0/harmony-track-v1.2.0.ablx",
+   "url": "https://github.com/ava-gunn/harmony-track",
+   "repo": "ava-gunn/harmony-track",
+   "stars": 7,
+   "downloads": 369,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Generative"
+   ],
+   "updatedAt": "2026-06-12T05:48:53Z",
+   "createdAt": "2026-06-10T20:45:23Z",
+   "latestVersion": "v1.2.0",
+   "assets": [
+    {
+     "name": "harmony-track-v1.2.0.ablx",
+     "url": "https://github.com/ava-gunn/harmony-track/releases/download/v1.2.0/harmony-track-v1.2.0.ablx",
+     "size": 28139,
+     "downloads": 352,
+     "tag": "v1.2.0",
+     "publishedAt": "2026-06-11T01:48:14Z"
+    },
+    {
+     "name": "harmony-track-v1.1.0.ablx",
+     "url": "https://github.com/ava-gunn/harmony-track/releases/download/v1.1.0/harmony-track-v1.1.0.ablx",
+     "size": 28082,
+     "downloads": 4,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-11T01:00:49Z"
+    },
+    {
+     "name": "harmony-track-v1.0.0.ablx",
+     "url": "https://github.com/ava-gunn/harmony-track/releases/download/v1.0.0/harmony-track-v1.0.0.ablx",
+     "size": 24639,
+     "downloads": 10,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-10T21:07:02Z"
+    },
+    {
+     "name": "harmony-track-v0.1.1.ablx",
+     "url": "https://github.com/ava-gunn/harmony-track/releases/download/v0.1.1/harmony-track-v0.1.1.ablx",
+     "size": 24644,
+     "downloads": 3,
+     "tag": "v0.1.1",
+     "publishedAt": "2026-06-10T21:06:50Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/ava-gunn/harmony-track"
+  },
+  {
+   "id": "gh:ocmrz/ableton-online-audio-extension",
+   "name": "Online Audio",
+   "author": "online-audio-import",
+   "description": "Search, separate stems, and import online music and sound effects into Ableton Live, including Simpler.",
+   "source": "github",
+   "getUrl": "https://github.com/ocmrz/ableton-online-audio-extension/releases/download/v0.5.0/Online-Audio.ablx",
+   "url": "https://github.com/ocmrz/ableton-online-audio-extension",
+   "repo": "ocmrz/ableton-online-audio-extension",
+   "stars": 6,
+   "downloads": 349,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Integration"
+   ],
+   "updatedAt": "2026-07-27T03:20:32Z",
+   "createdAt": "2026-07-18T12:48:14Z",
+   "latestVersion": "v0.5.0",
+   "assets": [
+    {
+     "name": "Online-Audio.ablx",
+     "url": "https://github.com/ocmrz/ableton-online-audio-extension/releases/download/v0.5.0/Online-Audio.ablx",
+     "size": 114661,
+     "downloads": 245,
+     "tag": "v0.5.0",
+     "publishedAt": "2026-07-27T02:56:07Z"
+    },
+    {
+     "name": "Online-Audio.ablx",
+     "url": "https://github.com/ocmrz/ableton-online-audio-extension/releases/download/v0.4.1/Online-Audio.ablx",
+     "size": 108973,
+     "downloads": 43,
+     "tag": "v0.4.1",
+     "publishedAt": "2026-07-22T09:58:43Z"
+    },
+    {
+     "name": "Online-Audio.ablx",
+     "url": "https://github.com/ocmrz/ableton-online-audio-extension/releases/download/v0.4.0/Online-Audio.ablx",
+     "size": 108950,
+     "downloads": 15,
+     "tag": "v0.4.0",
+     "publishedAt": "2026-07-21T06:43:05Z"
+    },
+    {
+     "name": "Online-Audio.ablx",
+     "url": "https://github.com/ocmrz/ableton-online-audio-extension/releases/download/v0.3.0/Online-Audio.ablx",
+     "size": 94170,
+     "downloads": 16,
+     "tag": "v0.3.0",
+     "publishedAt": "2026-07-19T18:53:28Z"
+    },
+    {
+     "name": "Online-Audio.ablx",
+     "url": "https://github.com/ocmrz/ableton-online-audio-extension/releases/download/v0.2.0/Online-Audio.ablx",
+     "size": 87996,
+     "downloads": 7,
+     "tag": "v0.2.0",
+     "publishedAt": "2026-07-19T15:28:30Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/ocmrz/ableton-online-audio-extension",
+   "topics": [
+    "ableton",
+    "ableton-live",
+    "ableton-live-extensions",
+    "music-production",
+    "soundcloud",
+    "youtube",
+    "youtube-music"
+   ]
+  },
+  {
+   "id": "gh:wuritz/trueclip",
+   "name": "TrueClip",
+   "author": "wuritz",
+   "description": "Clean up, reset and sequence imported audio stems in Ableton Live. Revert audio clips back to their 'true' state.",
+   "source": "github",
+   "getUrl": "https://github.com/wuritz/trueclip/releases/download/v1.3.0/TrueClip-1.3.0.ablx",
+   "url": "https://github.com/wuritz/trueclip",
+   "repo": "wuritz/trueclip",
+   "stars": 7,
+   "downloads": 292,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-24T18:26:36Z",
+   "createdAt": "2026-06-16T10:33:27Z",
+   "latestVersion": "v1.3.0",
+   "assets": [
+    {
+     "name": "TrueClip-1.3.0.ablx",
+     "url": "https://github.com/wuritz/trueclip/releases/download/v1.3.0/TrueClip-1.3.0.ablx",
+     "size": 7143,
+     "downloads": 201,
+     "tag": "v1.3.0",
+     "publishedAt": "2026-06-24T18:23:27Z"
+    },
+    {
+     "name": "TrueClip-1.2.0.ablx",
+     "url": "https://github.com/wuritz/trueclip/releases/download/v1.2.0/TrueClip-1.2.0.ablx",
+     "size": 4194,
+     "downloads": 35,
+     "tag": "v1.2.0",
+     "publishedAt": "2026-06-18T11:23:56Z"
+    },
+    {
+     "name": "TrueClip-1.1.0.ablx",
+     "url": "https://github.com/wuritz/trueclip/releases/download/v1.1.0/TrueClip-1.1.0.ablx",
+     "size": 3909,
+     "downloads": 51,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-17T10:42:37Z"
+    },
+    {
+     "name": "TrueClip-1.0.0.ablx",
+     "url": "https://github.com/wuritz/trueclip/releases/download/v1.0.0/TrueClip-1.0.0.ablx",
+     "size": 3782,
+     "downloads": 5,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-16T13:09:03Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/wuritz/trueclip",
+   "topics": [
+    "ableton",
+    "ableton-extension",
+    "abletonlive",
+    "abletonlive-extension",
+    "audio",
+    "clip",
+    "music-production",
+    "stem-preparation",
+    "stems"
+   ]
+  },
+  {
+   "id": "gh:saarsena/melodic_generator",
+   "name": "Melody Generator",
+   "author": "saarsena",
+   "description": "",
+   "source": "github",
+   "getUrl": "https://github.com/saarsena/melodic_generator/releases/download/v0.5.0/Melody-Generator-0.5.0.ablx",
+   "url": "https://github.com/saarsena/melodic_generator",
+   "repo": "saarsena/melodic_generator",
+   "stars": 2,
+   "downloads": 287,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Generative"
+   ],
+   "updatedAt": "2026-08-08T13:01:14Z",
+   "createdAt": "2026-06-10T02:31:09Z",
+   "latestVersion": "v0.5.0",
+   "assets": [
+    {
+     "name": "Melody-Generator-0.5.0.ablx",
+     "url": "https://github.com/saarsena/melodic_generator/releases/download/v0.5.0/Melody-Generator-0.5.0.ablx",
+     "size": 45716,
+     "downloads": 135,
+     "tag": "v0.5.0",
+     "publishedAt": "2026-08-08T13:01:14Z"
+    },
+    {
+     "name": "Markov-Generator-0.2.0.ablx",
+     "url": "https://github.com/saarsena/melodic_generator/releases/download/v0.2.0/Markov-Generator-0.2.0.ablx",
+     "size": 21625,
+     "downloads": 152,
+     "tag": "v0.2.0",
+     "publishedAt": "2026-06-10T02:42:14Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/saarsena/melodic_generator"
+  },
+  {
+   "id": "gh:borel119/Beat-Inspector",
+   "name": "Beat Inspector",
+   "author": "Alex Borel",
+   "description": "A Beat Detective–style non-warping audio quantizer for Ableton Live",
+   "source": "github",
+   "getUrl": "https://github.com/borel119/Beat-Inspector/releases/download/v1.1.0/beat-inspector-1.1.0.ablx",
+   "url": "https://github.com/borel119/Beat-Inspector",
+   "repo": "borel119/Beat-Inspector",
+   "stars": 15,
+   "downloads": 264,
+   "license": "GPL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-12T00:20:25Z",
+   "createdAt": "2026-06-12T00:08:45Z",
+   "latestVersion": "v1.1.0",
+   "assets": [
+    {
+     "name": "beat-inspector-1.1.0.ablx",
+     "url": "https://github.com/borel119/Beat-Inspector/releases/download/v1.1.0/beat-inspector-1.1.0.ablx",
+     "size": 3427778,
+     "downloads": 264,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-12T00:20:25Z"
+    }
+   ],
+   "pkgPaths": [
+    "beat-inspector-src/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/borel119/Beat-Inspector"
+  },
+  {
+   "id": "gh:EazyTom/elevenlabs-ableton",
+   "name": "Elevenlabs",
+   "author": "Tom Carlile",
+   "description": "Ableton Extension for ElevenLabs API",
+   "source": "github",
+   "getUrl": "https://github.com/EazyTom/elevenlabs-ableton/releases/download/v0.8.1/elevenlabs-ableton-0.8.1.ablx",
+   "url": "https://github.com/EazyTom/elevenlabs-ableton",
+   "repo": "EazyTom/elevenlabs-ableton",
+   "stars": 4,
+   "downloads": 257,
+   "license": "GPL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "AI"
+   ],
+   "updatedAt": "2026-10-24T04:30:51Z",
+   "createdAt": "2026-06-07T01:38:40Z",
+   "latestVersion": "v0.8.1",
+   "assets": [
+    {
+     "name": "elevenlabs-ableton-0.8.1.ablx",
+     "url": "https://github.com/EazyTom/elevenlabs-ableton/releases/download/v0.8.1/elevenlabs-ableton-0.8.1.ablx",
+     "size": 662824,
+     "downloads": 19,
+     "tag": "v0.8.1",
+     "publishedAt": "2026-10-24T04:31:23Z"
+    },
+    {
+     "name": "elevenlabs-ableton-0.8.0.ablx",
+     "url": "https://github.com/EazyTom/elevenlabs-ableton/releases/download/v0.8.0/elevenlabs-ableton-0.8.0.ablx",
+     "size": 661400,
+     "downloads": 8,
+     "tag": "v0.8.0",
+     "publishedAt": "2026-10-10T23:25:35Z"
+    },
+    {
+     "name": "elevenlabs-ableton-0.6.0.ablx",
+     "url": "https://github.com/EazyTom/elevenlabs-ableton/releases/download/v0.6.0/elevenlabs-ableton-0.6.0.ablx",
+     "size": 540469,
+     "downloads": 52,
+     "tag": "v0.6.0",
+     "publishedAt": "2026-06-14T06:10:45Z"
+    },
+    {
+     "name": "elevenlabs-ableton-0.5.0.ablx",
+     "url": "https://github.com/EazyTom/elevenlabs-ableton/releases/download/v0.5.0/elevenlabs-ableton-0.5.0.ablx",
+     "size": 532974,
+     "downloads": 173,
+     "tag": "v0.5.0",
+     "publishedAt": "2026-06-09T00:40:51Z"
+    },
+    {
+     "name": "elevenlabs-ableton-0.4.0.ablx",
+     "url": "https://github.com/EazyTom/elevenlabs-ableton/releases/download/v0.4.0/elevenlabs-ableton-0.4.0.ablx",
+     "size": 517396,
+     "downloads": 5,
+     "tag": "v0.4.0",
+     "publishedAt": "2026-06-07T01:43:11Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/EazyTom/elevenlabs-ableton"
+  },
+  {
+   "id": "gh:2wol/RMX-Toolbox",
+   "name": "RMX Toolbox",
+   "author": "TheWolf",
+   "description": "",
+   "source": "github",
+   "getUrl": "https://github.com/2wol/RMX-Toolbox/releases/download/v0.0.1/RMX-Toolbox-0.0.1.ablx",
+   "url": "https://github.com/2wol/RMX-Toolbox",
+   "repo": "2wol/RMX-Toolbox",
+   "stars": 2,
+   "downloads": 248,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-16T08:52:30Z",
+   "createdAt": "2026-06-15T08:09:29Z",
+   "latestVersion": "v0.0.1",
+   "assets": [
+    {
+     "name": "RMX-Toolbox-0.0.1.ablx",
+     "url": "https://github.com/2wol/RMX-Toolbox/releases/download/v0.0.1/RMX-Toolbox-0.0.1.ablx",
+     "size": 7663,
+     "downloads": 248,
+     "tag": "v0.0.1",
+     "publishedAt": "2026-06-16T08:32:39Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/2wol/RMX-Toolbox"
+  },
+  {
+   "id": "gh:saarsena/modal_explorer",
+   "name": "Composition Aide",
+   "author": "saarsena",
+   "description": "",
+   "source": "github",
+   "getUrl": "https://github.com/saarsena/modal_explorer/releases/download/v0.2.0/Composition-Aide-0.2.0.ablx",
+   "url": "https://github.com/saarsena/modal_explorer",
+   "repo": "saarsena/modal_explorer",
+   "stars": 5,
+   "downloads": 233,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-10T11:28:47Z",
+   "createdAt": "2026-06-09T06:39:54Z",
+   "latestVersion": "v0.2.0",
+   "assets": [
+    {
+     "name": "Composition-Aide-0.2.0.ablx",
+     "url": "https://github.com/saarsena/modal_explorer/releases/download/v0.2.0/Composition-Aide-0.2.0.ablx",
+     "size": 144857,
+     "downloads": 222,
+     "tag": "v0.2.0",
+     "publishedAt": "2026-06-10T11:28:47Z"
+    },
+    {
+     "name": "Composition-Aide-0.1.0.ablx",
+     "url": "https://github.com/saarsena/modal_explorer/releases/download/v0.1.0/Composition-Aide-0.1.0.ablx",
+     "size": 70703,
+     "downloads": 11,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-06-10T08:11:18Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/saarsena/modal_explorer"
+  },
+  {
+   "id": "gh:exit-only/xo-extensions",
+   "name": "xo",
+   "author": "Exit Only",
+   "description": "Ableton Live extensions",
+   "source": "github",
+   "getUrl": "https://github.com/exit-only/xo-extensions/releases/download/v1.1.0/xo-1.1.0.ablx",
+   "url": "https://github.com/exit-only/xo-extensions",
+   "repo": "exit-only/xo-extensions",
+   "stars": 14,
+   "downloads": 228,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-06T16:02:46Z",
+   "createdAt": "2026-06-03T16:01:45Z",
+   "latestVersion": "v1.1.0",
+   "assets": [
+    {
+     "name": "xo-1.1.0.ablx",
+     "url": "https://github.com/exit-only/xo-extensions/releases/download/v1.1.0/xo-1.1.0.ablx",
+     "size": 5576,
+     "downloads": 147,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-06-06T16:07:06Z"
+    },
+    {
+     "name": "xo-1.0.1.ablx",
+     "url": "https://github.com/exit-only/xo-extensions/releases/download/1.0.1/xo-1.0.1.ablx",
+     "size": 5100,
+     "downloads": 66,
+     "tag": "1.0.1",
+     "publishedAt": "2026-06-04T02:45:52Z"
+    },
+    {
+     "name": "xo-1.0.0.ablx",
+     "url": "https://github.com/exit-only/xo-extensions/releases/download/1.0.0/xo-1.0.0.ablx",
+     "size": 3815,
+     "downloads": 15,
+     "tag": "1.0.0",
+     "publishedAt": "2026-06-03T16:26:56Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/exit-only/xo-extensions"
+  },
+  {
+   "id": "gh:kawana77b/midi-bpm-shift",
+   "name": "MIDI BPM Shift",
+   "author": "shimarisu_121",
+   "description": "An Ableton Live extension that rescales MIDI note timings between BPM interpretations.",
+   "source": "github",
+   "getUrl": "https://github.com/kawana77b/midi-bpm-shift/releases/download/v1.0.0/MIDI-BPM-Shift-1.0.0.ablx",
+   "url": "https://github.com/kawana77b/midi-bpm-shift",
+   "repo": "kawana77b/midi-bpm-shift",
+   "stars": 3,
+   "downloads": 170,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-16T14:16:56Z",
+   "createdAt": "2026-06-14T18:15:32Z",
+   "latestVersion": "v1.0.0",
+   "assets": [
+    {
+     "name": "MIDI-BPM-Shift-1.0.0.ablx",
+     "url": "https://github.com/kawana77b/midi-bpm-shift/releases/download/v1.0.0/MIDI-BPM-Shift-1.0.0.ablx",
+     "size": 177540,
+     "downloads": 170,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-14T18:17:51Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/kawana77b/midi-bpm-shift",
+   "topics": [
+    "ableton",
+    "midi"
+   ]
+  },
+  {
+   "id": "gh:jameeker/vst-inv",
+   "name": "VST List Exporter",
+   "author": "jameeker",
+   "description": "A minimal Ableton Extension for exporting all locally-installed VST plugins (VST 3, AU, and other formats) into one organized list. Multiple output filetypes (JSON, CSV, TXT, MD).",
+   "source": "github",
+   "getUrl": "https://github.com/jameeker/vst-inv/releases/download/v1.1.0/ableton-vst-inventory-1.1.0.ablx",
+   "url": "https://github.com/jameeker/vst-inv",
+   "repo": "jameeker/vst-inv",
+   "stars": 1,
+   "downloads": 165,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-07-20T02:15:02Z",
+   "createdAt": "2026-07-19T19:25:55Z",
+   "latestVersion": "v1.1.0",
+   "assets": [
+    {
+     "name": "ableton-vst-inventory-1.1.0.ablx",
+     "url": "https://github.com/jameeker/vst-inv/releases/download/v1.1.0/ableton-vst-inventory-1.1.0.ablx",
+     "size": 6549,
+     "downloads": 165,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-07-20T02:10:28Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/jameeker/vst-inv"
+  },
+  {
+   "id": "gh:kawana77b/live-notes-mill",
+   "name": "Notes Mill",
+   "author": "shimarisu_121",
+   "description": "Notes Mill is a utility extension for Ableton Live that provides a collection of MIDI clip processing tools for refining rough performances into clean, production-ready MIDI.",
+   "source": "github",
+   "getUrl": "https://github.com/kawana77b/live-notes-mill/releases/download/v1.0.0/Notes-Mill-1.0.0.ablx",
+   "url": "https://github.com/kawana77b/live-notes-mill",
+   "repo": "kawana77b/live-notes-mill",
+   "stars": 3,
+   "downloads": 149,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-22T15:30:23Z",
+   "createdAt": "2026-06-22T12:18:12Z",
+   "latestVersion": "v1.0.0",
+   "assets": [
+    {
+     "name": "Notes-Mill-1.0.0.ablx",
+     "url": "https://github.com/kawana77b/live-notes-mill/releases/download/v1.0.0/Notes-Mill-1.0.0.ablx",
+     "size": 218729,
+     "downloads": 149,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-22T15:31:23Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/kawana77b/live-notes-mill",
+   "topics": [
+    "ableton",
+    "midi"
+   ]
+  },
+  {
+   "id": "gh:NurMarvin/ableton-kick-tuner",
+   "name": "Marvin's Kick Tuner",
+   "author": "Marvin Witt",
+   "description": "Ableton Live Extension to easily pitch the tail of Hard Dance kicks to match the note progression of a MIDI clip.",
+   "source": "github",
+   "getUrl": "https://github.com/NurMarvin/ableton-kick-tuner/releases/download/0.0.1/Kick-Tuner-0.0.1.ablx",
+   "url": "https://github.com/NurMarvin/ableton-kick-tuner",
+   "repo": "NurMarvin/ableton-kick-tuner",
+   "stars": 0,
+   "downloads": 147,
+   "license": "OSL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-02T20:02:16Z",
+   "createdAt": "2026-06-02T19:31:29Z",
+   "latestVersion": "0.0.1",
+   "assets": [
+    {
+     "name": "Kick-Tuner-0.0.1.ablx",
+     "url": "https://github.com/NurMarvin/ableton-kick-tuner/releases/download/0.0.1/Kick-Tuner-0.0.1.ablx",
+     "size": 10337,
+     "downloads": 147,
+     "tag": "0.0.1",
+     "publishedAt": "2026-06-02T20:02:17Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/NurMarvin/ableton-kick-tuner",
+   "topics": [
+    "ableton",
+    "dance",
+    "extension",
+    "frenchcore",
+    "hard",
+    "hardcore",
+    "hardstyle",
+    "techno"
+   ]
+  },
+  {
+   "id": "gh:MarvinHauke/cmdAbl",
+   "name": "Cmdabl",
+   "author": "MarvinHauke",
+   "description": "This is a Ableton Live extension which allows registering commands, which execute certain functions in ableton.",
+   "source": "github",
+   "getUrl": "https://github.com/MarvinHauke/cmdAbl/releases/download/v0.1.8/cmdabl-0.1.8.ablx",
+   "url": "https://github.com/MarvinHauke/cmdAbl",
+   "repo": "MarvinHauke/cmdAbl",
+   "stars": 5,
+   "downloads": 122,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-12-08T15:29:39Z",
+   "createdAt": "2026-06-03T12:23:30Z",
+   "latestVersion": "v0.1.8",
+   "assets": [
+    {
+     "name": "cmdabl-0.1.8.ablx",
+     "url": "https://github.com/MarvinHauke/cmdAbl/releases/download/v0.1.8/cmdabl-0.1.8.ablx",
+     "size": 269490,
+     "downloads": 31,
+     "tag": "v0.1.8",
+     "publishedAt": "2026-11-12T23:40:27Z"
+    },
+    {
+     "name": "cmdabl-0.1.7.ablx",
+     "url": "https://github.com/MarvinHauke/cmdAbl/releases/download/v0.1.7/cmdabl-0.1.7.ablx",
+     "size": 263597,
+     "downloads": 4,
+     "tag": "v0.1.7",
+     "publishedAt": "2026-11-12T02:12:38Z"
+    },
+    {
+     "name": "cmdabl-0.1.6.ablx",
+     "url": "https://github.com/MarvinHauke/cmdAbl/releases/download/v0.1.6/cmdabl-0.1.6.ablx",
+     "size": 238014,
+     "downloads": 6,
+     "tag": "v0.1.6",
+     "publishedAt": "2026-11-11T00:26:05Z"
+    },
+    {
+     "name": "cmdabl-0.1.5.ablx",
+     "url": "https://github.com/MarvinHauke/cmdAbl/releases/download/v0.1.5/cmdabl-0.1.5.ablx",
+     "size": 187680,
+     "downloads": 11,
+     "tag": "v0.1.5",
+     "publishedAt": "2026-11-05T01:20:36Z"
+    },
+    {
+     "name": "cmdabl-0.1.4.ablx",
+     "url": "https://github.com/MarvinHauke/cmdAbl/releases/download/v0.1.4/cmdabl-0.1.4.ablx",
+     "size": 150721,
+     "downloads": 22,
+     "tag": "v0.1.4",
+     "publishedAt": "2026-10-22T22:43:43Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/MarvinHauke/cmdAbl"
+  },
+  {
+   "id": "gh:dnvsfn/ableton-breakdowns",
+   "name": "Breakdowns",
+   "author": "E. T. Carter",
+   "description": "An Ableton Live 12 extension: right-click drum-fill / breakdown generator with accelerating rolls, build-up velocity curves, and humanized flams/ghosts, built on the official Extensions SDK.",
+   "source": "github",
+   "getUrl": "https://github.com/dnvsfn/ableton-breakdowns/releases/download/v0.1.0/Breakdowns-0.1.0.ablx",
+   "url": "https://github.com/dnvsfn/ableton-breakdowns",
+   "repo": "dnvsfn/ableton-breakdowns",
+   "stars": 8,
+   "downloads": 116,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-07-09T00:00:56Z",
+   "createdAt": "2026-06-12T18:05:48Z",
+   "latestVersion": "v0.1.0",
+   "assets": [
+    {
+     "name": "Breakdowns-0.1.0.ablx",
+     "url": "https://github.com/dnvsfn/ableton-breakdowns/releases/download/v0.1.0/Breakdowns-0.1.0.ablx",
+     "size": 24731,
+     "downloads": 116,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-07-01T00:45:16Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/dnvsfn/ableton-breakdowns",
+   "topics": [
+    "ableton",
+    "ableton-extension",
+    "ableton-live",
+    "drum-fills",
+    "drum-patterns",
+    "drums",
+    "midi",
+    "music-production",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:ntworm/rc-surface",
+   "name": "RC Surface",
+   "author": "worm",
+   "description": "Source-available Ableton Live extension that turns any phone into a wireless MIDI + multi-sensor controller. PolyForm Noncommercial.",
+   "source": "github",
+   "getUrl": "https://github.com/ntworm/rc-surface/releases/download/v2.1.1/RC-Surface-2.1.1.ablx",
+   "url": "https://github.com/ntworm/rc-surface",
+   "repo": "ntworm/rc-surface",
+   "stars": 19,
+   "downloads": 110,
+   "license": "NOASSERTION",
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Integration"
+   ],
+   "updatedAt": "2026-12-04T16:13:17Z",
+   "createdAt": "2026-07-06T20:10:45Z",
+   "latestVersion": "v2.1.1",
+   "assets": [
+    {
+     "name": "RC-Surface-2.1.1.ablx",
+     "url": "https://github.com/ntworm/rc-surface/releases/download/v2.1.1/RC-Surface-2.1.1.ablx",
+     "size": 13999990,
+     "downloads": 7,
+     "tag": "v2.1.1",
+     "publishedAt": "2026-11-23T00:06:24Z"
+    },
+    {
+     "name": "RC-Surface-2.1.0.ablx",
+     "url": "https://github.com/ntworm/rc-surface/releases/download/v2.1.0/RC-Surface-2.1.0.ablx",
+     "size": 13983479,
+     "downloads": 21,
+     "tag": "v2.1.0",
+     "publishedAt": "2026-11-07T00:52:00Z"
+    },
+    {
+     "name": "RC-Surface-2.0.0.ablx",
+     "url": "https://github.com/ntworm/rc-surface/releases/download/v2.0.0/RC-Surface-2.0.0.ablx",
+     "size": 13860166,
+     "downloads": 10,
+     "tag": "v2.0.0",
+     "publishedAt": "2026-10-17T01:27:06Z"
+    },
+    {
+     "name": "RC-Surface-1.0.2.ablx",
+     "url": "https://github.com/ntworm/rc-surface/releases/download/v1.0.2/RC-Surface-1.0.2.ablx",
+     "size": 13744403,
+     "downloads": 11,
+     "tag": "v1.0.2",
+     "publishedAt": "2026-09-30T18:38:16Z"
+    },
+    {
+     "name": "RC-Surface-1.0.1.ablx",
+     "url": "https://github.com/ntworm/rc-surface/releases/download/v1.0.1/RC-Surface-1.0.1.ablx",
+     "size": 13738064,
+     "downloads": 5,
+     "tag": "v1.0.1",
+     "publishedAt": "2026-09-30T01:24:52Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/ntworm/rc-surface",
+   "topics": [
+    "ableton",
+    "ableton-extensions",
+    "ableton-live",
+    "controller",
+    "mediapipe",
+    "midi",
+    "osc",
+    "polyform-noncommercial",
+    "sensor",
+    "source-available",
+    "typescript",
+    "webaudio"
+   ]
+  },
+  {
+   "id": "gh:Kory111111111111111111/yt-dlp-for-ableton",
+   "name": "YT Dlp",
+   "author": "koryi",
+   "description": "Extension for Ableton live that allows you to paste a Youtube link",
+   "source": "github",
+   "getUrl": "https://github.com/Kory111111111111111111/yt-dlp-for-ableton/releases/download/0.1.5/YouTubeToProject.ablx",
+   "url": "https://github.com/Kory111111111111111111/yt-dlp-for-ableton",
+   "repo": "Kory111111111111111111/yt-dlp-for-ableton",
+   "stars": 21,
+   "downloads": 109,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Integration"
+   ],
+   "updatedAt": "2026-10-14T22:55:44Z",
+   "createdAt": "2026-06-03T16:59:22Z",
+   "latestVersion": "0.1.5",
+   "assets": [
+    {
+     "name": "YouTubeToProject.ablx",
+     "url": "https://github.com/Kory111111111111111111/yt-dlp-for-ableton/releases/download/0.1.5/YouTubeToProject.ablx",
+     "size": 10204,
+     "downloads": 47,
+     "tag": "0.1.5",
+     "publishedAt": "2026-07-08T18:32:38Z"
+    },
+    {
+     "name": "YouTubeToProject.ablx",
+     "url": "https://github.com/Kory111111111111111111/yt-dlp-for-ableton/releases/download/0.1.4/YouTubeToProject.ablx",
+     "size": 9914,
+     "downloads": 24,
+     "tag": "0.1.4",
+     "publishedAt": "2026-06-10T17:54:52Z"
+    },
+    {
+     "name": "YouTubeToProject.ablx",
+     "url": "https://github.com/Kory111111111111111111/yt-dlp-for-ableton/releases/download/0.1.3/YouTubeToProject.ablx",
+     "size": 9045,
+     "downloads": 12,
+     "tag": "0.1.3",
+     "publishedAt": "2026-06-09T14:20:38Z"
+    },
+    {
+     "name": "YouTubeToProject.ablx",
+     "url": "https://github.com/Kory111111111111111111/yt-dlp-for-ableton/releases/download/0.1.2/YouTubeToProject.ablx",
+     "size": 8325,
+     "downloads": 20,
+     "tag": "0.1.2",
+     "publishedAt": "2026-06-04T17:33:03Z"
+    },
+    {
+     "name": "YouTubeToProject.ablx",
+     "url": "https://github.com/Kory111111111111111111/yt-dlp-for-ableton/releases/download/0.1.1/YouTubeToProject.ablx",
+     "size": 8327,
+     "downloads": 6,
+     "tag": "0.1.1",
+     "publishedAt": "2026-06-03T20:55:51Z"
+    }
+   ],
+   "collection": [
+    "YouTubeToAbleton",
+    "Warp Mode",
+    "Audio Clip creator",
+    "Modal Dialog",
+    "Context Menu",
+    "Strip Silence",
+    "Progress Dialog",
+    "arrangement-selection"
+   ],
+   "pkgPaths": [
+    "ThirdAbletonProject/package.json",
+    "extensions-sdk-1.0.0-beta.1/examples/warpMode/package.json",
+    "extensions-sdk-1.0.0-beta.1/examples/audio-clips/package.json",
+    "extensions-sdk-1.0.0-beta.1/examples/modal-dialog/package.json",
+    "extensions-sdk-1.0.0-beta.1/examples/context-menu/package.json",
+    "extensions-sdk-1.0.0-beta.1/examples/strip-silence/package.json",
+    "extensions-sdk-1.0.0-beta.1/examples/progress-dialog/package.json",
+    "extensions-sdk-1.0.0-beta.1/examples/arrangementselection/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/Kory111111111111111111/yt-dlp-for-ableton"
+  },
+  {
+   "id": "gh:SamKuler/live-smith",
+   "name": "Live Smith",
+   "author": "Sam Kuler",
+   "description": "An AI agent and music notation tool for Ableton Live.",
+   "source": "github",
+   "getUrl": "https://github.com/SamKuler/live-smith/releases/download/v0.4.0/Live-Smith-0.4.0.ablx",
+   "url": "https://github.com/SamKuler/live-smith",
+   "repo": "SamKuler/live-smith",
+   "stars": 11,
+   "downloads": 94,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "AI"
+   ],
+   "updatedAt": "2026-12-05T08:31:13Z",
+   "createdAt": "2026-08-06T13:02:33Z",
+   "latestVersion": "v0.4.0",
+   "assets": [
+    {
+     "name": "Live-Smith-0.4.0.ablx",
+     "url": "https://github.com/SamKuler/live-smith/releases/download/v0.4.0/Live-Smith-0.4.0.ablx",
+     "size": 3414852,
+     "downloads": 16,
+     "tag": "v0.4.0",
+     "publishedAt": "2026-11-09T17:41:23Z"
+    },
+    {
+     "name": "Live-Smith-0.3.0.ablx",
+     "url": "https://github.com/SamKuler/live-smith/releases/download/v0.3.0/Live-Smith-0.3.0.ablx",
+     "size": 2974256,
+     "downloads": 41,
+     "tag": "v0.3.0",
+     "publishedAt": "2026-10-02T16:38:55Z"
+    },
+    {
+     "name": "Live-Smith-0.2.2.ablx",
+     "url": "https://github.com/SamKuler/live-smith/releases/download/v0.2.2/Live-Smith-0.2.2.ablx",
+     "size": 468456,
+     "downloads": 16,
+     "tag": "v0.2.2",
+     "publishedAt": "2026-09-02T05:28:22Z"
+    },
+    {
+     "name": "Live-Smith-0.2.1.ablx",
+     "url": "https://github.com/SamKuler/live-smith/releases/download/v0.2.1/Live-Smith-0.2.1.ablx",
+     "size": 330915,
+     "downloads": 2,
+     "tag": "v0.2.1",
+     "publishedAt": "2026-08-29T04:57:04Z"
+    },
+    {
+     "name": "Live-Smith-0.2.0.ablx",
+     "url": "https://github.com/SamKuler/live-smith/releases/download/v0.2.0/Live-Smith-0.2.0.ablx",
+     "size": 305402,
+     "downloads": 5,
+     "tag": "v0.2.0",
+     "publishedAt": "2026-08-26T12:57:53Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/SamKuler/live-smith",
+   "topics": [
+    "ableton",
+    "ableton-live-extensions",
+    "agent",
+    "ai-agent",
+    "ai-music",
+    "music-notation",
+    "score-editor"
+   ]
+  },
+  {
+   "id": "gh:superhighfives/music",
+   "name": "Music",
+   "author": "Charlie Gleason",
+   "description": "Music tools and learning, tailored to my setup. Dive in or have your agent make it your own.",
+   "source": "github",
+   "getUrl": "https://github.com/superhighfives/music/releases/download/ableton/progressive-1.0.1/progressive-1.0.1.ablx",
+   "url": "https://github.com/superhighfives/music",
+   "repo": "superhighfives/music",
+   "stars": 0,
+   "downloads": 79,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "AI"
+   ],
+   "updatedAt": "2026-12-08T16:29:17Z",
+   "createdAt": "2026-11-26T00:05:37Z",
+   "latestVersion": "ableton/progressive-1.0.1",
+   "assets": [
+    {
+     "name": "progressive-1.0.1.ablx",
+     "url": "https://github.com/superhighfives/music/releases/download/ableton/progressive-1.0.1/progressive-1.0.1.ablx",
+     "size": 10055,
+     "downloads": 6,
+     "tag": "ableton/progressive-1.0.1",
+     "publishedAt": "2026-12-04T19:01:40Z"
+    },
+    {
+     "name": "chords-1.0.0.ablx",
+     "url": "https://github.com/superhighfives/music/releases/download/ableton/chords-1.0.0/chords-1.0.0.ablx",
+     "size": 11421,
+     "downloads": 23,
+     "tag": "ableton/chords-1.0.0",
+     "publishedAt": "2026-11-26T01:08:47Z"
+    },
+    {
+     "name": "reverse-midi-1.0.0.ablx",
+     "url": "https://github.com/superhighfives/music/releases/download/ableton/reverse-midi-1.0.0/reverse-midi-1.0.0.ablx",
+     "size": 3651,
+     "downloads": 13,
+     "tag": "ableton/reverse-midi-1.0.0",
+     "publishedAt": "2026-11-26T01:08:12Z"
+    },
+    {
+     "name": "progressive-1.0.0.ablx",
+     "url": "https://github.com/superhighfives/music/releases/download/ableton/progressive-1.0.0/progressive-1.0.0.ablx",
+     "size": 10033,
+     "downloads": 15,
+     "tag": "ableton/progressive-1.0.0",
+     "publishedAt": "2026-11-26T01:08:08Z"
+    },
+    {
+     "name": "ambient-1.0.0.ablx",
+     "url": "https://github.com/superhighfives/music/releases/download/ableton/ambient-1.0.0/ambient-1.0.0.ablx",
+     "size": 19866,
+     "downloads": 22,
+     "tag": "ableton/ambient-1.0.0",
+     "publishedAt": "2026-11-26T01:07:44Z"
+    }
+   ],
+   "collection": [
+    "chords",
+    "ambient",
+    "progressive",
+    "reverse-midi"
+   ],
+   "pkgPaths": [
+    "tools/extensions/chords/package.json",
+    "tools/extensions/ambient/package.json",
+    "tools/extensions/progressive/package.json",
+    "tools/extensions/reverse-midi/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/superhighfives/music",
+   "topics": [
+    "education",
+    "music",
+    "production"
+   ]
+  },
+  {
+   "id": "gh:philtzjp/live-connector",
+   "name": "Connector",
+   "author": "Philtz",
+   "description": "An MCP server that lets AI agents read and write an Ableton Live Set as a graph.",
+   "source": "github",
+   "getUrl": "https://github.com/philtzjp/live-connector/releases/download/v3.2.2/live-connector-3.2.2.ablx",
+   "url": "https://github.com/philtzjp/live-connector",
+   "repo": "philtzjp/live-connector",
+   "stars": 12,
+   "downloads": 74,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "AI",
+    "Integration"
+   ],
+   "updatedAt": "2026-10-17T00:07:20Z",
+   "createdAt": "2026-06-27T09:34:38Z",
+   "latestVersion": "v3.2.2",
+   "assets": [
+    {
+     "name": "live-connector-3.2.2.ablx",
+     "url": "https://github.com/philtzjp/live-connector/releases/download/v3.2.2/live-connector-3.2.2.ablx",
+     "size": 360460,
+     "downloads": 13,
+     "tag": "v3.2.2",
+     "publishedAt": "2026-09-27T10:40:28Z"
+    },
+    {
+     "name": "live-connector-3.0.0.ablx",
+     "url": "https://github.com/philtzjp/live-connector/releases/download/v3.0.0/live-connector-3.0.0.ablx",
+     "size": 344408,
+     "downloads": 33,
+     "tag": "v3.0.0",
+     "publishedAt": "2026-07-03T09:42:03Z"
+    },
+    {
+     "name": "live-connector-2.17.18.ablx",
+     "url": "https://github.com/philtzjp/live-connector/releases/download/v2.17.18/live-connector-2.17.18.ablx",
+     "size": 355058,
+     "downloads": 2,
+     "tag": "v2.17.18",
+     "publishedAt": "2026-07-03T03:15:31Z"
+    },
+    {
+     "name": "live-connector-2.17.17.ablx",
+     "url": "https://github.com/philtzjp/live-connector/releases/download/v2.17.17/live-connector-2.17.17.ablx",
+     "size": 355499,
+     "downloads": 2,
+     "tag": "v2.17.17",
+     "publishedAt": "2026-07-02T07:56:57Z"
+    },
+    {
+     "name": "live-connector-2.17.1.ablx",
+     "url": "https://github.com/philtzjp/live-connector/releases/download/v2.17.1/live-connector-2.17.1.ablx",
+     "size": 351066,
+     "downloads": 2,
+     "tag": "v2.17.1",
+     "publishedAt": "2026-07-02T06:02:13Z"
+    }
+   ],
+   "pkgPaths": [
+    "apps/extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/philtzjp/live-connector",
+   "topics": [
+    "ableton",
+    "ableton-extensions",
+    "ableton-live",
+    "abletonosc",
+    "ai-agents",
+    "claude",
+    "cypher",
+    "daw",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "music-production",
+    "osc",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:ava-gunn/minilogue-viewer",
+   "name": "minilogue xd viewer",
+   "author": "Ava",
+   "description": "A Minilogue XD patch viewer and maker",
+   "source": "github",
+   "getUrl": "https://github.com/ava-gunn/minilogue-viewer/releases/download/ableton-v4.7.0/minilogue-xd-viewer-ableton-v4.7.0.ablx",
+   "url": "https://github.com/ava-gunn/minilogue-viewer",
+   "repo": "ava-gunn/minilogue-viewer",
+   "stars": 2,
+   "downloads": 74,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-07-23T04:08:45Z",
+   "createdAt": "2026-06-24T21:36:46Z",
+   "latestVersion": "ableton-v4.7.0",
+   "assets": [
+    {
+     "name": "minilogue-xd-viewer-ableton-v4.7.0.ablx",
+     "url": "https://github.com/ava-gunn/minilogue-viewer/releases/download/ableton-v4.7.0/minilogue-xd-viewer-ableton-v4.7.0.ablx",
+     "size": 97336,
+     "downloads": 35,
+     "tag": "ableton-v4.7.0",
+     "publishedAt": "2026-07-23T04:09:15Z"
+    },
+    {
+     "name": "minilogue-xd-viewer-ableton-v4.6.0.ablx",
+     "url": "https://github.com/ava-gunn/minilogue-viewer/releases/download/ableton-v4.6.0/minilogue-xd-viewer-ableton-v4.6.0.ablx",
+     "size": 97312,
+     "downloads": 3,
+     "tag": "ableton-v4.6.0",
+     "publishedAt": "2026-07-23T03:34:22Z"
+    },
+    {
+     "name": "minilogue-xd-viewer-ableton-v4.5.0.ablx",
+     "url": "https://github.com/ava-gunn/minilogue-viewer/releases/download/ableton-v4.5.0/minilogue-xd-viewer-ableton-v4.5.0.ablx",
+     "size": 96997,
+     "downloads": 4,
+     "tag": "ableton-v4.5.0",
+     "publishedAt": "2026-07-23T03:16:24Z"
+    },
+    {
+     "name": "minilogue-xd-viewer-ableton-v4.4.0.ablx",
+     "url": "https://github.com/ava-gunn/minilogue-viewer/releases/download/ableton-v4.4.0/minilogue-xd-viewer-ableton-v4.4.0.ablx",
+     "size": 97002,
+     "downloads": 2,
+     "tag": "ableton-v4.4.0",
+     "publishedAt": "2026-07-23T02:57:58Z"
+    },
+    {
+     "name": "minilogue-xd-viewer-ableton-v4.3.0.ablx",
+     "url": "https://github.com/ava-gunn/minilogue-viewer/releases/download/ableton-v4.3.0/minilogue-xd-viewer-ableton-v4.3.0.ablx",
+     "size": 97002,
+     "downloads": 1,
+     "tag": "ableton-v4.3.0",
+     "publishedAt": "2026-07-23T02:48:05Z"
+    }
+   ],
+   "pkgPaths": [
+    "ableton/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/ava-gunn/minilogue-viewer"
+  },
+  {
+   "id": "gh:dnvsfn/ableton-pocket-operations",
+   "name": "Pocket Operations",
+   "author": "E. T. Carter",
+   "description": "Pocket Operations — a right-click drum-pattern library extension for Ableton Live 12 (official Extensions SDK). Patterns from Paul Wenzel's Pocket Operations booklet.",
+   "source": "github",
+   "getUrl": "https://github.com/dnvsfn/ableton-pocket-operations/releases/download/v0.1.0/Pocket-Operations-0.1.0.ablx",
+   "url": "https://github.com/dnvsfn/ableton-pocket-operations",
+   "repo": "dnvsfn/ableton-pocket-operations",
+   "stars": 2,
+   "downloads": 72,
+   "license": "NOASSERTION",
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI"
+   ],
+   "updatedAt": "2026-07-09T00:00:58Z",
+   "createdAt": "2026-06-10T19:06:28Z",
+   "latestVersion": "v0.1.0",
+   "assets": [
+    {
+     "name": "Pocket-Operations-0.1.0.ablx",
+     "url": "https://github.com/dnvsfn/ableton-pocket-operations/releases/download/v0.1.0/Pocket-Operations-0.1.0.ablx",
+     "size": 22301,
+     "downloads": 72,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-07-01T00:51:25Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/dnvsfn/ableton-pocket-operations",
+   "topics": [
+    "ableton",
+    "ableton-extension",
+    "ableton-live",
+    "drum-machine",
+    "drum-patterns",
+    "drums",
+    "midi",
+    "music-production",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:withpica/pica-ableton-extension",
+   "name": "PICA — Register Set",
+   "author": "Withpica Ltd",
+   "description": "Register your Ableton Live Set as a work + master recording in PICA, from a right-click (ADR-259 Stage 1).",
+   "source": "github",
+   "getUrl": "https://github.com/withpica/pica-ableton-extension/releases/download/v0.11.7/pica.ablx",
+   "url": "https://github.com/withpica/pica-ableton-extension",
+   "repo": "withpica/pica-ableton-extension",
+   "stars": 2,
+   "downloads": 70,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-12-08T20:55:08Z",
+   "createdAt": "2026-06-06T20:07:46Z",
+   "latestVersion": "v0.11.7",
+   "assets": [
+    {
+     "name": "pica.ablx",
+     "url": "https://github.com/withpica/pica-ableton-extension/releases/download/v0.11.7/pica.ablx",
+     "size": 39958,
+     "downloads": 2,
+     "tag": "v0.11.7",
+     "publishedAt": "2026-12-07T18:12:23Z"
+    },
+    {
+     "name": "pica.ablx",
+     "url": "https://github.com/withpica/pica-ableton-extension/releases/download/v0.11.6/pica.ablx",
+     "size": 39089,
+     "downloads": 5,
+     "tag": "v0.11.6",
+     "publishedAt": "2026-11-27T20:47:34Z"
+    },
+    {
+     "name": "pica.ablx",
+     "url": "https://github.com/withpica/pica-ableton-extension/releases/download/v0.11.5/pica.ablx",
+     "size": 38407,
+     "downloads": 2,
+     "tag": "v0.11.5",
+     "publishedAt": "2026-11-25T09:59:43Z"
+    },
+    {
+     "name": "pica.ablx",
+     "url": "https://github.com/withpica/pica-ableton-extension/releases/download/v0.11.4/pica.ablx",
+     "size": 38546,
+     "downloads": 3,
+     "tag": "v0.11.4",
+     "publishedAt": "2026-11-23T11:27:55Z"
+    },
+    {
+     "name": "pica.ablx",
+     "url": "https://github.com/withpica/pica-ableton-extension/releases/download/v0.10.5/pica.ablx",
+     "size": 32312,
+     "downloads": 35,
+     "tag": "v0.10.5",
+     "publishedAt": "2026-10-31T03:57:43Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/withpica/pica-ableton-extension"
+  },
+  {
+   "id": "gh:fugazi/project-snapshot",
+   "name": "Project Snapshot",
+   "author": "Douglas Fugazi",
+   "description": "📸 Ableton Live extension that generates interactive HTML reports of your Live Set — now with AI-powered creative suggestions via Cloudflare Workers AI.",
+   "source": "github",
+   "getUrl": "https://github.com/fugazi/project-snapshot/releases/download/v1.0.0/project-snapshot.ablx",
+   "url": "https://github.com/fugazi/project-snapshot",
+   "repo": "fugazi/project-snapshot",
+   "stars": 4,
+   "downloads": 66,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Generative",
+    "AI"
+   ],
+   "updatedAt": "2026-10-21T23:10:31Z",
+   "createdAt": "2026-06-07T00:33:42Z",
+   "latestVersion": "v1.0.0",
+   "assets": [
+    {
+     "name": "project-snapshot.ablx",
+     "url": "https://github.com/fugazi/project-snapshot/releases/download/v1.0.0/project-snapshot.ablx",
+     "size": 26061,
+     "downloads": 66,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-06-14T23:43:15Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/fugazi/project-snapshot"
+  },
+  {
+   "id": "gh:jhurlbut/live-clip-tools",
+   "name": "Clip Tools",
+   "author": "jbass",
+   "description": "Free Ableton Live 12 extensions: bulk-export Session View clips to WAV (with optional AI stem separation) and slice clips into 4-bar loops",
+   "source": "github",
+   "getUrl": "https://github.com/jhurlbut/live-clip-tools/releases/download/v0.0.2/Clip-Slicer-0.0.2.ablx",
+   "url": "https://github.com/jhurlbut/live-clip-tools",
+   "repo": "jhurlbut/live-clip-tools",
+   "stars": 0,
+   "downloads": 60,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "AI"
+   ],
+   "updatedAt": "2026-10-28T03:58:51Z",
+   "createdAt": "2026-07-27T07:39:11Z",
+   "latestVersion": "v0.0.2",
+   "assets": [
+    {
+     "name": "Clip-Slicer-0.0.2.ablx",
+     "url": "https://github.com/jhurlbut/live-clip-tools/releases/download/v0.0.2/Clip-Slicer-0.0.2.ablx",
+     "size": 3522130,
+     "downloads": 31,
+     "tag": "v0.0.2",
+     "publishedAt": "2026-08-08T22:26:16Z"
+    },
+    {
+     "name": "Session-Clip-Export-0.0.2.ablx",
+     "url": "https://github.com/jhurlbut/live-clip-tools/releases/download/v0.0.2/Session-Clip-Export-0.0.2.ablx",
+     "size": 3522296,
+     "downloads": 22,
+     "tag": "v0.0.2",
+     "publishedAt": "2026-08-08T22:26:16Z"
+    },
+    {
+     "name": "Clip-Slicer-0.0.1.ablx",
+     "url": "https://github.com/jhurlbut/live-clip-tools/releases/download/v0.0.1/Clip-Slicer-0.0.1.ablx",
+     "size": 3521891,
+     "downloads": 4,
+     "tag": "v0.0.1",
+     "publishedAt": "2026-07-27T07:39:32Z"
+    },
+    {
+     "name": "Session-Clip-Export-0.0.1.ablx",
+     "url": "https://github.com/jhurlbut/live-clip-tools/releases/download/v0.0.1/Session-Clip-Export-0.0.1.ablx",
+     "size": 3522012,
+     "downloads": 3,
+     "tag": "v0.0.1",
+     "publishedAt": "2026-07-27T07:39:32Z"
+    }
+   ],
+   "collection": [
+    "Clip Slicer",
+    "Session Clip Export",
+    "Arrangement to Session"
+   ],
+   "pkgPaths": [
+    "clip-slicer/package.json",
+    "session-clip-export/package.json",
+    "arrangement-to-session/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/jhurlbut/live-clip-tools"
+  },
+  {
+   "id": "gh:23atomist/the-fnk",
+   "name": "The Fnk",
+   "author": "thefck",
+   "description": "The Fnk - For those claudy days - Ableton Extension",
+   "source": "github",
+   "getUrl": "https://github.com/23atomist/the-fnk/releases/download/v0.1.0/ableton-mcp-0.1.0.ablx",
+   "url": "https://github.com/23atomist/the-fnk",
+   "repo": "23atomist/the-fnk",
+   "stars": 1,
+   "downloads": 47,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "AI"
+   ],
+   "updatedAt": "2026-06-05T03:03:13Z",
+   "createdAt": "2026-06-02T18:25:40Z",
+   "latestVersion": "v0.1.0",
+   "assets": [
+    {
+     "name": "ableton-mcp-0.1.0.ablx",
+     "url": "https://github.com/23atomist/the-fnk/releases/download/v0.1.0/ableton-mcp-0.1.0.ablx",
+     "size": 5165953,
+     "downloads": 47,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-06-05T01:53:00Z"
+    }
+   ],
+   "collection": [
+    "Ableton MCP",
+    "Warp Mode",
+    "Audio Clip creator",
+    "Modal Dialog",
+    "Context Menu",
+    "Strip Silence",
+    "Progress Dialog",
+    "arrangement-selection"
+   ],
+   "pkgPaths": [
+    "ableton-mcp/package.json",
+    "extensions/examples/warpMode/package.json",
+    "extensions/examples/audio-clips/package.json",
+    "extensions/examples/modal-dialog/package.json",
+    "extensions/examples/context-menu/package.json",
+    "extensions/examples/strip-silence/package.json",
+    "extensions/examples/progress-dialog/package.json",
+    "extensions/examples/arrangementselection/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/23atomist/the-fnk"
+  },
+  {
+   "id": "gh:adriananders/ableton-polyend-tracker-pattern-converter",
+   "name": "Polyend Tracker Pattern Converter",
+   "author": "Adrian Anders",
+   "description": "Ableton Live extension to bi-directionally convert patterns between Live and Polyend Tracker",
+   "source": "github",
+   "getUrl": "https://github.com/adriananders/ableton-polyend-tracker-pattern-converter/releases/download/v1.0.2/Polyend-Tracker-Pattern-Converter-1.0.2.ablx",
+   "url": "https://github.com/adriananders/ableton-polyend-tracker-pattern-converter",
+   "repo": "adriananders/ableton-polyend-tracker-pattern-converter",
+   "stars": 7,
+   "downloads": 45,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Integration"
+   ],
+   "updatedAt": "2026-07-22T02:22:55Z",
+   "createdAt": "2026-07-03T17:38:55Z",
+   "latestVersion": "v1.0.2",
+   "assets": [
+    {
+     "name": "Polyend-Tracker-Pattern-Converter-1.0.2.ablx",
+     "url": "https://github.com/adriananders/ableton-polyend-tracker-pattern-converter/releases/download/v1.0.2/Polyend-Tracker-Pattern-Converter-1.0.2.ablx",
+     "size": 96611,
+     "downloads": 40,
+     "tag": "v1.0.2",
+     "publishedAt": "2026-07-22T02:22:55Z"
+    },
+    {
+     "name": "polyend-tracker-pattern-converter-1.0.0.ablx",
+     "url": "https://github.com/adriananders/ableton-polyend-tracker-pattern-converter/releases/download/v1.0.1/polyend-tracker-pattern-converter-1.0.0.ablx",
+     "size": 96615,
+     "downloads": 3,
+     "tag": "v1.0.1",
+     "publishedAt": "2026-07-21T23:48:41Z"
+    },
+    {
+     "name": "polyend-tracker-pattern-converter-1.0.0.ablx",
+     "url": "https://github.com/adriananders/ableton-polyend-tracker-pattern-converter/releases/download/v1.0.0/polyend-tracker-pattern-converter-1.0.0.ablx",
+     "size": 96357,
+     "downloads": 2,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-07-19T22:44:06Z"
+    }
+   ],
+   "pkgPaths": [
+    "src/extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/adriananders/ableton-polyend-tracker-pattern-converter"
+  },
+  {
+   "id": "gh:alex-boulanger/serein-devices-isobare",
+   "name": "Isobare",
+   "author": "Serein Devices",
+   "description": "",
+   "source": "github",
+   "getUrl": "https://github.com/alex-boulanger/serein-devices-isobare/releases/download/v1.0.0/Isobare-1.0.0.ablx",
+   "url": "https://github.com/alex-boulanger/serein-devices-isobare",
+   "repo": "alex-boulanger/serein-devices-isobare",
+   "stars": 0,
+   "downloads": 43,
+   "license": "Apache-2.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-08-17T09:07:23Z",
+   "createdAt": "2026-08-15T19:04:20Z",
+   "latestVersion": "v1.0.0",
+   "assets": [
+    {
+     "name": "Isobare-1.0.0.ablx",
+     "url": "https://github.com/alex-boulanger/serein-devices-isobare/releases/download/v1.0.0/Isobare-1.0.0.ablx",
+     "size": 61767,
+     "downloads": 34,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-08-17T09:07:25Z"
+    },
+    {
+     "name": "Isobare.ablx",
+     "url": "https://github.com/alex-boulanger/serein-devices-isobare/releases/download/v1.0.0/Isobare.ablx",
+     "size": 61767,
+     "downloads": 4,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-08-17T09:07:25Z"
+    },
+    {
+     "name": "Isobare-0.1.2.ablx",
+     "url": "https://github.com/alex-boulanger/serein-devices-isobare/releases/download/v0.1.2/Isobare-0.1.2.ablx",
+     "size": 59387,
+     "downloads": 1,
+     "tag": "v0.1.2",
+     "publishedAt": "2026-08-16T16:36:05Z"
+    },
+    {
+     "name": "Isobare.ablx",
+     "url": "https://github.com/alex-boulanger/serein-devices-isobare/releases/download/v0.1.2/Isobare.ablx",
+     "size": 59387,
+     "downloads": 1,
+     "tag": "v0.1.2",
+     "publishedAt": "2026-08-16T16:36:05Z"
+    },
+    {
+     "name": "Isobare-0.1.1.ablx",
+     "url": "https://github.com/alex-boulanger/serein-devices-isobare/releases/download/v0.1.1/Isobare-0.1.1.ablx",
+     "size": 58602,
+     "downloads": 2,
+     "tag": "v0.1.1",
+     "publishedAt": "2026-08-16T15:29:25Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/alex-boulanger/serein-devices-isobare"
+  },
+  {
+   "id": "gh:jasper-zheng/ableton-sdk-mcp",
+   "name": "Agent Kernel",
+   "author": "Jasper Shuoyang Zheng",
+   "description": "Allowing LLM to operates Live by TypeScript commands, made via Ableton Extensions SDK",
+   "source": "github",
+   "getUrl": "https://github.com/jasper-zheng/ableton-sdk-mcp/releases/download/v0.0.1/ableton-agent-kernel-0.0.1.ablx",
+   "url": "https://github.com/jasper-zheng/ableton-sdk-mcp",
+   "repo": "jasper-zheng/ableton-sdk-mcp",
+   "stars": 20,
+   "downloads": 39,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "AI"
+   ],
+   "updatedAt": "2026-06-15T19:43:10Z",
+   "createdAt": "2026-06-06T18:03:29Z",
+   "latestVersion": "v0.0.1",
+   "assets": [
+    {
+     "name": "ableton-agent-kernel-0.0.1.ablx",
+     "url": "https://github.com/jasper-zheng/ableton-sdk-mcp/releases/download/v0.0.1/ableton-agent-kernel-0.0.1.ablx",
+     "size": 84881,
+     "downloads": 39,
+     "tag": "v0.0.1",
+     "publishedAt": "2026-06-07T10:13:08Z"
+    }
+   ],
+   "pkgPaths": [
+    "kernel/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/jasper-zheng/ableton-sdk-mcp"
+  },
+  {
+   "id": "gh:xoravassi/Ableton-Live-to-GP5",
+   "name": "To Gp5",
+   "author": "Vassi",
+   "description": "Automatically convert all the midi tracks of an Ableton Live file to a Guitar Pro 5 file format",
+   "source": "github",
+   "getUrl": "https://github.com/xoravassi/Ableton-Live-to-GP5/releases/download/v1.6.1/Ableton-Live-to-GP5.ablx",
+   "url": "https://github.com/xoravassi/Ableton-Live-to-GP5",
+   "repo": "xoravassi/Ableton-Live-to-GP5",
+   "stars": 1,
+   "downloads": 39,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Workflow"
+   ],
+   "updatedAt": "2026-07-15T13:47:33Z",
+   "createdAt": "2026-06-11T12:03:14Z",
+   "latestVersion": "v1.6.1",
+   "assets": [
+    {
+     "name": "Ableton-Live-to-GP5.ablx",
+     "url": "https://github.com/xoravassi/Ableton-Live-to-GP5/releases/download/v1.6.1/Ableton-Live-to-GP5.ablx",
+     "size": 489347,
+     "downloads": 38,
+     "tag": "v1.6.1",
+     "publishedAt": "2026-06-15T10:46:29Z"
+    },
+    {
+     "name": "Ableton-Live-to-GP5.ablx",
+     "url": "https://github.com/xoravassi/Ableton-Live-to-GP5/releases/download/v1.5.0/Ableton-Live-to-GP5.ablx",
+     "size": 54915,
+     "downloads": 1,
+     "tag": "v1.5.0",
+     "publishedAt": "2026-06-14T18:49:11Z"
+    },
+    {
+     "name": "Ableton-Live-to-GP5.ablx",
+     "url": "https://github.com/xoravassi/Ableton-Live-to-GP5/releases/download/v1.4.0/Ableton-Live-to-GP5.ablx",
+     "size": 40393,
+     "downloads": 0,
+     "tag": "v1.4.0",
+     "publishedAt": "2026-06-14T11:50:25Z"
+    },
+    {
+     "name": "Ableton-Live-to-GP5.ablx",
+     "url": "https://github.com/xoravassi/Ableton-Live-to-GP5/releases/download/v1.3.4/Ableton-Live-to-GP5.ablx",
+     "size": 29177,
+     "downloads": 0,
+     "tag": "v1.3.4",
+     "publishedAt": "2026-06-14T06:49:53Z"
+    },
+    {
+     "name": "Ableton-Live-to-GP5.ablx",
+     "url": "https://github.com/xoravassi/Ableton-Live-to-GP5/releases/download/v1.3.1/Ableton-Live-to-GP5.ablx",
+     "size": 28576,
+     "downloads": 0,
+     "tag": "v1.3.1",
+     "publishedAt": "2026-06-12T21:19:42Z"
+    }
+   ],
+   "pkgPaths": [
+    "extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/xoravassi/Ableton-Live-to-GP5",
+   "topics": [
+    "ableton",
+    "abletonlive",
+    "gp5",
+    "guitarpro",
+    "midi",
+    "music",
+    "production",
+    "tabs"
+   ]
+  },
+  {
+   "id": "gh:higedance/pictLense",
+   "name": "pictLense",
+   "author": "higedance",
+   "description": "Ableton Live Extension built with Ableton Extensions SDK — attach photos and memos to tracks",
+   "source": "github",
+   "getUrl": "https://github.com/higedance/pictLense/releases/download/v0.1/pictLense.ablx",
+   "url": "https://github.com/higedance/pictLense",
+   "repo": "higedance/pictLense",
+   "stars": 1,
+   "downloads": 30,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-07T09:17:11Z",
+   "createdAt": "2026-06-06T10:04:24Z",
+   "latestVersion": "v0.1",
+   "assets": [
+    {
+     "name": "pictLense.ablx",
+     "url": "https://github.com/higedance/pictLense/releases/download/v0.1/pictLense.ablx",
+     "size": 11925,
+     "downloads": 30,
+     "tag": "v0.1",
+     "publishedAt": "2026-06-07T09:17:11Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/higedance/pictLense",
+   "topics": [
+    "ableton",
+    "ableton-extension",
+    "ableton-extensions-sdk",
+    "ableton-live",
+    "extension",
+    "memo",
+    "photo"
+   ]
+  },
+  {
+   "id": "gh:songdsp/live-to-wwise",
+   "name": "To Wwise",
+   "author": "Songyuan Shi",
+   "description": "Ableton Live Extension that communicates with audio middleware",
+   "source": "github",
+   "getUrl": "https://github.com/songdsp/live-to-wwise/releases/download/Installer/live-to-wwise-1.0.0.ablx",
+   "url": "https://github.com/songdsp/live-to-wwise",
+   "repo": "songdsp/live-to-wwise",
+   "stars": 1,
+   "downloads": 19,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Integration"
+   ],
+   "updatedAt": "2026-07-21T22:40:09Z",
+   "createdAt": "2026-07-21T22:15:42Z",
+   "latestVersion": "Installer",
+   "assets": [
+    {
+     "name": "live-to-wwise-1.0.0.ablx",
+     "url": "https://github.com/songdsp/live-to-wwise/releases/download/Installer/live-to-wwise-1.0.0.ablx",
+     "size": 13502,
+     "downloads": 19,
+     "tag": "Installer",
+     "publishedAt": "2026-07-21T22:20:08Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/songdsp/live-to-wwise"
+  },
+  {
+   "id": "gh:atishm/pluginhell-ableton",
+   "name": "Plugin Hell",
+   "author": "Atish Mehta",
+   "description": "Plugin Hell for Ableton Live: list every plugin in your Set and share it as a pluginhell.io link.",
+   "source": "github",
+   "getUrl": "https://github.com/atishm/pluginhell-ableton/releases/download/v0.1.0/Plugin-Hell-0.1.0.ablx",
+   "url": "https://github.com/atishm/pluginhell-ableton",
+   "repo": "atishm/pluginhell-ableton",
+   "stars": 1,
+   "downloads": 17,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-11-12T01:38:12Z",
+   "createdAt": "2026-11-12T01:37:59Z",
+   "latestVersion": "v0.1.0",
+   "assets": [
+    {
+     "name": "Plugin-Hell-0.1.0.ablx",
+     "url": "https://github.com/atishm/pluginhell-ableton/releases/download/v0.1.0/Plugin-Hell-0.1.0.ablx",
+     "size": 8960,
+     "downloads": 17,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-11-12T01:38:15Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/atishm/pluginhell-ableton"
+  },
+  {
+   "id": "gh:narusenia/humino",
+   "name": "Humino",
+   "author": "humino contributors",
+   "description": "[AISlop] An Ableton Live Extension that makes programmed guitar and piano MIDI sound played. It rewrites the notes of a MIDI clip, adding human variation to timing, velocity, note length and guitar strums.",
+   "source": "github",
+   "getUrl": "https://github.com/narusenia/humino/releases/download/v0.3.0/humino.ablx",
+   "url": "https://github.com/narusenia/humino",
+   "repo": "narusenia/humino",
+   "stars": 0,
+   "downloads": 16,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-11-19T04:52:12Z",
+   "createdAt": "2026-11-18T14:46:51Z",
+   "latestVersion": "v0.3.0",
+   "assets": [
+    {
+     "name": "humino.ablx",
+     "url": "https://github.com/narusenia/humino/releases/download/v0.3.0/humino.ablx",
+     "size": 485946,
+     "downloads": 13,
+     "tag": "v0.3.0",
+     "publishedAt": "2026-11-19T04:52:16Z"
+    },
+    {
+     "name": "humino.ablx",
+     "url": "https://github.com/narusenia/humino/releases/download/v0.2.0/humino.ablx",
+     "size": 478412,
+     "downloads": 2,
+     "tag": "v0.2.0",
+     "publishedAt": "2026-11-18T16:32:53Z"
+    },
+    {
+     "name": "humino.ablx",
+     "url": "https://github.com/narusenia/humino/releases/download/v0.1.0/humino.ablx",
+     "size": 477813,
+     "downloads": 1,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-11-18T15:52:33Z"
+    }
+   ],
+   "pkgPaths": [
+    "packages/extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/narusenia/humino"
+  },
+  {
+   "id": "gh:MusicProWorkshop/ableton-clip-twins",
+   "name": "Clip Twins",
+   "author": "Ishai",
+   "description": "",
+   "source": "github",
+   "getUrl": "https://github.com/MusicProWorkshop/ableton-clip-twins/releases/download/v0.1.0/clip-twins.ablx",
+   "url": "https://github.com/MusicProWorkshop/ableton-clip-twins",
+   "repo": "MusicProWorkshop/ableton-clip-twins",
+   "stars": 0,
+   "downloads": 15,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-11-17T19:29:31Z",
+   "createdAt": "2026-11-10T23:39:11Z",
+   "latestVersion": "v0.1.0",
+   "assets": [
+    {
+     "name": "clip-twins.ablx",
+     "url": "https://github.com/MusicProWorkshop/ableton-clip-twins/releases/download/v0.1.0/clip-twins.ablx",
+     "size": 10571,
+     "downloads": 15,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-11-17T19:29:35Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/MusicProWorkshop/ableton-clip-twins"
+  },
+  {
+   "id": "gh:valenfys/strudel-live",
+   "name": "Strudel Live",
+   "author": "Val Enfys",
+   "description": "Ableton Live extension that renders Strudel live-coding patterns into audio clips, with the code embedded in each clip's WAV",
+   "source": "github",
+   "getUrl": "https://github.com/valenfys/strudel-live/releases/download/v0.1.0/Strudel-Live-0.1.0.ablx",
+   "url": "https://github.com/valenfys/strudel-live",
+   "repo": "valenfys/strudel-live",
+   "stars": 4,
+   "downloads": 6,
+   "license": "AGPL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio"
+   ],
+   "updatedAt": "2026-10-17T10:44:26Z",
+   "createdAt": "2026-10-13T21:13:37Z",
+   "latestVersion": "v0.1.0",
+   "assets": [
+    {
+     "name": "Strudel-Live-0.1.0.ablx",
+     "url": "https://github.com/valenfys/strudel-live/releases/download/v0.1.0/Strudel-Live-0.1.0.ablx",
+     "size": 622803,
+     "downloads": 6,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-10-17T10:44:28Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json",
+    "ci/ableton-sdk-stub/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/valenfys/strudel-live",
+   "topics": [
+    "ableton-live",
+    "audio",
+    "live-coding",
+    "music",
+    "strudel"
+   ]
+  },
+  {
+   "id": "gh:ulm0/ableton-live-mcp",
+   "name": "Ableton Live MCP",
+   "author": "ulm0",
+   "description": "MCP server for Ableton Live 12, embedded in a Live Extension (official Extensions SDK)",
+   "source": "github",
+   "getUrl": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.1.0/Ableton-Live-MCP-1.1.0.ablx",
+   "url": "https://github.com/ulm0/ableton-live-mcp",
+   "repo": "ulm0/ableton-live-mcp",
+   "stars": 4,
+   "downloads": 5,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "AI"
+   ],
+   "updatedAt": "2026-12-08T20:44:17Z",
+   "createdAt": "2026-08-24T20:37:13Z",
+   "latestVersion": "v1.1.0",
+   "assets": [
+    {
+     "name": "Ableton-Live-MCP-1.1.0.ablx",
+     "url": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.1.0/Ableton-Live-MCP-1.1.0.ablx",
+     "size": 268488,
+     "downloads": 4,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-12-06T04:02:17Z"
+    },
+    {
+     "name": "Ableton-Live-MCP-1.0.0.ablx",
+     "url": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.0.0/Ableton-Live-MCP-1.0.0.ablx",
+     "size": 268484,
+     "downloads": 1,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-12-06T03:50:49Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/ulm0/ableton-live-mcp",
+   "topics": [
+    "ableton",
+    "ableton-live",
+    "claude",
+    "claude-code",
+    "mcp",
+    "skills"
+   ]
+  },
+  {
+   "id": "gh:aker-dev/ableton-extension-skill",
+   "name": "Skill",
+   "author": "aker",
+   "description": "Claude Code skill for building Ableton Live extensions with @ableton-extensions/sdk — API & concept references, project templates, a with-skill vs baseline benchmark, and example extensions.",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/aker-dev/ableton-extension-skill",
+   "repo": "aker-dev/ableton-extension-skill",
+   "stars": 21,
+   "downloads": 0,
+   "license": "NOASSERTION",
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "AI"
+   ],
+   "updatedAt": "2026-06-04T11:33:17Z",
+   "createdAt": "2026-06-04T11:24:42Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "collection": [
+    "downloadwav",
+    "URL to Clip",
+    "cyclewarpmode",
+    "fillwithclips",
+    "my-extension"
+   ],
+   "pkgPaths": [
+    "examples/downloadwav/package.json",
+    "examples/url-to-clip/package.json",
+    "examples/cyclewarpmode/package.json",
+    "examples/fillwithclips/package.json",
+    "ableton-extension/assets/templates/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/aker-dev/ableton-extension-skill",
+   "topics": [
+    "ableton",
+    "ableton-extensions",
+    "ableton-live",
+    "ai-agents",
+    "anthropic",
+    "audio",
+    "claude",
+    "claude-code",
+    "claude-skill",
+    "daw",
+    "developer-tools",
+    "music-production",
+    "nodejs",
+    "typescript",
+    "yt-dlp"
+   ]
+  },
+  {
+   "id": "gh:xmllint/ableton-cue-templates",
+   "name": "Cue Templates",
+   "author": "Joe",
+   "description": "Ableton Live Extension — drop genre-specific cue point templates. 33 templates, 6 families.",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/xmllint/ableton-cue-templates",
+   "repo": "xmllint/ableton-cue-templates",
+   "stars": 17,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-07T13:52:45Z",
+   "createdAt": "2026-06-05T22:56:30Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/xmllint/ableton-cue-templates"
+  },
+  {
+   "id": "gh:nonogv/live-agent",
+   "name": "Live Agent",
+   "author": "nonogv",
+   "description": "AI agent for Ableton Live — chat with GPT, Claude, or Gemini to control your session",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/nonogv/live-agent",
+   "repo": "nonogv/live-agent",
+   "stars": 15,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "AI"
+   ],
+   "updatedAt": "2026-06-08T15:00:09Z",
+   "createdAt": "2026-06-04T15:50:24Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/nonogv/live-agent",
+   "topics": [
+    "ableton",
+    "ableton-extensions",
+    "ableton-live",
+    "ai",
+    "anthropic",
+    "extensions-sdk",
+    "gemini",
+    "llm",
+    "openai"
+   ]
+  },
+  {
+   "id": "gh:JefroB/Ableton-Arrangement-Coach",
+   "name": "Arrangement Coach",
+   "author": "TH3RDWAVE.com",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/JefroB/Ableton-Arrangement-Coach",
+   "repo": "JefroB/Ableton-Arrangement-Coach",
+   "stars": 11,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-08-16T20:47:54Z",
+   "createdAt": "2026-06-12T01:55:41Z",
+   "latestVersion": "1.1.1",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/JefroB/Ableton-Arrangement-Coach"
+  },
+  {
+   "id": "gh:lebrunthibault/protocol0",
+   "name": "Protocol 0",
+   "author": "Thibault Lebrun",
+   "description": "Ableton 12 modern keymapper",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/lebrunthibault/protocol0",
+   "repo": "lebrunthibault/protocol0",
+   "stars": 8,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-08-21T10:45:15Z",
+   "createdAt": "2023-06-04T10:28:07Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "src/js-extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/lebrunthibault/protocol0",
+   "topics": [
+    "ableton",
+    "ableton-live",
+    "keyboard-shortcuts",
+    "productivity"
+   ]
+  },
+  {
+   "id": "gh:pnomolos/ableton-extensions-public",
+   "name": "Public",
+   "author": "Arclight",
+   "description": "Ableton Live extension experiments: chord/key analysis, groove transplanting, transient detection, cellular-automata & generative MIDI, and a TidalCycles-flavored live-coding DSL.",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/pnomolos/ableton-extensions-public",
+   "repo": "pnomolos/ableton-extensions-public",
+   "stars": 7,
+   "downloads": 0,
+   "license": "GPL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-04T18:18:12Z",
+   "createdAt": "2026-06-04T05:16:22Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "collection": [
+    "Petri",
+    "Lidal",
+    "Conway Clips",
+    "Harmonic Lens",
+    "Beat Detective",
+    "Groove Transplant"
+   ],
+   "pkgPaths": [
+    "petri/package.json",
+    "lidal/package.json",
+    "conway-clips/package.json",
+    "harmonic-lens/package.json",
+    "beat-detective/package.json",
+    "groove-transplant/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/pnomolos/ableton-extensions-public",
+   "topics": [
+    "ableton",
+    "ableton-extensions",
+    "ableton-live",
+    "audio-analysis",
+    "daw",
+    "extensions-sdk",
+    "generative-music",
+    "live-coding",
+    "midi",
+    "music",
+    "music-theory",
+    "tidalcycles",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:pnomolos/live-wire",
+   "name": "LiveWire",
+   "author": "Phil Schalm",
+   "description": "MCP bridge for Ableton Live — control Live from Claude or any MCP client via a Max for Live proxy and the Ableton Extensions platform",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/pnomolos/live-wire",
+   "repo": "pnomolos/live-wire",
+   "stars": 7,
+   "downloads": 0,
+   "license": "GPL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "AI"
+   ],
+   "updatedAt": "2026-06-05T06:03:59Z",
+   "createdAt": "2026-06-05T06:03:56Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/pnomolos/live-wire"
+  },
+  {
+   "id": "gh:samarthmahendraneu/cadence-live",
+   "name": "Cadence",
+   "author": "Samarth Mahendra",
+   "description": "Cadence v2.0 — Claude Code / Antigravity for Ableton Live 12. Web Studio, CLI/TUI, Sampled Kits & VST3 Indexer, Broadcast LUFS DSP & Loopback MCP.",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/samarthmahendraneu/cadence-live",
+   "repo": "samarthmahendraneu/cadence-live",
+   "stars": 5,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "AI"
+   ],
+   "updatedAt": "2026-12-09T02:57:19Z",
+   "createdAt": "2026-06-08T00:14:13Z",
+   "latestVersion": "2.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/samarthmahendraneu/cadence-live",
+   "topics": [
+    "ableton",
+    "ableton-live",
+    "ai-music",
+    "daw",
+    "mcp",
+    "music-production",
+    "osc",
+    "typescript"
+   ]
+  },
+  {
+   "id": "gh:danthompson41/Ableton-Extensions",
+   "name": "Ableton Extensions",
+   "author": "Ableton Extensions Examples",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/danthompson41/Ableton-Extensions",
+   "repo": "danthompson41/Ableton-Extensions",
+   "stars": 5,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-22T00:48:04Z",
+   "createdAt": "2026-06-03T13:13:13Z",
+   "latestVersion": "0.0.1",
+   "assets": [],
+   "collection": [
+    "MLR — Grid Slicer",
+    "Move Export — Ableton Move Set Exporter",
+    "Project Sync — Metadata Inspector"
+   ],
+   "pkgPaths": [
+    "mlr/package.json",
+    "move_export/package.json",
+    "project_sync/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/danthompson41/Ableton-Extensions"
+  },
+  {
+   "id": "gh:XTERMINATORAPPS/Ableton-Extensions-Python-SDK",
+   "name": "Python Bridge",
+   "author": "XTERMINATORAPPS",
+   "description": "Write Ableton Live extensions in Python. By XTERMINATORAPPS (xterminatorapps.shop)",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/XTERMINATORAPPS/Ableton-Extensions-Python-SDK",
+   "repo": "XTERMINATORAPPS/Ableton-Extensions-Python-SDK",
+   "stars": 5,
+   "downloads": 0,
+   "license": "NOASSERTION",
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-09T17:23:24Z",
+   "createdAt": "2026-06-09T17:19:27Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "bridge-app/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/XTERMINATORAPPS/Ableton-Extensions-Python-SDK",
+   "topics": [
+    "ableton",
+    "ableton-live",
+    "max-for-live",
+    "midi",
+    "music-production",
+    "python",
+    "sdk"
+   ]
+  },
+  {
+   "id": "gh:adamjmurray/ableton-extensions-experiments",
+   "name": "Experiments",
+   "author": "Adam Murray",
+   "description": "A collection of Ableton Live Extensions",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/adamjmurray/ableton-extensions-experiments",
+   "repo": "adamjmurray/ableton-extensions-experiments",
+   "stars": 4,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Generative"
+   ],
+   "updatedAt": "2026-06-25T05:12:01Z",
+   "createdAt": "2026-06-25T03:12:01Z",
+   "latestVersion": "0.0.1",
+   "assets": [],
+   "collection": [
+    "Mutate",
+    "Notation",
+    "Drum Rack Jumbler"
+   ],
+   "pkgPaths": [
+    "mutate-extension/package.json",
+    "notation-extension/package.json",
+    "drum-rack-jumbler-extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/adamjmurray/ableton-extensions-experiments",
+   "topics": [
+    "ableton",
+    "extensions"
+   ]
+  },
+  {
+   "id": "gh:thejadalmasri/motif_hack",
+   "name": "Ainewplugextension",
+   "author": "chrispowers",
+   "description": "AI-powered audio generation plugin for Ableton Live, with Stable Audio 3 LoRA fine-tuned on Arabic maqam — Hackathon proof of concept",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/thejadalmasri/motif_hack",
+   "repo": "thejadalmasri/motif_hack",
+   "stars": 4,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Generative"
+   ],
+   "updatedAt": "2026-06-11T18:00:10Z",
+   "createdAt": "2026-06-09T21:52:57Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "plugin/AbletonExtension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/thejadalmasri/motif_hack"
+  },
+  {
+   "id": "gh:Verbalize-public/qa-ableton-extension-sdk",
+   "name": "Qa Tempo Tap Starter",
+   "author": "QuantumAudio",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/Verbalize-public/qa-ableton-extension-sdk",
+   "repo": "Verbalize-public/qa-ableton-extension-sdk",
+   "stars": 3,
+   "downloads": 0,
+   "license": "NOASSERTION",
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-07-01T23:04:25Z",
+   "createdAt": "2026-06-11T16:38:57Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "examples/starter-extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/Verbalize-public/qa-ableton-extension-sdk"
+  },
+  {
+   "id": "gh:7g3n/chord-extension",
+   "name": "Chord",
+   "author": "Nagisa Dozono",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/7g3n/chord-extension",
+   "repo": "7g3n/chord-extension",
+   "stars": 2,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-06T07:53:49Z",
+   "createdAt": "2026-06-06T06:16:45Z",
+   "latestVersion": "1.0.5",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/7g3n/chord-extension"
+  },
+  {
+   "id": "gh:the3asic/ableton-extensions-sdk-agent-skill",
+   "name": "Minimal Extension",
+   "author": "Your Name",
+   "description": "Agent skill for Ableton Live Extensions SDK projects",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/the3asic/ableton-extensions-sdk-agent-skill",
+   "repo": "the3asic/ableton-extensions-sdk-agent-skill",
+   "stars": 2,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "AI",
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-03T16:42:43Z",
+   "createdAt": "2026-06-03T14:01:01Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "skills/ableton-extensions-sdk/assets/templates/minimal-extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/the3asic/ableton-extensions-sdk-agent-skill"
+  },
+  {
+   "id": "gh:Frenzyz/neural-midi",
+   "name": "Neural Midi",
+   "author": "Frenzyz",
+   "description": "On-device ML melody generation for Ableton Live — an Extensions SDK project inspired by MIDI Wizard",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/Frenzyz/neural-midi",
+   "repo": "Frenzyz/neural-midi",
+   "stars": 1,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Generative"
+   ],
+   "updatedAt": "2026-06-25T19:48:17Z",
+   "createdAt": "2026-06-22T01:29:25Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/Frenzyz/neural-midi"
+  },
+  {
+   "id": "gh:yosshibox/auto-strings-generator",
+   "name": "Auto Strings Generator",
+   "author": "Codex",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/yosshibox/auto-strings-generator",
+   "repo": "yosshibox/auto-strings-generator",
+   "stars": 1,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Generative"
+   ],
+   "updatedAt": "2026-06-30T05:57:33Z",
+   "createdAt": "2026-06-03T04:06:55Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/yosshibox/auto-strings-generator"
+  },
+  {
+   "id": "gh:magicspon/typesynesthesia",
+   "name": "CodeSong",
+   "author": "magicspon",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/magicspon/typesynesthesia",
+   "repo": "magicspon/typesynesthesia",
+   "stars": 1,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-11-13T23:52:41Z",
+   "createdAt": "2026-08-30T16:27:04Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "apps/codesong/live/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/magicspon/typesynesthesia"
+  },
+  {
+   "id": "gh:Hirohito-Homma/AbletonGPT0.2",
+   "name": "AbletonGPT",
+   "author": "AbletonGPT",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/Hirohito-Homma/AbletonGPT0.2",
+   "repo": "Hirohito-Homma/AbletonGPT0.2",
+   "stars": 1,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-11-08T19:27:17Z",
+   "createdAt": "2026-07-19T03:01:52Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "extensions/AbletonGPT/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/Hirohito-Homma/AbletonGPT0.2"
+  },
+  {
+   "id": "gh:cluuless/Stem-Export-Helper",
+   "name": "Stem Export Helper",
+   "author": "Cris Luu",
+   "description": "An Ableton Extension to help with stem export management",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/cluuless/Stem-Export-Helper",
+   "repo": "cluuless/Stem-Export-Helper",
+   "stars": 0,
+   "downloads": 0,
+   "license": "AGPL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-10T00:31:05Z",
+   "createdAt": "2026-06-09T20:47:31Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/cluuless/Stem-Export-Helper"
+  },
+  {
+   "id": "gh:parth166/unfold",
+   "name": "Track Selection",
+   "author": "hackathon",
+   "description": "Unfold — Ableton Live 12 extension that drops AI-generated clips into your arrangement via a 2-D exploration map (Magenta-RT + Stable Audio 3)",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/parth166/unfold",
+   "repo": "parth166/unfold",
+   "stars": 0,
+   "downloads": 0,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "Generative"
+   ],
+   "updatedAt": "2026-06-07T18:16:39Z",
+   "createdAt": "2026-06-07T16:01:10Z",
+   "latestVersion": "0.0.1",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/parth166/unfold"
+  },
+  {
+   "id": "gh:2nist/ableton-agent-toolkit",
+   "name": "Agent Toolkit",
+   "author": "Matthew",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/2nist/ableton-agent-toolkit",
+   "repo": "2nist/ableton-agent-toolkit",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "AI"
+   ],
+   "updatedAt": "2026-11-04T18:02:40Z",
+   "createdAt": "2026-07-14T20:33:41Z",
+   "latestVersion": "0.0.1",
+   "assets": [],
+   "collection": [
+    "Hello World",
+    "Drum Studio",
+    "Chord Assistant",
+    "TrackDraft Bridge",
+    "Progression Studio"
+   ],
+   "pkgPaths": [
+    "templates/extension-basic/templates/package.json.ejs",
+    "extensions/hello-world/package.json",
+    "packages/drum-rack-kit/package.json",
+    "extensions/drum-studio/package.json",
+    "extensions/chord-assistant/package.json",
+    "extensions/trackdraft-bridge/package.json",
+    "extensions/progression-studio/package.json",
+    "packages/test-harness/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/2nist/ableton-agent-toolkit"
+  },
+  {
+   "id": "gh:juanmartin/ClipSync",
+   "name": "ClipSync",
+   "author": "jaunmatrin",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/juanmartin/ClipSync",
+   "repo": "juanmartin/ClipSync",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-05T01:30:04Z",
+   "createdAt": "2026-06-05T01:27:50Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/juanmartin/ClipSync"
+  },
+  {
+   "id": "gh:squirmlabs/gainstage-audio-and-midi",
+   "name": "GainStage Audio & MIDI",
+   "author": "SQWRM",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/squirmlabs/gainstage-audio-and-midi",
+   "repo": "squirmlabs/gainstage-audio-and-midi",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-09-16T07:19:48Z",
+   "createdAt": "2026-09-03T16:08:02Z",
+   "latestVersion": "1.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/squirmlabs/gainstage-audio-and-midi"
+  },
+  {
+   "id": "gh:GiesN/syntrx-II-abelton-midi-extension",
+   "name": "SYNTRX II Joystick Modulator",
+   "author": "Nils Gies",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/GiesN/syntrx-II-abelton-midi-extension",
+   "repo": "GiesN/syntrx-II-abelton-midi-extension",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI"
+   ],
+   "updatedAt": "2026-07-13T18:48:36Z",
+   "createdAt": "2026-07-13T11:40:30Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/GiesN/syntrx-II-abelton-midi-extension"
+  },
+  {
+   "id": "gh:boostem/SuperBeatMakerRPG-Ableton-Extension",
+   "name": "Super Beat Maker",
+   "author": "boostem",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/boostem/SuperBeatMakerRPG-Ableton-Extension",
+   "repo": "boostem/SuperBeatMakerRPG-Ableton-Extension",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-06T19:13:14Z",
+   "createdAt": "2026-06-06T19:12:57Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/boostem/SuperBeatMakerRPG-Ableton-Extension"
+  },
+  {
+   "id": "gh:bassmicrobe/ableton_todo",
+   "name": "Track Notes",
+   "author": "takahashitoru",
+   "description": "Ableton LiveのトラックごとにメモとTODOを保存する拡張機能。トラック名の変更、グループ内の一覧表示、保存履歴の閲覧・復元に対応し、データをプロジェクト単位でSQLiteに保存。",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/bassmicrobe/ableton_todo",
+   "repo": "bassmicrobe/ableton_todo",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI",
+    "Workflow"
+   ],
+   "updatedAt": "2026-10-28T20:32:38Z",
+   "createdAt": "2026-06-02T17:47:48Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/bassmicrobe/ableton_todo"
+  },
+  {
+   "id": "gh:nrthbound/quickclip",
+   "name": "QuickClip",
+   "author": "Travis Ray",
+   "description": "A very simple way to drop a 4, 8, or 16 bar MIDI clip instantly — loop disabled by default. You also have Pan presets for quick panning.",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/nrthbound/quickclip",
+   "repo": "nrthbound/quickclip",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "MIDI"
+   ],
+   "updatedAt": "2026-07-02T16:56:50Z",
+   "createdAt": "2026-07-02T14:39:51Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/nrthbound/quickclip"
+  },
+  {
+   "id": "gh:shatakaan/ableton-live-extensions",
+   "name": "Ableton Live Extensions",
+   "author": "Andreas",
+   "description": "Custom extensions for Ableton Live 12 — download .ablx files and install directly",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/shatakaan/ableton-live-extensions",
+   "repo": "shatakaan/ableton-live-extensions",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-14T22:49:59Z",
+   "createdAt": "2026-06-08T09:47:49Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "collection": [
+    "Cue Templates",
+    "Snare Roll Builder"
+   ],
+   "pkgPaths": [
+    "cue-templates/package.json",
+    "snare-roll-builder/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/shatakaan/ableton-live-extensions"
+  },
+  {
+   "id": "gh:subtraktive/ableton-extensions",
+   "name": "Clip Exporter",
+   "author": "subtraktive",
+   "description": "A repo for Ableton based extensions",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/subtraktive/ableton-extensions",
+   "repo": "subtraktive/ableton-extensions",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-06-09T04:55:42Z",
+   "createdAt": "2026-06-09T04:31:13Z",
+   "latestVersion": "1.0.0",
+   "assets": [],
+   "pkgPaths": [
+    "track-clips-exporter/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/subtraktive/ableton-extensions"
+  },
+  {
+   "id": "gh:chris-arsenault/ableton-extensions",
+   "name": "Ableton Extensions",
+   "author": "Sulion",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/chris-arsenault/ableton-extensions",
+   "repo": "chris-arsenault/ableton-extensions",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-09-28T20:39:59Z",
+   "createdAt": "2026-06-14T08:06:50Z",
+   "latestVersion": "0.0.0",
+   "assets": [],
+   "collection": [
+    "Send to Sulion",
+    "Pull from Sulion",
+    "Send Arrangement to Sulion"
+   ],
+   "pkgPaths": [
+    "packages/send-to-sulion/package.json",
+    "packages/pull-from-sulion/package.json",
+    "packages/send-arrangement/package.json",
+    "packages/test-host/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/chris-arsenault/ableton-extensions"
+  },
+  {
+   "id": "gh:AliRahimlou/trackOrganizer",
+   "name": "TrackOrganizer Warp Probe",
+   "author": "TrackOrganizer",
+   "description": "",
+   "source": "github",
+   "getUrl": null,
+   "url": "https://github.com/AliRahimlou/trackOrganizer",
+   "repo": "AliRahimlou/trackOrganizer",
+   "stars": 0,
+   "downloads": 0,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Audio"
+   ],
+   "updatedAt": "2026-08-01T19:33:19Z",
+   "createdAt": "2025-03-02T01:48:30Z",
+   "latestVersion": "0.1.0",
+   "assets": [],
+   "pkgPaths": [
+    "tools/ableton-warp-probe/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/AliRahimlou/trackOrganizer"
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "unknown",
+   "getUrl": "https://leodubosc.gumroad.com/l/whats-the-scale",
+   "description": "Detects key, scale or mode, Camelot code and BPM of audio and MIDI clips from the right-click menu.",
+   "id": "seed:whats-the-scale",
+   "name": "What's the Scale",
+   "author": "Léo | NET Production",
+   "url": "https://leodubosc.gumroad.com/l/whats-the-scale",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "unknown",
+   "getUrl": "https://ellismoss.gumroad.com/l/optimizer",
+   "description": "Renames, groups, colour-codes and cleans up a Live Set, and removes unused tracks, devices and clips.",
+   "id": "seed:optimizer",
+   "name": "Optimizer",
+   "author": "ellis moss",
+   "url": "https://ellismoss.gumroad.com/l/optimizer",
+   "categories": [
+    "Workflow"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "free",
+   "getUrl": "https://qwanta.gumroad.com/l/hex",
+   "description": "Audits a session for unused and empty tracks, deactivated notes and muted devices, then removes what you pick.",
+   "id": "seed:hex",
+   "name": "HEX Session Cleaner",
+   "author": "Marco",
+   "url": "https://qwanta.gumroad.com/l/hex",
+   "categories": [
+    "Workflow"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "pwyw",
+   "getUrl": "https://ursarix.gumroad.com/l/modlab",
+   "description": "Plays a MIDI clip through a sample from any Amiga ProTracker module and renders it back as audio.",
+   "id": "seed:modlab",
+   "name": "MODLab",
+   "author": "Karol B",
+   "url": "https://ursarix.gumroad.com/l/modlab",
+   "categories": [
+    "Generative",
+    "Audio"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "pwyw",
+   "getUrl": "https://ursarix.gumroad.com/l/sidlab",
+   "description": "Plays a MIDI clip through an emulated C64 SID sound picked from the High Voltage SID Collection.",
+   "id": "seed:sidlab",
+   "name": "SIDLab",
+   "author": "Karol B",
+   "url": "https://ursarix.gumroad.com/l/sidlab",
+   "categories": [
+    "Generative",
+    "Audio"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "pwyw",
+   "getUrl": "https://ursarix.gumroad.com/l/morphlab",
+   "description": "Morphs one MIDI clip into another with a single control and writes the in-between clips.",
+   "id": "seed:morphlab",
+   "name": "MorphLab",
+   "author": "Karol B",
+   "url": "https://ursarix.gumroad.com/l/morphlab",
+   "categories": [
+    "MIDI",
+    "Generative"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "pwyw",
+   "getUrl": "https://djsamzpaulz.gumroad.com/l/harmony-plus-extension",
+   "description": "Writes chords, melody, bass and arps in your key from a described feeling or a reference artist.",
+   "id": "seed:harmony-plus",
+   "name": "Harmony+",
+   "author": "samzpaul",
+   "url": "https://djsamzpaulz.gumroad.com/l/harmony-plus-extension",
+   "categories": [
+    "MIDI",
+    "Generative"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "unknown",
+   "getUrl": "https://mxnchv.gumroad.com/l/splitshot",
+   "description": "Slices long recordings into individual one-shots.",
+   "id": "seed:splitshot",
+   "name": "Splitshot",
+   "author": "monchu",
+   "url": "https://mxnchv.gumroad.com/l/splitshot",
+   "categories": [
+    "Audio"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "gumroad",
+   "price": "unknown",
+   "getUrl": "https://gumroad.com/sidge",
+   "description": "Controls your Set from a browser on another device.",
+   "id": "seed:warlock-remote",
+   "name": "Warlock Remote",
+   "author": "sidge",
+   "url": "https://gumroad.com/sidge",
+   "categories": [
+    "Integration"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "web",
+   "price": "pwyw",
+   "getUrl": "https://pascalobermayer.com/missing-features/",
+   "description": "AudioSuite-style printing: renders a VST3 plug-in onto audio clips in place, keeping originals on a take lane. macOS.",
+   "id": "seed:clip-print",
+   "name": "Clip Print",
+   "author": "Pascal Obermayer",
+   "url": "https://pascalobermayer.com/missing-features/",
+   "categories": [
+    "Audio",
+    "Workflow"
+   ]
+  },
+  {
+   "openSource": true,
+   "source": "web",
+   "price": "free",
+   "getUrl": "https://www.surrealmachines.com/song-sections/",
+   "description": "Finds a song's sections, drum grooves, bass lines and riffs, and sends them to Simpler, a Drum Rack or new tracks.",
+   "id": "seed:song-sections",
+   "name": "Song Sections",
+   "author": "Matt Jackson",
+   "url": "https://www.surrealmachines.com/song-sections/",
+   "repo": "SurrealMachines/song-sections",
+   "categories": [
+    "Audio",
+    "AI"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "web",
+   "price": "unknown",
+   "getUrl": "https://winterparkmusic.com/2026/06/03/ableton-extensions-mode-change/",
+   "description": "Detects the key of every MIDI clip in the Set and moves all tonal material to a new key.",
+   "id": "seed:mode-change",
+   "name": "Mode Change",
+   "author": "Matt Ridgway",
+   "url": "https://winterparkmusic.com/2026/06/03/ableton-extensions-mode-change/",
+   "categories": [
+    "MIDI"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "web",
+   "price": "unknown",
+   "getUrl": "https://winterparkmusic.com/2026/06/03/ableton-extensions-sample-radio/",
+   "description": "Samples internet radio streams into an audio clip slot or a new Simpler.",
+   "id": "seed:sample-radio",
+   "name": "Sample Radio",
+   "author": "Matt Ridgway",
+   "url": "https://winterparkmusic.com/2026/06/03/ableton-extensions-sample-radio/",
+   "categories": [
+    "Audio",
+    "Integration"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "web",
+   "price": "unknown",
+   "getUrl": "https://winterparkmusic.com/2026/06/03/ableton-extensions-wavetable-sprite-lab/",
+   "description": "Builds custom audio files for Wavetable and Simpler.",
+   "id": "seed:wavetable-sprite-lab",
+   "name": "Wavetable Sprite Lab",
+   "author": "Matt Ridgway",
+   "url": "https://winterparkmusic.com/2026/06/03/ableton-extensions-wavetable-sprite-lab/",
+   "categories": [
+    "Audio",
+    "Generative"
+   ]
+  },
+  {
+   "openSource": false,
+   "source": "web",
+   "price": "unknown",
+   "getUrl": "https://sonicarch.com/",
+   "description": "An arrangement sandbox: capture clips into boxes, generate mosaics on a canvas and export them back as tracks with cue points.",
+   "id": "seed:mosaic",
+   "name": "Mosaic",
+   "author": "rzimer",
+   "url": "https://sonicarch.com/",
+   "categories": [
+    "Workflow",
+    "Generative"
+   ]
+  }
+ ]
+}

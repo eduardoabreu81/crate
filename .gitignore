@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+extension/node_modules/
+extension/dist/
+extension/site/
+extension/.dev/
+extension/.env
+extension/*.ablx
+# The Ableton Extensions SDK license forbids redistributing the SDK packages.
+extension/vendor/*.tgz
+helper/dist/
+
+# local tooling
+.claude/
+*.log

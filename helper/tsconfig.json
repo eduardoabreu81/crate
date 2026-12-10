@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "module": "nodenext", "moduleResolution": "nodenext", "target": "es2022", "strict": true, "noUncheckedIndexedAccess": true, "resolveJsonModule": true, "skipLibCheck": true, "noEmit": true, "types": ["node"], "typeRoots": ["../node_modules/@types"] },
+  "include": ["src/**/*", "build.ts"]
+}

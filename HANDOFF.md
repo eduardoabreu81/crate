@@ -1,0 +1,80 @@
+# Crate — onde paramos (9 dez 2026)
+
+Índice não oficial e automático de extensões do Ableton Live. Três peças: **site** (a parada),
+**extensão Crate** (abre o site dentro do Live) e **Crate Helper** (instala em um clique via `crate://`).
+Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-index-html.md`.
+
+## O que funciona (testado)
+
+- **Coletor** `npm run crawl` → `data/catalog.json`: 89 extensões do GitHub + 15 entradas manuais
+  (`data/seeds.json`, Gumroad/sites) = 104. Descobre pela dependência `@ableton-extensions/sdk` no
+  `package.json`; lê manifests, releases `.ablx` e downloads. `data/known.json` guarda todo repo já
+  visto (a busca de código do GitHub não é determinística) e falhas de rede mantêm a entrada anterior.
+  Um retrato diário vai para `data/history/` (o "Trending" liga sozinho após 7 dias).
+- **Site** `npm run build` → `dist/`: direção "The Weekly Chart" (escolhida por você; o Teletext do
+  sorteio foi a alternativa). Busca (`/`), abas de categoria com contagem, filtros, ordenação com
+  reordenação animada, ficha de cada extensão, links compartilháveis, celular. Conferido em 1440 px e 390 px.
+- **Extensão Crate** (`extension/`): clique direito em track/clip/cena → *Crate: Browse extensions…*
+  abre a parada numa janela do Live (testado no 12.4.25b3). Leva site + catálogo embutidos (offline).
+  Links e downloads saem pelo navegador padrão, porque a janela do Live não baixa arquivos.
+- **Crate Helper** (`helper/`, `helper/dist/crate-helper.exe`, 94 MB, sem dependências):
+  instala a partir de `crate://install?id=...`. Só aceita IDs do catálogo e baixa do endereço que o
+  catálogo registra (link com `url` injetada é ignorado). Mostra confirmação com nome, versão, origem,
+  pasta de destino e o que o código faz (rede, arquivos, processos, eval, binários nativos). Faz backup
+  ao atualizar. Testado pela linha de comando (instalação real + 4 recusas).
+
+## Falta testar / fazer
+
+1. ~~Teste de ponta a ponta do Install dentro do Live~~ **feito em 9 dez**: Paulstretch instalado
+   pelo Crate → Helper. Crate 0.1.0 instalado como `.ablx` e abrindo sem terminal.
+   **Novo, ainda na 0.1.0** (`extension/Crate-0.1.0.ablx` e `crate-helper.exe` refeitos, falta
+   conferir no Live): botões *Install* viram *Installed* (cinza) ou *Update* (catálogo com versão
+   maior). Uma extensão instalada **não pode ler** `%LOCALAPPDATA%\Ableton\Extensions`
+   (`ERR_ACCESS_DENIED`, permissões do Node; no modo dev não há a trava). Por isso o Helper grava a
+   lista em `%LOCALAPPDATA%\Ableton\Extensions Data\eduardo-abreu.crate\installed.json` (pasta de
+   dados do Crate, legível por ele): ao registrar, depois de cada instalação e em `crate://refresh`,
+   que o Crate chama ao abrir (só se o arquivo já existe; espera até 2 s, o Helper leva ~1,1 s).
+   Estado **Restart Live** (amarelo): o Helper grava `t` = criação da pasta (Live e Helper recriam a
+   pasta inteira ao instalar); se `t` é posterior ao início do Extension Host
+   (`Date.now() - process.uptime()`), a extensão está no disco mas ainda não carregou.
+   **Armadilha resolvida:** o Node repassa as flags `--permission` do Extension Host aos filhos via
+   `NODE_OPTIONS`; o Helper (também Node) nascia travado e morria calado no primeiro `mkdir`. O
+   Helper agora se reabre sem `NODE_OPTIONS` quando nasce com `process.permission`, e a extensão
+   já chama os filhos com o ambiente limpo. Qualquer exe Node chamado por uma extensão tem esse risco.
+   Para rodar a extensão em modo dev: `cd extension && npm start` (Developer Mode ligado no Live).
+   **10 dez, testado dentro do Live (12 Beta, extensão instalada):** com o `manifest.json` do BBenCut
+   baixado para `0.9.0`, o Crate mostrou *Update* nele e *Installed* no Paulstretch e no YT Ableton;
+   o clique abriu a confirmação do Helper ("replaces the installed version 0.9.0, a backup is kept"),
+   que instalou a 1.0.0 (backup em `%LOCALAPPDATA%\Crate\backups`); ao reabrir, *Restart Live*; depois
+   de reiniciar o Live, *Installed*. O `crate://refresh` ao abrir o Crate regravou a lista nas duas vezes.
+   **Defeito visual corrigido:** a coluna de ação da tabela tinha 84/76 px e os botões transbordavam
+   (no site, *Source*/*Website*/*Update* com 90–95 px; no Live, *Restart Live* com 118 px). Agora é
+   `--act` em `site/styles.css`: 98 px no site, 120 px com `.in-live`. Medido no navegador em 1280 e
+   1440 px: nenhum botão sai da coluna. `Crate-0.1.0.ablx` refeito e copiado para a pasta de extensões
+   (versão mantida); conferido dentro do Live: os botões terminam na borda da tabela.
+2. **BBenCut instalado por engano** pelo teste do helper em
+   `%LOCALAPPDATA%\Ableton\Extensions\ben-casey.bbencut` (+ backup em `%LOCALAPPDATA%\Crate\backups`).
+   Ficar ou remover pelo *Uninstall* do Live. Também há `eduardo-abreu.kit-forge` e o teste
+   `manual-test.kit-forge-copy` (pode remover este).
+3. **Publicar:** o repositório `eduardoabreu81/crate` ainda não existe (nada foi commitado nem enviado).
+   O site, a extensão e o helper já apontam para ele (catálogo remoto e download do helper em
+   *releases/latest*). Depois: ativar GitHub Pages e conferir se o token do Actions faz busca de código;
+   se não fizer, criar o secret `CRATE_TOKEN` com um token pessoal.
+4. **Empacotar a extensão** para distribuir: `cd extension && npm run package` → `.ablx`.
+5. **Fechamento do design:** revisão final independente e `DESIGN.md` (pendentes no processo do impeccable).
+6. **macOS:** pasta de extensões e helper ainda só para Windows.
+7. `.exe` sem assinatura digital: o Windows mostra aviso de editor desconhecido.
+
+## Lições do SDK (valem para qualquer extensão)
+
+- O Extension Host não tem `URL`, `URLSearchParams`, `DOMException`, `TextDecoder`.
+- Em Developer Mode, `tempDirectory` só existe se a CLI receber `--temp-directory`/`--storage-directory`.
+- Parar a CLI pode deixar o `node.exe` do host órfão e bloquear novas conexões
+  ("Failed to connect to Live within 10s"): matar o órfão resolve.
+- Ligar/desligar o Developer Mode pede reiniciar o Live; extensões instaladas só rodam com ele desligado.
+- Instalar = descompactar o `.ablx` em `%LOCALAPPDATA%\Ableton\Extensions\<autor>.<nome>\` + reiniciar.
+
+## Projeto irmão
+
+`../kit-forge`: o protótipo de fatiar loop em Drum Rack. Parado: o Live já faz isso nativamente
+("Slice to New MIDI Track"). Serviu para mapear o SDK.

@@ -1,0 +1,325 @@
+{
+ "23atomist/the-fnk": [
+  "ableton-mcp/package.json",
+  "extensions/examples/warpMode/package.json",
+  "extensions/examples/audio-clips/package.json",
+  "extensions/examples/modal-dialog/package.json",
+  "extensions/examples/context-menu/package.json",
+  "extensions/examples/strip-silence/package.json",
+  "extensions/examples/progress-dialog/package.json",
+  "extensions/examples/arrangementselection/package.json"
+ ],
+ "2nist/ableton-agent-toolkit": [
+  "templates/extension-basic/templates/package.json.ejs",
+  "extensions/hello-world/package.json",
+  "packages/drum-rack-kit/package.json",
+  "extensions/drum-studio/package.json",
+  "extensions/chord-assistant/package.json",
+  "extensions/trackdraft-bridge/package.json",
+  "extensions/progression-studio/package.json",
+  "packages/test-harness/package.json"
+ ],
+ "2wol/RMX-Toolbox": [
+  "package.json"
+ ],
+ "7g3n/chord-extension": [
+  "package.json"
+ ],
+ "AliRahimlou/trackOrganizer": [
+  "tools/ableton-warp-probe/package.json"
+ ],
+ "Austin-Imbastari/yoink": [
+  "package.json"
+ ],
+ "CarsonKompon/ableton-audio-separator": [
+  "package.json"
+ ],
+ "EazyTom/elevenlabs-ableton": [
+  "package.json"
+ ],
+ "Frenzyz/neural-midi": [
+  "package.json"
+ ],
+ "GiesN/syntrx-II-abelton-midi-extension": [
+  "package.json"
+ ],
+ "Hirohito-Homma/AbletonGPT0.2": [
+  "extensions/AbletonGPT/package.json"
+ ],
+ "JefroB/Ableton-Arrangement-Coach": [
+  "package.json"
+ ],
+ "Kory111111111111111111/yt-dlp-for-ableton": [
+  "ThirdAbletonProject/package.json",
+  "extensions-sdk-1.0.0-beta.1/examples/warpMode/package.json",
+  "extensions-sdk-1.0.0-beta.1/examples/audio-clips/package.json",
+  "extensions-sdk-1.0.0-beta.1/examples/modal-dialog/package.json",
+  "extensions-sdk-1.0.0-beta.1/examples/context-menu/package.json",
+  "extensions-sdk-1.0.0-beta.1/examples/strip-silence/package.json",
+  "extensions-sdk-1.0.0-beta.1/examples/progress-dialog/package.json",
+  "extensions-sdk-1.0.0-beta.1/examples/arrangementselection/package.json"
+ ],
+ "MarvinHauke/cmdAbl": [
+  "package.json"
+ ],
+ "MusicProWorkshop/ableton-clip-twins": [
+  "package.json"
+ ],
+ "NurMarvin/ableton-kick-tuner": [
+  "package.json"
+ ],
+ "SamKuler/live-smith": [
+  "package.json"
+ ],
+ "Verbalize-public/qa-ableton-extension-sdk": [
+  "examples/starter-extension/package.json"
+ ],
+ "XTERMINATORAPPS/Ableton-Extensions-Python-SDK": [
+  "bridge-app/package.json"
+ ],
+ "adamjmurray/ableton-extensions-experiments": [
+  "mutate-extension/package.json",
+  "notation-extension/package.json",
+  "drum-rack-jumbler-extension/package.json"
+ ],
+ "adriananders/ableton-polyend-tracker-pattern-converter": [
+  "src/extension/package.json"
+ ],
+ "aker-dev/ableton-extension-skill": [
+  "examples/downloadwav/package.json",
+  "examples/url-to-clip/package.json",
+  "examples/cyclewarpmode/package.json",
+  "examples/fillwithclips/package.json",
+  "ableton-extension/assets/templates/package.json"
+ ],
+ "alex-boulanger/serein-devices-isobare": [
+  "package.json"
+ ],
+ "ancientplaces/bbc-sound-effects-ableton": [
+  "package.json"
+ ],
+ "atishm/pluginhell-ableton": [
+  "package.json"
+ ],
+ "ava-gunn/harmony-track": [
+  "package.json"
+ ],
+ "ava-gunn/minilogue-viewer": [
+  "ableton/package.json"
+ ],
+ "bassDaddyDevices/midi-daddy": [
+  "package.json"
+ ],
+ "bassmicrobe/ableton_todo": [
+  "package.json"
+ ],
+ "bencodec/BBenCut": [
+  "package.json"
+ ],
+ "boostem/SuperBeatMakerRPG-Ableton-Extension": [
+  "package.json"
+ ],
+ "borel119/Beat-Inspector": [
+  "beat-inspector-src/package.json"
+ ],
+ "chris-arsenault/ableton-extensions": [
+  "packages/send-to-sulion/package.json",
+  "packages/pull-from-sulion/package.json",
+  "packages/send-arrangement/package.json",
+  "packages/test-host/package.json"
+ ],
+ "cluuless/Stem-Export-Helper": [
+  "package.json"
+ ],
+ "danthompson41/Ableton-Extensions": [
+  "mlr/package.json",
+  "move_export/package.json",
+  "project_sync/package.json"
+ ],
+ "dnvsfn/ableton-breakdowns": [
+  "package.json"
+ ],
+ "dnvsfn/ableton-midnight-tools": [
+  "package.json"
+ ],
+ "dnvsfn/ableton-pocket-operations": [
+  "package.json"
+ ],
+ "exit-only/xo-extensions": [
+  "package.json"
+ ],
+ "federico-pepe/ableton-live-extensions": [
+  "extensions/doom/package.json",
+  "extensions/snake/package.json",
+  "extensions/bird-game/package.json",
+  "extensions/transposer/package.json",
+  "extensions/chroma-flux/package.json",
+  "extensions/track-creator/package.json",
+  "extensions/duplicate-track/package.json",
+  "extensions/freesound-sampler/package.json",
+  "extensions/arrangement-helper/package.json",
+  "extensions/spotify-basic-pitch/package.json",
+  "extensions/chord-voicings-helper/package.json",
+  "extensions/chord-progression-helper/package.json",
+  "extensions/session-arrangement-bridge/package.json"
+ ],
+ "freddyzhangxu/aibleton": [
+  "AIbleton/package.json"
+ ],
+ "fugazi/project-snapshot": [
+  "package.json"
+ ],
+ "higedance/pictLense": [
+  "package.json"
+ ],
+ "hueypeard/akstretch": [
+  "package.json"
+ ],
+ "idriss-sernn/samplebrain-live": [
+  "package.json"
+ ],
+ "itscloverdale/ableton-device-manager": [
+  "package.json"
+ ],
+ "jameeker/vst-inv": [
+  "package.json"
+ ],
+ "jasper-zheng/ableton-sdk-mcp": [
+  "kernel/package.json"
+ ],
+ "jhurlbut/live-clip-tools": [
+  "clip-slicer/package.json",
+  "session-clip-export/package.json",
+  "arrangement-to-session/package.json"
+ ],
+ "juanmartin/ClipSync": [
+  "package.json"
+ ],
+ "kawana77b/live-notes-mill": [
+  "package.json"
+ ],
+ "kawana77b/midi-bpm-shift": [
+  "package.json"
+ ],
+ "kennethreitz/ableton-pytheory": [
+  "package.json"
+ ],
+ "lebrunthibault/protocol0": [
+  "src/js-extension/package.json"
+ ],
+ "madisonrickert/ableton-sheet-music-extension": [
+  "package.json"
+ ],
+ "madisonrickert/ablevsep": [
+  "package.json"
+ ],
+ "magicspon/typesynesthesia": [
+  "apps/codesong/live/package.json"
+ ],
+ "narusenia/humino": [
+  "packages/extension/package.json"
+ ],
+ "nonogv/live-agent": [
+  "package.json"
+ ],
+ "nrthbound/quickclip": [
+  "package.json"
+ ],
+ "ntworm/rc-surface": [
+  "package.json"
+ ],
+ "ocmrz/ableton-online-audio-extension": [
+  "package.json"
+ ],
+ "olilarkin/paulstretch-for-live": [
+  "package.json"
+ ],
+ "onsurbex/clean-silence-extension": [
+  "package.json"
+ ],
+ "parth166/unfold": [
+  "package.json"
+ ],
+ "philtzjp/live-connector": [
+  "apps/extension/package.json"
+ ],
+ "pnomolos/ableton-extensions-public": [
+  "petri/package.json",
+  "lidal/package.json",
+  "conway-clips/package.json",
+  "harmonic-lens/package.json",
+  "beat-detective/package.json",
+  "groove-transplant/package.json"
+ ],
+ "pnomolos/live-wire": [
+  "extension/package.json"
+ ],
+ "ramonsesma/live-studio": [
+  "package.json"
+ ],
+ "robclouth/noise-canvas": [
+  "package.json"
+ ],
+ "saarsena/melodic_generator": [
+  "package.json"
+ ],
+ "saarsena/modal_explorer": [
+  "package.json"
+ ],
+ "saarsena/theory-aide": [
+  "package.json"
+ ],
+ "samarthmahendraneu/cadence-live": [
+  "package.json"
+ ],
+ "seathasky/Repeat-It": [
+  "package.json"
+ ],
+ "shatakaan/ableton-live-extensions": [
+  "cue-templates/package.json",
+  "snare-roll-builder/package.json"
+ ],
+ "songdsp/live-to-wwise": [
+  "package.json"
+ ],
+ "squirmlabs/gainstage-audio-and-midi": [
+  "package.json"
+ ],
+ "subtraktive/ableton-extensions": [
+  "track-clips-exporter/package.json"
+ ],
+ "superhighfives/music": [
+  "tools/extensions/chords/package.json",
+  "tools/extensions/ambient/package.json",
+  "tools/extensions/progressive/package.json",
+  "tools/extensions/reverse-midi/package.json"
+ ],
+ "the3asic/ableton-extensions-sdk-agent-skill": [
+  "skills/ableton-extensions-sdk/assets/templates/minimal-extension/package.json"
+ ],
+ "thejadalmasri/motif_hack": [
+  "plugin/AbletonExtension/package.json"
+ ],
+ "ulm0/ableton-live-mcp": [
+  "package.json"
+ ],
+ "valenfys/strudel-live": [
+  "package.json",
+  "ci/ableton-sdk-stub/package.json"
+ ],
+ "withpica/pica-ableton-extension": [
+  "package.json"
+ ],
+ "wuritz/trueclip": [
+  "package.json"
+ ],
+ "xmllint/ableton-cue-templates": [
+  "package.json"
+ ],
+ "xoravassi/Ableton-Live-to-GP5": [
+  "extension/package.json"
+ ],
+ "yosshibox/auto-strings-generator": [
+  "package.json"
+ ]
+}

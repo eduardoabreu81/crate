@@ -1,0 +1,57 @@
+# Daily: crawl GitHub, commit the catalog + snapshot, build and publish to GitHub Pages.
+name: Update the chart
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # 05:17 UTC every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/**", "data/seeds.json"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-chart
+  cancel-in-progress: false
+
+jobs:
+  crawl-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      - name: Crawl GitHub
+        if: github.event_name != 'push'
+        env:
+          # Code search needs a token; the workflow token works, a PAT in CRATE_TOKEN raises limits.
+          GITHUB_TOKEN: ${{ secrets.CRATE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: npm run crawl
+
+      - name: Commit catalog and snapshot
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "crate-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "chart: update $(date -u +%F)"
+          git push
+
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

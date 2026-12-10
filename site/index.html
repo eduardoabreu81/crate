@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crate — the chart of Ableton Live extensions</title>
+  <meta name="description" content="An unofficial, automatically updated index of Ableton Live extensions, ranked by real .ablx downloads.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#chart">Skip to the chart</a>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Crate, home">
+      <span class="brand-mark">Crate</span>
+      <span class="brand-sub">Extensions for<br>Ableton Live</span>
+    </a>
+    <label class="search">
+      <span class="visually-hidden">Search extensions</span>
+      <svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+      <input id="q" type="search" placeholder="Search by name, author or what it does" autocomplete="off" spellcheck="false">
+      <kbd aria-hidden="true">/</kbd>
+    </label>
+    <p class="freshness" id="freshness">Loading the chart…</p>
+  </header>
+
+  <div class="layout">
+    <aside class="rail" aria-label="Filters">
+      <button class="rail-toggle" id="railToggle" aria-expanded="false" aria-controls="filters">
+        Filters <span id="activeFilters"></span>
+      </button>
+      <form id="filters" class="filters" novalidate>
+        <fieldset>
+          <legend>Price</legend>
+          <label><input type="checkbox" name="price" value="free"> Free</label>
+          <label><input type="checkbox" name="price" value="pwyw"> Pay what you want</label>
+          <label><input type="checkbox" name="price" value="paid"> Paid</label>
+          <label><input type="checkbox" name="price" value="unknown"> Not stated</label>
+        </fieldset>
+        <fieldset>
+          <legend>Get it from</legend>
+          <label><input type="checkbox" name="source" value="github"> GitHub release</label>
+          <label><input type="checkbox" name="source" value="gumroad"> Gumroad</label>
+          <label><input type="checkbox" name="source" value="web"> Author’s site</label>
+        </fieldset>
+        <fieldset>
+          <legend>Install</legend>
+          <label><input type="checkbox" name="ablx" value="1"> Has a .ablx to download</label>
+          <label><input type="checkbox" name="open" value="1"> Open-source licence</label>
+          <label><input type="checkbox" name="archived" value="1"> Include archived</label>
+        </fieldset>
+        <fieldset>
+          <legend>Updated</legend>
+          <label><input type="radio" name="since" value="" checked> Any time</label>
+          <label><input type="radio" name="since" value="30"> Last 30 days</label>
+          <label><input type="radio" name="since" value="90"> Last 90 days</label>
+        </fieldset>
+        <button type="reset" class="reset">Reset filters</button>
+      </form>
+    </aside>
+
+    <main id="chart" class="chart" tabindex="-1">
+      <div class="chart-head">
+        <h1>The Crate Chart</h1>
+        <p class="chart-sub" id="chartSub">Ranked by .ablx release downloads on GitHub.</p>
+      </div>
+
+      <nav class="cats" aria-label="Categories" id="cats"></nav>
+
+      <div class="toolbar">
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="sort" role="radiogroup" aria-label="Sort by" id="sort">
+          <button role="radio" data-sort="downloads" aria-checked="true">Downloads</button>
+          <button role="radio" data-sort="stars" aria-checked="false">Stars</button>
+          <button role="radio" data-sort="updated" aria-checked="false">Updated</button>
+          <button role="radio" data-sort="trending" aria-checked="false" aria-disabled="true" id="sortTrending">Trending</button>
+        </div>
+      </div>
+
+      <div class="table" role="table" aria-label="Extensions chart" id="table">
+        <div class="thead" role="row">
+          <span role="columnheader" class="c-pos">No.</span>
+          <span role="columnheader" class="c-name">Extension</span>
+          <span role="columnheader" class="c-num">Downloads</span>
+          <span role="columnheader" class="c-num">Stars</span>
+          <span role="columnheader" class="c-date">Updated</span>
+          <span role="columnheader" class="c-act"><span class="visually-hidden">Get</span></span>
+        </div>
+        <div role="rowgroup" id="rows"></div>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <p class="empty-title">Nothing in the crate matches.</p>
+        <p>Try fewer filters or a shorter search.</p>
+        <button type="button" class="btn" id="emptyReset">Clear search and filters</button>
+      </div>
+
+      <section class="about" id="about" aria-labelledby="aboutTitle">
+        <h2 id="aboutTitle">How the chart is made</h2>
+        <div class="about-grid">
+          <div>
+            <h3>Found, not submitted</h3>
+            <p>Every day Crate searches GitHub for projects that depend on Ableton’s Extensions SDK, reads their manifests and releases, and counts the downloads of their <code>.ablx</code> files. Extensions sold or hosted elsewhere are added by hand from their public pages.</p>
+          </div>
+          <div>
+            <h3>The author keeps the download</h3>
+            <p>Crate never re-hosts a file. “Get .ablx” downloads straight from the author’s own GitHub release; store and website links go to the author’s page.</p>
+          </div>
+          <div>
+            <h3>Installing one</h3>
+            <p>Extensions need Live 12 Suite with the beta that supports them (12.4.5 or later). Drag the <code>.ablx</code> onto Live’s Settings → Extensions page and restart Live when it asks. Only install extensions from developers you trust.</p>
+          </div>
+          <div>
+            <h3>Unofficial</h3>
+            <p>Crate is a community index, not affiliated with or endorsed by Ableton. Ableton and Live are trademarks of Ableton AG. No cookies, no analytics; preview images load from GitHub.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="side" id="side" aria-live="polite" aria-label="Details"></aside>
+  </div>
+
+  <noscript><p class="noscript">Crate needs JavaScript to load the chart.</p></noscript>
+  <script src="app.js" defer></script>
+</body>
+</html>
