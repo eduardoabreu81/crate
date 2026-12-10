@@ -80,9 +80,14 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
   configurados no repositório.
 - **Falta, manual:** enviar `docs/social-preview.png` em Settings → General → *Social preview* (a
   API do GitHub não permite).
-- **Próximos:** selo "No. N no Crate" para os autores porem no README (gerado no build diário);
-  lançamento no Discord de extensões, no Reddit e PR na awesome-list; depois de 7 retratos, um post
-  semanal com quem mais subiu.
+- **Lançamento (10 dez):** post no `#extensions-community-gallery` do Discord da Ableton (fórum;
+  modelo fixado: nome, uma frase, links, GIF, limitações; tag Utility; uma thread por extensão,
+  novidades vão como resposta) e no Reddit, em r/ableton e r/abletonlive. Textos no kit:
+  https://claude.ai/artifact/AuCzvXH7NtAcsMaTRJtb5M
+- **Próximos:** PR na `mattpetters/awesome-ableton-extensions` (precisa do link do post do Discord);
+  a partir de 16 dez, post semanal com quem mais subiu; medir downloads da release por ~2 semanas.
+  O selo "No. N no Crate" para autores fica para quando o Crate tiver downloads próprios
+  (decisão do usuário).
 - Para refazer o GIF: marcar a versão do BBenCut instalado como 0.9.0, abrir o Crate (*Update*),
   confirmar no Helper (*Restart Live*), reiniciar o Live (*Installed*).
 
