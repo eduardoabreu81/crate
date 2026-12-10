@@ -160,6 +160,7 @@
   "extensions/arrangement-helper/package.json",
   "extensions/spotify-basic-pitch/package.json",
   "extensions/chord-voicings-helper/package.json",
+  "extensions/audio-to-midi-improved/package.json",
   "extensions/chord-progression-helper/package.json",
   "extensions/session-arrangement-bridge/package.json"
  ],
