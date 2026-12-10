@@ -52,10 +52,10 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
    `--act` em `site/styles.css`: 98 px no site, 120 px com `.in-live`. Medido no navegador em 1280 e
    1440 px: nenhum botão sai da coluna. `Crate-0.1.0.ablx` refeito e copiado para a pasta de extensões
    (versão mantida); conferido dentro do Live: os botões terminam na borda da tabela.
-2. **BBenCut instalado por engano** pelo teste do helper em
-   `%LOCALAPPDATA%\Ableton\Extensions\ben-casey.bbencut` (+ backup em `%LOCALAPPDATA%\Crate\backups`).
-   Ficar ou remover pelo *Uninstall* do Live. Também há `eduardo-abreu.kit-forge` e o teste
-   `manual-test.kit-forge-copy` (pode remover este).
+2. **Limpeza (10 dez):** o `manual-test.kit-forge-copy` já não existia; os dois backups do BBenCut
+   em `%LOCALAPPDATA%\Crate\backups` foram para a Lixeira. Continuam instalados, sem decisão:
+   BBenCut (entrou por engano no teste do Helper), Paulstretch e YT Ableton (testes de 9 dez) e
+   `eduardo-abreu.kit-forge`.
 3. **Publicado em 10 dez:** repositório público `eduardoabreu81/crate` e site em
    https://eduardoabreu81.github.io/crate/ (Pages com origem *GitHub Actions*). O workflow agora tem
    dois jobs, `build` e `deploy`: no mesmo job o `deploy-pages` não enxergava o artefato recém-enviado.
