@@ -56,13 +56,15 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
    `%LOCALAPPDATA%\Ableton\Extensions\ben-casey.bbencut` (+ backup em `%LOCALAPPDATA%\Crate\backups`).
    Ficar ou remover pelo *Uninstall* do Live. Também há `eduardo-abreu.kit-forge` e o teste
    `manual-test.kit-forge-copy` (pode remover este).
-3. **Publicar:** repositório público `eduardoabreu81/crate` criado em 10 dez, primeiro commit enviado
-   (`main`). O workflow do push passou do `npm ci` e do build e falhou em `configure-pages`: o GitHub
-   Pages ainda não está ativado. Falta: ativar o Pages com origem *GitHub Actions*, rodar o workflow
-   (`workflow_dispatch`, que também faz o crawl) e ver se o token do Actions faz busca de código; se
-   não fizer, criar o secret `CRATE_TOKEN`. Também falta a primeira **release** com
-   `crate-helper.exe` e `Crate-0.1.0.ablx`: o site e a extensão mandam baixar o Helper em
-   *releases/latest*.
+3. **Publicado em 10 dez:** repositório público `eduardoabreu81/crate` e site em
+   https://eduardoabreu81.github.io/crate/ (Pages com origem *GitHub Actions*). O workflow agora tem
+   dois jobs, `build` e `deploy`: no mesmo job o `deploy-pages` não enxergava o artefato recém-enviado.
+   **O crawl no Actions falha:** o token automático do workflow não pode usar a busca de código
+   (responde "rate limited" até desistir). Agora a falha vira um aviso e o site sai com o último
+   catálogo commitado, mas o catálogo não se atualiza sozinho até existir o secret **`CRATE_TOKEN`**
+   (token pessoal; para repositórios públicos basta um fine-grained sem permissões extras).
+   Falta também a primeira **release** com `crate-helper.exe` e `Crate-0.1.0.ablx`: o site e a
+   extensão mandam baixar o Helper em *releases/latest*.
 4. **Empacotar a extensão** para distribuir: `cd extension && npm run package` → `.ablx`.
 5. **Fechamento do design:** revisão final independente e `DESIGN.md` (pendentes no processo do impeccable).
 6. **macOS:** pasta de extensões e helper ainda só para Windows.
