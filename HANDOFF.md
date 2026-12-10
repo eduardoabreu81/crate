@@ -61,8 +61,10 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
    dois jobs, `build` e `deploy`: no mesmo job o `deploy-pages` não enxergava o artefato recém-enviado.
    **O crawl no Actions falha:** o token automático do workflow não pode usar a busca de código
    (responde "rate limited" até desistir). Agora a falha vira um aviso e o site sai com o último
-   catálogo commitado, mas o catálogo não se atualiza sozinho até existir o secret **`CRATE_TOKEN`**
-   (token pessoal; para repositórios públicos basta um fine-grained sem permissões extras).
+   catálogo commitado. **Resolvido em 10 dez:** o secret `CRATE_TOKEN` (token fine-grained, só
+   repositórios públicos) foi criado; a execução manual coletou, commitou `chart: update 2026-12-10`
+   (104 extensões, segundo retrato diário) e publicou. Quando o token vencer, a coleta volta a falhar
+   com o aviso "Crawl failed" e o site fica com o último catálogo: renovar o token e o secret.
    **Release v0.1.0** publicada em 10 dez com `Crate-0.1.0.ablx` e `crate-helper.exe`;
    *releases/latest* leva a ela (é para onde o site e a extensão mandam baixar o Helper).
 4. ~~Empacotar a extensão~~ feito (`cd extension && npm run package` → `.ablx`, anexado à release).
