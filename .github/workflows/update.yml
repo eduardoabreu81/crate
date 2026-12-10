@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["site/**", "scripts/**", "data/seeds.json"]
+    paths: ["site/**", "scripts/**", "data/seeds.json", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -19,11 +19,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  crawl-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,14 +30,17 @@ jobs:
       - run: npm ci
 
       - name: Crawl GitHub
+        id: crawl
         if: github.event_name != 'push'
+        # A failed crawl must not take the site down: the build below then uses the last committed catalog.
+        continue-on-error: true
         env:
-          # Code search needs a token; the workflow token works, a PAT in CRATE_TOKEN raises limits.
+          # Code search needs a user token: the workflow token is refused, so set a PAT in CRATE_TOKEN.
           GITHUB_TOKEN: ${{ secrets.CRATE_TOKEN || secrets.GITHUB_TOKEN }}
         run: npm run crawl
 
       - name: Commit catalog and snapshot
-        if: github.event_name != 'push'
+        if: steps.crawl.outcome == 'success'
         run: |
           git config user.name "crate-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -48,10 +48,22 @@ jobs:
           git diff --cached --quiet || git commit -m "chart: update $(date -u +%F)"
           git push
 
+      - name: Warn when the crawl failed
+        if: steps.crawl.outcome == 'failure'
+        run: echo "::warning::Crawl failed; deploying the last committed catalog. Is CRATE_TOKEN set?"
+
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
