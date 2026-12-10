@@ -72,6 +72,20 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
 6. **macOS:** pasta de extensões e helper ainda só para Windows.
 7. `.exe` sem assinatura digital: o Windows mostra aviso de editor desconhecido.
 
+## Divulgação
+
+- **Vitrine (10 dez, feita):** README novo com GIF do fluxo real no Live (menu → Update → confirmação
+  do Helper → Restart Live → Installed), capturas e seção para autores; imagens em `docs/` (o nome
+  de usuário do Windows está mascarado na confirmação do Helper). Topics e endereço do site
+  configurados no repositório.
+- **Falta, manual:** enviar `docs/social-preview.png` em Settings → General → *Social preview* (a
+  API do GitHub não permite).
+- **Próximos:** selo "No. N no Crate" para os autores porem no README (gerado no build diário);
+  lançamento no Discord de extensões, no Reddit e PR na awesome-list; depois de 7 retratos, um post
+  semanal com quem mais subiu.
+- Para refazer o GIF: marcar a versão do BBenCut instalado como 0.9.0, abrir o Crate (*Update*),
+  confirmar no Helper (*Restart Live*), reiniciar o Live (*Installed*).
+
 ## Lições do SDK (valem para qualquer extensão)
 
 - O Extension Host não tem `URL`, `URLSearchParams`, `DOMException`, `TextDecoder`.
