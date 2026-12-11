@@ -20,7 +20,7 @@ can search, filter by category and sort by downloads, stars or last update.
 **On the web.** The chart is at [eduardoabreu81.github.io/crate](https://eduardoabreu81.github.io/crate/).
 Nothing to install.
 
-**Inside Live.** Download `Crate-0.1.0.ablx` from the
+**Inside Live.** Download `Crate-0.2.0.ablx` from the
 [latest release](https://github.com/eduardoabreu81/crate/releases/latest) and install it in
 Live 12 under *Settings → Extensions* (Developer Mode off). Restart Live, then right-click any
 track, clip or scene → *Crate: Browse extensions…*
@@ -88,7 +88,7 @@ request adding a line to [`data/seeds.json`](data/seeds.json).
 npm install
 npm run crawl   # needs GITHUB_TOKEN or a logged-in `gh`
 npm run build   # → dist/
-cd extension && npm install && npm run package   # → Crate-0.1.0.ablx
+cd extension && npm install && npm run package   # → Crate-0.2.0.ablx
 ```
 
 The Ableton Extensions SDK packages in `extension/vendor/` are not committed (SDK licence).
