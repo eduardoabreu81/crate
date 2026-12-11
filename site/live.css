@@ -186,7 +186,8 @@
   padding: 2px 5px 3px; border: 0; border-radius: 2px; background: var(--l-BrowserTagBackground);
   font: 400 10px/1 var(--l-font); text-transform: none; letter-spacing: 0; color: var(--l-ControlForeground);
 }
-.in-live .flag:not(.quiet) { color: var(--l-ChosenDefault); }
+/* highlighted tags read like a lit Live control: legible on dark and light themes alike */
+.in-live .flag:not(.quiet) { background: var(--l-ChosenDefault); color: var(--l-ControlOnForeground); }
 .in-live .num, .in-live .num.small, .in-live .date { font: 400 12px/16px var(--l-font); color: var(--l-ControlForeground); }
 .in-live .act { margin-top: -2px; }
 .in-live .section-break { display: flex; gap: 8px; align-items: baseline; padding: 3px 10px; border: 0; background: var(--l-TreeColumnHeadBackground); }

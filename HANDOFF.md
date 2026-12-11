@@ -93,7 +93,7 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
   4,2 mil views, 5 comentários, todos positivos.
 - **Feedback a atacar:**
   1. ~~(r/abletonlive, den0rk, +4) Dentro do Live a página deveria parecer o Live~~ **feito em 11 dez**
-     (commitado em 11 dez, ainda na 0.1.0; **a release v0.1.0 publicada não tem isso**):
+     (**release v0.2.0**, publicada em 11 dez com `Crate-0.2.0.ablx` e `crate-helper.exe`):
      - **Tema do usuário:** o Helper acha o nome do tema atual no `Preferences.cfg` binário do Live (o
        nome de cada `.ask` de `C:\ProgramData\Ableton\Live 12*\Resources\Themes`, gravado como
        contagem uint32 + UTF-16LE; prefs mais recentes em `%APPDATA%\Ableton\Live *`) e grava as cores
@@ -114,8 +114,11 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
        *Install*/*Cancel*, barra de título na cor do tema via DWM no Windows 11).
      - README e imagens atualizados (`docs/crate-in-live.png` é a captura do usuário no Live;
        `docs/helper-confirm.png`, a janela nova com caminho de exemplo).
-     - **Falta:** refazer o GIF do README (`docs/crate-demo.gif`, ainda no visual antigo) e publicar
-       uma release com o `.ablx` e o `crate-helper.exe` novos (versão: decisão do usuário).
+     - Tema claro conferido na prévia (Default Light Neutral Medium): etiquetas em destaque passaram a
+       fundo laranja + texto escuro, porque texto laranja sumia no cinza-claro. Essa correção entrou
+       depois da tag: o `.ablx` da release foi reenviado com ela (a tag `v0.2.0` aponta para o commit
+       anterior, só sem esse ajuste de CSS).
+     - **Falta:** refazer o GIF do README (`docs/crate-demo.gif`, ainda no visual antigo).
   2. (r/ableton, Big_ifs) "O chart é bom, mas não quero esse app no meu sistema": desconfiança do Helper.
      Reforçar que é opcional, o caminho manual (.ablx) e, mais adiante, a assinatura de código.
 - **Próximos:** a partir de 16 dez, post semanal (Reddit: só r/abletonlive) com quem mais subiu; medir downloads da release por ~2 semanas.
