@@ -148,6 +148,9 @@
  "dnvsfn/ableton-pocket-operations": [
   "package.json"
  ],
+ "eduardoabreu81/crate": [
+  "extension/package.json"
+ ],
  "exit-only/xo-extensions": [
   "package.json"
  ],
