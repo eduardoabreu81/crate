@@ -158,7 +158,7 @@ function getAction(e: Extension, compact = false): string {
   if (local?.r) return `<span class="btn pending" title="${esc(e.name)}${local.v ? ` ${esc(local.v)}` : ""} is installed. Live loads it after a restart.">${ICON_RESTART}Restart Live</span>`;
   if (local) {
     if (updateFor(e) && installable(e)) {
-      const up = `<a class="btn" href="${installLink(e)}" data-install data-id="${esc(e.id)}" title="Installed: ${esc(local.v)} · latest: ${esc(e.latestVersion!.replace(/^v/i, ""))}">${ICON_DL}Update</a>`;
+      const up = `<a class="btn update" href="${installLink(e)}" data-install data-id="${esc(e.id)}" title="Installed: ${esc(local.v)} · latest: ${esc(e.latestVersion!.replace(/^v/i, ""))}">${ICON_DL}Update</a>`;
       return compact ? up : `${up}<a class="btn ghost" href="${esc(e.getUrl!)}" download data-get>Get .ablx</a>`;
     }
     const done = `<span class="btn done" title="Installed in Live${local.v ? `: version ${esc(local.v)}` : ""}">${ICON_CHECK}Installed</span>`;
@@ -536,7 +536,7 @@ function requestInstall(a: HTMLAnchorElement) {
   el.innerHTML = `<b>One-click install uses Crate Helper</b>
     <span>A small Windows app that installs extensions from their author’s GitHub release, after showing you what the code can do. Set it up once.</span>
     <div class="choice">
-      <button type="button" class="btn" data-c="go">I have it, install</button>
+      <button type="button" class="btn primary" data-c="go">I have it, install</button>
       <a class="btn ghost" href="${HELPER_URL}" target="_blank" rel="noopener" data-out>Get Crate Helper</a>
       ${ext?.getUrl ? `<a class="btn ghost" href="${esc(ext.getUrl)}" download data-get>Just download .ablx</a>` : ""}
       <button type="button" class="linkish" data-c="x">Not now</button>
@@ -560,8 +560,32 @@ function liveNotice() {
   else toast(`<b>Opened in your browser</b><span>${esc(name)} is in a new browser tab.</span>`);
 }
 
+/** Ableton Sans, loaded from the user's own Live install (the extension sends candidate folders). */
+function liveFonts() {
+  const bases = (params.get("fonts") ?? "").split("|").filter((b) => /^file:\/\/\/[^"'()\\\s]+\/$/.test(b)).slice(0, 6);
+  if (!bases.length) return;
+  const src = (file: string) => bases.map((b) => `url("${b}${file}") format("truetype")`).join(", ");
+  const faces: [string, string, number, string][] = [
+    ["Live Sans", "AbletonSansSmall-Regular.ttf", 400, "normal"],
+    ["Live Sans", "AbletonSansSmall-Bold.ttf", 700, "normal"],
+    ["Live Sans", "AbletonSansSmall-RegularItalic.ttf", 400, "italic"],
+    ["Live Sans Display", "AbletonSans-Light.ttf", 300, "normal"],
+  ];
+  const style = document.createElement("style");
+  style.textContent = faces.map(([family, file, weight, st]) => `@font-face{font-family:"${family}";src:${src(file)};font-weight:${weight};font-style:${st};font-display:block}`).join("\n");
+  document.head.appendChild(style);
+}
+
+/** Live's look: the class and theme colours are set in index.html before paint; this adds the fonts
+ *  and moves the categories into the sidebar, where Live's Browser keeps them. */
 function liveChrome() {
   document.documentElement.classList.add("in-live");
+  liveFonts();
+  const rail = $(".rail");
+  const head = (text: string) => Object.assign(document.createElement("p"), { className: "live-head", textContent: text });
+  rail.prepend(head("Categories"), $("#cats"));
+  $<HTMLInputElement>("#q").placeholder = "Search extensions (/)";
+  $(".brand-sub").textContent = "Extensions for Ableton Live";
   const close = document.createElement("button");
   close.className = "btn ghost live-close";
   close.type = "button";

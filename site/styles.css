@@ -248,7 +248,6 @@ h1 { margin: 0; font: 400 clamp(44px, 5vw, 72px)/0.9 var(--display); text-transf
 }
 @media (max-width: 860px) {
   .topbar { grid-template-columns: auto minmax(0, 1fr); padding: 12px 16px; gap: 10px 16px; }
-  .in-live .topbar { grid-template-columns: auto minmax(0, 1fr) auto; }
   .brand-sub { display: none; }
   .search { grid-column: 1 / -1; grid-row: 2; max-width: none; }
   .search kbd { display: none; }
@@ -295,10 +294,7 @@ h1 { margin: 0; font: 400 clamp(44px, 5vw, 72px)/0.9 var(--display); text-transf
 .toast .btn { grid-column: 2; grid-row: 1 / span 2; }
 @keyframes toast-in { from { opacity: 0; transform: translate(-50%, 12px); } }
 
-/* inside Live's dialog: no sticky offsets to the browser chrome, a visible way out */
-.in-live .topbar { grid-template-columns: var(--rail) minmax(0, 1fr) auto auto; }
-.in-live { --act: 120px; }
-.live-close { margin-left: 4px; }
+/* Inside Live the page takes Live's own look: live.css. */
 
 .toast-choice { grid-template-columns: 1fr; max-width: min(620px, calc(100vw - 32px)); gap: 6px; padding: 18px; }
 .toast-choice .choice { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }

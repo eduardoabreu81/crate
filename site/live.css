@@ -1,0 +1,263 @@
+/* Crate inside Live: Live's own look instead of the web chart's. Panels on Live's desktop colour,
+   a Browser-style sidebar and list, Live's buttons, toggles and check controls, Ableton Sans from
+   the user's Live install, and the user's theme colours (sent by the extension as --l-<ThemeKey>,
+   the key names of Live's .ask theme files). Every rule is scoped to .in-live: the web page is
+   untouched. Defaults below are Live 12's default theme (Default Dark Neutral Medium). */
+
+:root.in-live {
+  --l-Desktop: #2a2a2a;
+  --l-SurfaceBackground: #363636;
+  --l-SurfaceArea: #242424;
+  --l-SurfaceHighlight: #464646;
+  --l-DetailViewBackground: #3e3e3e;
+  --l-ControlBackground: #1e1e1e;
+  --l-ControlForeground: #b5b5b5;
+  --l-ControlTextBack: #242424;
+  --l-ControlContrastFrame: #111111;
+  --l-ControlSelectionFrame: #919191;
+  --l-ControlFillHandle: #5d5d5d;
+  --l-TextDisabled: #757575;
+  --l-ChosenDefault: #ffad56;
+  --l-ControlOnForeground: #070707;
+  --l-Alert: #e76942;
+  --l-SelectionBackground: #b0ddeb;
+  --l-SelectionForeground: #070707;
+  --l-StandbySelectionBackground: #637e86;
+  --l-StandbySelectionForeground: #070707;
+  --l-TreeColumnHeadBackground: #464646;
+  --l-TreeColumnHeadForeground: #b5b5b5;
+  --l-BrowserTagBackground: #242424;
+  --l-ScrollbarInnerHandle: #696969;
+  --l-ViewCheckControlEnabledOn: #ffad56;
+  --l-ViewCheckControlEnabledOff: #757575;
+
+  --l-font: "Live Sans", "Segoe UI", system-ui, sans-serif;
+  --l-display: "Live Sans Display", var(--l-font);
+  --l-row: 20px;
+  --act: 96px; /* fits the widest action, "Restart Live" */
+
+  /* the web palette, mapped onto the theme for anything not restyled below */
+  --paper: var(--l-SurfaceBackground);
+  --ink: var(--l-ControlForeground);
+  --ink-2: var(--l-ControlForeground);
+  --meta: var(--l-TextDisabled);
+  --rule: var(--l-SurfaceArea);
+  --rule-strong: var(--l-SurfaceArea);
+  --red: var(--l-ChosenDefault);
+  --red-ink: var(--l-ChosenDefault);
+  --yellow: var(--l-ChosenDefault);
+  --hover: var(--l-DetailViewBackground);
+  --display: var(--l-font);
+  --text: var(--l-font);
+  --r-s: 2px;
+  --r-m: 2px;
+  scrollbar-color: var(--l-ScrollbarInnerHandle) transparent;
+}
+
+/* ------------------------------------------------------------------ frame: panels on the desktop */
+.in-live, .in-live body { height: 100%; }
+.in-live body {
+  background: var(--l-Desktop); color: var(--l-ControlForeground);
+  font: 400 12px/1.35 var(--l-font); letter-spacing: 0;
+  display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 3px; padding: 3px; overflow: hidden;
+  caret-color: var(--l-ControlForeground);
+}
+.in-live * { scrollbar-width: thin; scrollbar-color: var(--l-ScrollbarInnerHandle) transparent; }
+.in-live ::selection { background: var(--l-SelectionBackground); color: var(--l-SelectionForeground); }
+.in-live :focus-visible { outline: 1px solid var(--l-ControlSelectionFrame); outline-offset: 1px; border-radius: 2px; }
+.in-live a:hover { text-decoration-color: currentColor; }
+.in-live code { background: var(--l-ControlBackground); font-size: 11px; }
+
+.in-live .topbar, .in-live .rail, .in-live .chart, .in-live .side { background: var(--l-SurfaceBackground); border-radius: 3px; }
+.in-live .layout { display: grid; grid-template-columns: 188px minmax(0, 1fr) 280px; gap: 3px; padding: 0; min-height: 0; align-items: stretch; }
+.in-live .rail, .in-live .chart, .in-live .side {
+  position: static; top: auto; height: 100%; max-height: none; min-height: 0; overflow: auto; padding: 0; margin: 0;
+}
+
+/* ------------------------------------------------------------------ top bar: Live's search field and buttons */
+.in-live .topbar { position: static; display: flex; align-items: center; gap: 14px; padding: 5px 5px 5px 10px; border: 0; }
+.in-live .brand { gap: 8px; flex: none; align-items: baseline; }
+.in-live .brand-mark { font: 700 13px/1 var(--l-font); text-transform: none; letter-spacing: 0; }
+.in-live .brand-sub { display: inline; font: 400 11px/1 var(--l-font); text-transform: none; letter-spacing: 0; color: var(--l-TextDisabled); }
+.in-live .brand-sub br { display: none; }
+.in-live .search {
+  flex: 1; max-width: 440px; height: 22px; border: 1px solid var(--l-ControlContrastFrame); border-radius: 2px;
+  background: var(--l-ControlBackground); grid-column: auto; grid-row: auto;
+}
+.in-live .search svg { width: 12px; height: 12px; margin-left: 7px; stroke: var(--l-TextDisabled); stroke-width: 2; }
+.in-live .search input { height: 100%; padding: 0 8px; font: 400 12px var(--l-font); color: var(--l-ControlForeground); }
+.in-live .search input::placeholder { color: var(--l-TextDisabled); }
+.in-live .search input::-webkit-search-cancel-button { display: none; }
+.in-live .search:focus-within { outline: 1px solid var(--l-ControlSelectionFrame); outline-offset: 0; }
+.in-live .search kbd { display: none; }
+.in-live .freshness { margin: 0 0 0 auto; font-size: 11px; line-height: 1.3; color: var(--l-TextDisabled); text-align: right; }
+.in-live .freshness b { color: var(--l-ControlForeground); font-weight: 400; }
+
+/* ------------------------------------------------------------------ buttons: Live's push buttons */
+/* Raised grey like Live's own; the theme's orange only where Live would light one up: an update
+   waiting, or the one action a notice asks for. */
+.in-live .btn {
+  height: 20px; padding: 0 8px; gap: 4px; border: 1px solid var(--l-ControlContrastFrame); border-radius: 2px;
+  background: var(--l-SurfaceHighlight); color: var(--l-ControlForeground); font: 400 11px/1 var(--l-font); transition: none;
+}
+.in-live .btn:hover { background: var(--l-ControlFillHandle); color: var(--l-ControlForeground); border-color: var(--l-ControlContrastFrame); }
+.in-live .btn.update, .in-live .btn.primary { background: var(--l-ChosenDefault); color: var(--l-ControlOnForeground); }
+.in-live .btn.update:hover, .in-live .btn.primary:hover { background: var(--l-ChosenDefault); color: var(--l-ControlOnForeground); filter: brightness(1.1); }
+.in-live .btn.done, .in-live .btn.done:hover { background: transparent; color: var(--l-TextDisabled); border-color: var(--l-SurfaceHighlight); filter: none; }
+.in-live .btn.pending, .in-live .btn.pending:hover { background: transparent; color: var(--l-ChosenDefault); border-color: var(--l-ChosenDefault); filter: none; }
+.in-live .btn svg { width: 11px; height: 11px; stroke-width: 1.8; }
+.in-live .live-close { margin-left: 0; }
+
+/* ------------------------------------------------------------------ sidebar: Live's Browser sidebar */
+.in-live .rail { padding: 4px 0 12px; }
+.in-live .rail-toggle { display: none; }
+.in-live .live-head, .in-live legend {
+  display: block; width: 100%; margin: 0; padding: 9px 10px 3px; border: 0;
+  font: 400 11px/1.2 var(--l-font); text-transform: none; letter-spacing: 0; color: var(--l-TextDisabled);
+}
+.in-live .cats { display: block; margin: 0; border: 0; }
+.in-live .cat {
+  display: flex; justify-content: space-between; align-items: center; width: 100%; height: var(--l-row);
+  margin: 0; padding: 0 10px 0 16px; border: 0; background: none; text-align: left;
+  font: 400 12px var(--l-font); text-transform: none; letter-spacing: 0; color: var(--l-ControlForeground);
+}
+.in-live .cat b { font: 400 11px var(--l-font); color: var(--l-TextDisabled); }
+.in-live .cat:hover { background: var(--l-SurfaceHighlight); color: var(--l-ControlForeground); }
+.in-live .cat:hover b { color: var(--l-TextDisabled); }
+/* Live shows the bright selection only in the focused view; the sidebar's choice sits in standby blue */
+.in-live .cat[aria-current="true"], .in-live .cat[aria-current="true"] b { background: var(--l-StandbySelectionBackground); color: var(--l-StandbySelectionForeground); }
+.in-live .filters { display: block; margin: 0; }
+.in-live fieldset { display: block; }
+.in-live fieldset label {
+  display: flex; align-items: center; gap: 7px; height: var(--l-row); padding: 0 10px 0 16px;
+  font-size: 12px; color: var(--l-ControlForeground);
+}
+.in-live fieldset label:hover { background: var(--l-SurfaceHighlight); color: var(--l-ControlForeground); }
+/* Live's check control: a small square (round for one-of-many), filled when on */
+.in-live input[type="checkbox"], .in-live input[type="radio"] {
+  appearance: none; flex: none; width: 10px; height: 10px; margin: 0; cursor: pointer;
+  border: 1px solid var(--l-ViewCheckControlEnabledOff); border-radius: 1px; background: transparent;
+}
+.in-live input[type="radio"] { border-radius: 50%; }
+.in-live input:checked { background: var(--l-ViewCheckControlEnabledOn); border-color: var(--l-ViewCheckControlEnabledOn); }
+.in-live .reset { margin: 10px 0 0 16px; font-size: 11px; font-weight: 400; color: var(--l-TextDisabled); }
+.in-live .reset:hover { color: var(--l-ControlForeground); }
+
+/* ------------------------------------------------------------------ chart: Live's Browser list */
+.in-live .chart-head { gap: 10px; padding: 7px 10px 0; }
+.in-live h1 { font: 700 13px/1.2 var(--l-font); text-transform: none; letter-spacing: 0; }
+.in-live .chart-sub { font-size: 11px; color: var(--l-TextDisabled); }
+.in-live .toolbar { flex-direction: row; align-items: center; margin: 0; padding: 6px 10px 7px; }
+.in-live .count { font-size: 11px; color: var(--l-TextDisabled); }
+.in-live .count b { color: var(--l-ControlForeground); font-weight: 400; }
+/* Live's toggle row: off = raised grey, on = the theme's orange */
+.in-live .sort { display: inline-flex; border: 1px solid var(--l-ControlContrastFrame); border-radius: 2px; }
+.in-live .sort button {
+  flex: none; height: 18px; padding: 0 9px; border: 0; border-right: 1px solid var(--l-ControlContrastFrame);
+  background: var(--l-SurfaceHighlight); color: var(--l-ControlForeground); font: 400 11px var(--l-font);
+}
+.in-live .sort button:last-child { border-right: 0; }
+.in-live .sort button:hover { background: var(--l-ControlFillHandle); }
+.in-live .sort button[aria-checked="true"] { background: var(--l-ChosenDefault); color: var(--l-ControlOnForeground); }
+.in-live .sort button[aria-disabled="true"] { background: var(--l-SurfaceHighlight); color: var(--l-TextDisabled); }
+
+.in-live .thead, .in-live .row { grid-template-columns: 30px minmax(0, 1fr) 66px 44px 78px var(--act); column-gap: 10px; }
+.in-live .thead {
+  position: sticky; top: 0; z-index: 2; height: var(--l-row); padding: 0 10px 0 0; border: 0;
+  background: var(--l-TreeColumnHeadBackground); color: var(--l-TreeColumnHeadForeground);
+  font: 400 11px var(--l-font); text-transform: none; letter-spacing: 0;
+}
+.in-live .c-date, .in-live .date { display: block; }
+.in-live .row { align-items: start; padding: 5px 10px 6px 0; border-bottom: 1px solid var(--l-SurfaceArea); transition: none; }
+.in-live .row.top-close { border-bottom: 1px solid var(--l-SurfaceArea); }
+.in-live .row:hover { background: var(--l-DetailViewBackground); }
+.in-live .row[aria-selected="true"] { background: var(--l-SelectionBackground); }
+.in-live .row[aria-selected="true"] :is(.pos, .name, .name a, .author, .desc, .num, .date) { color: var(--l-SelectionForeground); }
+.in-live .top-flag { display: none; }
+.in-live .pos, .in-live .pos.none { font: 400 12px/16px var(--l-font); color: var(--l-TextDisabled); padding: 0; }
+.in-live .pos:not(.dim):not(.none) { color: var(--l-ControlForeground); }
+.in-live .title { gap: 0 8px; }
+.in-live .name a { font: 700 12px/16px var(--l-font); }
+.in-live .author { font-size: 11px; color: var(--l-TextDisabled); }
+.in-live .name .desc { margin-top: 1px; }
+.in-live .desc { font-size: 11px; line-height: 1.35; color: var(--l-TextDisabled); }
+.in-live .flags { gap: 3px; margin-top: 4px; }
+.in-live .flag, .in-live .flag.quiet {
+  padding: 2px 5px 3px; border: 0; border-radius: 2px; background: var(--l-BrowserTagBackground);
+  font: 400 10px/1 var(--l-font); text-transform: none; letter-spacing: 0; color: var(--l-ControlForeground);
+}
+.in-live .flag:not(.quiet) { color: var(--l-ChosenDefault); }
+.in-live .num, .in-live .num.small, .in-live .date { font: 400 12px/16px var(--l-font); color: var(--l-ControlForeground); }
+.in-live .act { margin-top: -2px; }
+.in-live .section-break { display: flex; gap: 8px; align-items: baseline; padding: 3px 10px; border: 0; background: var(--l-TreeColumnHeadBackground); }
+.in-live .section-break h2 { font: 400 11px var(--l-font); text-transform: none; color: var(--l-TreeColumnHeadForeground); }
+.in-live .section-break p { margin: 0; font-size: 11px; color: var(--l-TreeColumnHeadForeground); opacity: 0.7; }
+.in-live .row.skeleton span { background: var(--l-SurfaceHighlight); animation: none; }
+.in-live .empty { padding: 24px 10px; }
+.in-live .empty-title { font: 700 13px var(--l-font); text-transform: none; }
+.in-live .empty p { font-size: 12px; color: var(--l-TextDisabled); }
+.in-live .error { padding: 16px 10px; color: var(--l-Alert); font-weight: 400; }
+
+.in-live .about { margin: 20px 0 0; padding: 10px 10px 16px; border-top: 1px solid var(--l-SurfaceArea); }
+.in-live .about h2 { margin: 0 0 8px; font: 700 12px var(--l-font); text-transform: none; }
+.in-live .about-grid { gap: 10px 24px; }
+.in-live .about h3 { margin: 0 0 2px; font-size: 11px; }
+.in-live .about p { font-size: 11px; color: var(--l-TextDisabled); }
+
+/* ------------------------------------------------------------------ right panel: Live's Info View */
+.in-live .side { display: block; padding: 0 0 10px; grid-column: auto; border: 0; }
+.in-live .panel { margin-bottom: 10px; }
+.in-live .panel h2 {
+  margin: 0 0 4px; padding: 0 10px; height: var(--l-row); line-height: var(--l-row); border: 0;
+  background: var(--l-TreeColumnHeadBackground); color: var(--l-TreeColumnHeadForeground);
+  font: 400 11px/var(--l-row) var(--l-font); text-transform: none;
+}
+.in-live .panel .note { margin: 4px 10px; padding: 0; border: 0; font-size: 11px; color: var(--l-TextDisabled); }
+.in-live .panel .note b { margin-bottom: 2px; font-size: 12px; font-weight: 400; color: var(--l-ControlForeground); }
+.in-live .lead-star { gap: 2px; margin: 0; padding: 6px 10px 4px; }
+.in-live .lead-star .big { font: 300 26px/1 var(--l-display); }
+.in-live .lead-star .big small { margin-left: 5px; font: 400 11px var(--l-font); text-transform: none; letter-spacing: 0; color: var(--l-TextDisabled); vertical-align: 2px; }
+.in-live .lead-name { font: 700 12px var(--l-font); }
+.in-live .lead-name:hover, .in-live .mini button:hover { text-decoration: none; }
+.in-live .mini li { grid-template-columns: 16px minmax(0, 1fr) auto; align-items: center; gap: 8px; height: var(--l-row); padding: 0 10px; border: 0; }
+.in-live .mini li:hover { background: var(--l-SurfaceHighlight); }
+.in-live .mini .n { font: 400 11px var(--l-font); color: var(--l-TextDisabled); }
+.in-live .mini button { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: 400 12px var(--l-font); }
+.in-live .mini .v { font-size: 11px; font-weight: 400; color: var(--l-TextDisabled); }
+
+.in-live .detail { gap: 10px; padding: 8px 10px; }
+.in-live .detail .back { font: 400 11px var(--l-font); color: var(--l-TextDisabled); }
+.in-live .detail .back:hover { color: var(--l-ControlForeground); }
+.in-live .detail-pos, .in-live .detail-pos.none { font: 400 11px var(--l-font); color: var(--l-TextDisabled); }
+.in-live .detail h2 { font: 700 15px/1.2 var(--l-font); text-transform: none; }
+.in-live .detail .by { font-size: 11px; color: var(--l-TextDisabled); }
+.in-live .detail .lede { font-size: 12px; color: var(--l-ControlForeground); }
+.in-live .stats { border: 0; border-radius: 2px; background: var(--l-ControlBackground); }
+.in-live .stats div { padding: 5px 8px; }
+.in-live .stats dt { font: 400 10px var(--l-font); text-transform: none; letter-spacing: 0; color: var(--l-TextDisabled); }
+.in-live .stats dd { font: 300 18px/1.15 var(--l-display); }
+.in-live .actions { gap: 4px; }
+.in-live .detail h3 { margin: 0 0 3px; font: 400 11px var(--l-font); text-transform: none; letter-spacing: 0; color: var(--l-TextDisabled); }
+.in-live .versions { font-size: 11px; }
+.in-live .versions li { padding: 3px 0; border-bottom: 1px solid var(--l-SurfaceArea); }
+.in-live .versions .tag { font-weight: 700; }
+.in-live .versions .dl { font-weight: 400; color: var(--l-TextDisabled); }
+.in-live .icon-link { width: 20px; height: 18px; border: 1px solid var(--l-ControlContrastFrame); border-radius: 2px; background: var(--l-SurfaceHighlight); }
+.in-live .icon-link:hover { background: var(--l-ControlFillHandle); color: var(--l-ControlForeground); }
+.in-live .icon-link svg { width: 11px; height: 11px; }
+.in-live .facts { gap: 3px 10px; font-size: 11px; }
+.in-live .facts dt { color: var(--l-TextDisabled); }
+.in-live .steps { gap: 2px; padding-left: 16px; font-size: 11px; color: var(--l-ControlForeground); }
+
+/* ------------------------------------------------------------------ notices */
+.in-live .toast {
+  bottom: 14px; padding: 8px 10px; border: 1px solid var(--l-ControlContrastFrame); border-radius: 3px;
+  background: var(--l-SurfaceHighlight); color: var(--l-ControlForeground); box-shadow: 0 6px 18px rgb(0 0 0 / 0.35);
+}
+.in-live .toast b { font-size: 12px; }
+.in-live .toast span { font-size: 11px; color: var(--l-ControlForeground); }
+.in-live .toast-choice { padding: 10px 12px; }
+.in-live .toast-choice .choice { gap: 4px; }
+.in-live .toast-choice .btn.ghost { background: var(--l-SurfaceBackground); color: var(--l-ControlForeground); border-color: var(--l-ControlContrastFrame); }
+.in-live .toast-choice .btn.ghost:hover { background: var(--l-ControlFillHandle); color: var(--l-ControlForeground); }
+.in-live .linkish { font-size: 11px; color: var(--l-ControlForeground); }

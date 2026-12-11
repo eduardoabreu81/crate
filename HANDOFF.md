@@ -1,4 +1,4 @@
-# Crate — onde paramos (9 dez 2026)
+# Crate — onde paramos (11 dez 2026)
 
 Índice não oficial e automático de extensões do Ableton Live. Três peças: **site** (a parada),
 **extensão Crate** (abre o site dentro do Live) e **Crate Helper** (instala em um clique via `crate://`).
@@ -88,7 +88,37 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
   `eduardoabreu81/awesome-ableton-extensions`, branch `add-crate`). A thread do Discord é
   https://discord.com/channels/1019528834317553664/1580679030867361893. O `gh` local não abre PR em
   repositório alheio (token fine-grained): o PR foi aberto pelo site.
-- **Próximos:** a partir de 16 dez, post semanal com quem mais subiu; medir downloads da release por ~2 semanas.
+- **Reddit (11 dez):** não postar mais nada em r/ableton (recepção hostil, e a moderação removeu o post
+  pela regra 5, autopromoção); daqui em diante só r/abletonlive (decisão do usuário). Lá: 20 votos,
+  4,2 mil views, 5 comentários, todos positivos.
+- **Feedback a atacar:**
+  1. ~~(r/abletonlive, den0rk, +4) Dentro do Live a página deveria parecer o Live~~ **feito em 11 dez**
+     (commitado em 11 dez, ainda na 0.1.0; **a release v0.1.0 publicada não tem isso**):
+     - **Tema do usuário:** o Helper acha o nome do tema atual no `Preferences.cfg` binário do Live (o
+       nome de cada `.ask` de `C:\ProgramData\Ableton\Live 12*\Resources\Themes`, gravado como
+       contagem uint32 + UTF-16LE; prefs mais recentes em `%APPDATA%\Ableton\Live *`) e grava as cores
+       em `theme.json` na pasta de dados do Crate (`helper/src/theme.ts`), a cada `crate://refresh`,
+       antes do `installed.json`. A extensão manda `&theme=Chave:hex,...` para a página; o `<head>` do
+       `index.html` aplica as variáveis `--l-<Chave>` antes do primeiro desenho. Sem Helper: tema padrão
+       do Live 12 (Default Dark Neutral Medium). O Live só grava as prefs ao fechar: tema trocado na
+       sessão aparece depois de reiniciar. O usuário usa **Default Dark Cool High**.
+     - **Fonte:** Ableton Sans lida da instalação do próprio Live (nada redistribuído): a extensão
+       calcula `<Live>\Resources\Fonts` a partir do `process.execPath` do Extension Host
+       (`<Live>\Program\ExtensionHost\node.exe`) e manda `&fonts=`; o WebView2 do Live carrega
+       `file:///` de outra pasta. Fallback Segoe UI. Conferido na captura do usuário.
+     - **Visual:** `site/live.css`, tudo sob `.in-live` (o site na web não muda): painéis sobre a cor
+       Desktop, categorias na barra lateral como no Browser (seleção em azul standby), lista com
+       cabeçalho TreeColumnHead, toggles/checkboxes/botões do Live; laranja só em *Update* e ação
+       principal. Testado dentro do Live (captura do usuário) e na prévia em 1280×820.
+     - **Helper:** a confirmação virou janela WinForms no tema (cores, Ableton Sans, botões
+       *Install*/*Cancel*, barra de título na cor do tema via DWM no Windows 11).
+     - README e imagens atualizados (`docs/crate-in-live.png` é a captura do usuário no Live;
+       `docs/helper-confirm.png`, a janela nova com caminho de exemplo).
+     - **Falta:** refazer o GIF do README (`docs/crate-demo.gif`, ainda no visual antigo) e publicar
+       uma release com o `.ablx` e o `crate-helper.exe` novos (versão: decisão do usuário).
+  2. (r/ableton, Big_ifs) "O chart é bom, mas não quero esse app no meu sistema": desconfiança do Helper.
+     Reforçar que é opcional, o caminho manual (.ablx) e, mais adiante, a assinatura de código.
+- **Próximos:** a partir de 16 dez, post semanal (Reddit: só r/abletonlive) com quem mais subiu; medir downloads da release por ~2 semanas.
   O selo "No. N no Crate" para autores fica para quando o Crate tiver downloads próprios
   (decisão do usuário).
 - Para refazer o GIF: marcar a versão do BBenCut instalado como 0.9.0, abrir o Crate (*Update*),
@@ -102,6 +132,18 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
   ("Failed to connect to Live within 10s"): matar o órfão resolve.
 - Ligar/desligar o Developer Mode pede reiniciar o Live; extensões instaladas só rodam com ele desligado.
 - Instalar = descompactar o `.ablx` em `%LOCALAPPDATA%\Ableton\Extensions\<autor>.<nome>\` + reiniciar.
+- A página da extensão (WebView2) pode carregar fontes `file:///` de fora da pasta da extensão.
+- O SDK não expõe o tema do Live; a extensão também não pode ler as prefs (permissões do Node).
+
+## Lições do Helper (Windows)
+
+- `spawnSync(..., { windowsHide: true })` faz o Windows esconder a **primeira** janela que o processo
+  mostra: um `ShowWindow(h, 0)` antes do `ShowDialog` gasta essa chamada.
+- No PowerShell, `$byte -shl 8` continua byte: converta para `[int]` antes (COLORREF da barra de título
+  saía só com o vermelho).
+- Script longo para o PowerShell: `-EncodedCommand` (UTF-16LE em base64), sem problemas de aspas.
+- Para ver janelas neste PC: `PrintWindow` funciona; screenshot e `CopyFromScreen` saem pretos ou
+  deslocados no monitor do Live (DPI misto e renderização por GPU).
 
 ## Projeto irmão
 

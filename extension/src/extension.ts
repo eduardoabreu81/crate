@@ -63,6 +63,34 @@ function readInstalled(file: string | null): Local[] {
     .slice(0, 200);
 }
 
+/**
+ * Live's look, for the page. Crate Helper writes the current theme's colours to theme.json (an
+ * installed extension cannot read Live's preferences). Live's fonts sit beside the Extension
+ * Host's node.exe (<Live>\Program\ExtensionHost\node.exe → <Live>\Resources\Fonts); the page
+ * tries each candidate and falls back to a system font.
+ */
+function lookQuery(storage: string | undefined): string {
+  let out = "";
+  try {
+    const file = storage ? path.join(storage, "theme.json") : null;
+    if (file && fs.existsSync(file)) {
+      const t = JSON.parse(fs.readFileSync(file, "utf8"));
+      const colors = Object.entries((t?.colors ?? {}) as Record<string, unknown>)
+        .filter(([k, v]) => /^[A-Za-z]{1,40}$/.test(k) && typeof v === "string" && /^#[0-9a-f]{6}([0-9a-f]{2})?$/i.test(v))
+        .slice(0, 60)
+        .map(([k, v]) => `${k}:${(v as string).slice(1)}`);
+      if (colors.length) out += `&theme=${encodeURIComponent(colors.join(","))}`;
+    }
+  } catch (e) { console.error("[crate] reading theme", e); }
+  const fonts: string[] = [];
+  let dir = path.dirname(process.execPath);
+  for (let up = 0; up < 4; up++) {
+    dir = path.dirname(dir);
+    fonts.push(fileUrl(path.join(dir, "Resources", "Fonts")) + "/");
+  }
+  return `${out}&fonts=${encodeURIComponent(fonts.join("|"))}`;
+}
+
 /** Asks Crate Helper for a fresh list and waits briefly for it. Only once the Helper has written one. */
 async function refreshInstalled(file: string | null): Promise<void> {
   if (!file || !fs.existsSync(file) || process.platform !== "win32") return;
@@ -85,6 +113,7 @@ export function activate(activation: ActivationContext) {
       try {
         if (!fs.existsSync(page)) throw new Error(`Crate page missing at ${page}`);
         let query = "?live=1";
+        let look = "";
         // The dialog can only answer by closing: links come back here, open in the
         // browser, and Crate reopens where the visitor was, with a short notice.
         for (let round = 0; round < 50; round++) {
@@ -95,7 +124,9 @@ export function activate(activation: ActivationContext) {
             if (round === 0) await refreshInstalled(file);
             inst = `&inst=${encodeURIComponent(JSON.stringify(readInstalled(file)))}`;
           } catch (e) { console.error("[crate] reading installed", e); }
-          const raw = await ctx.ui.showModalDialog(`${fileUrl(page)}${query}${inst}`, 1280, 820);
+          // After the refresh above, which also has Crate Helper rewrite theme.json.
+          if (round === 0) look = lookQuery(ctx.environment.storageDirectory);
+          const raw = await ctx.ui.showModalDialog(`${fileUrl(page)}${query}${inst}${look}`, 1280, 820);
           let res: DialogResult = {};
           try { res = JSON.parse(raw || "{}"); } catch { /* closed by the window button */ }
           if (res.action !== "open" || !res.url) return;
@@ -104,7 +135,7 @@ export function activate(activation: ActivationContext) {
           if (res.kind === "install") return;
           // No URLSearchParams in the Extension Host: rebuild the query by hand.
           const kept = (res.query ?? "").replace(/^\?/, "").split("&")
-            .filter((kv) => kv && !/^(live|notice|name|inst)=/.test(kv));
+            .filter((kv) => kv && !/^(live|notice|name|inst|theme|fonts)=/.test(kv));
           kept.push("live=1", `notice=${res.kind === "get" || res.kind === "install" ? res.kind : "out"}`);
           if (res.name) kept.push(`name=${encodeURIComponent(res.name.slice(0, 80))}`);
           query = `?${kept.join("&")}`;

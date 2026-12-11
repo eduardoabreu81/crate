@@ -25,16 +25,21 @@ Nothing to install.
 Live 12 under *Settings → Extensions* (Developer Mode off). Restart Live, then right-click any
 track, clip or scene → *Crate: Browse extensions…*
 
-![The Crate chart in a Live window, with Update, Installed and Install buttons](docs/crate-in-live.png)
+![The Crate chart in a Live window, in the user's Live theme, with Installed and Install buttons](docs/crate-in-live.png)
 
 Inside Live the chart marks what you already have: **Installed**, **Update** when a newer
 version is out, **Restart Live** right after an install. It works offline with the catalog it
 ships with, and loads the newest one when you are online.
 
+It also looks like Live: a Browser-style sidebar and list, Live's buttons and toggles, Live's own
+Ableton Sans font (read from your Live installation, not shipped with Crate) and the colours of the
+theme you chose in Live. Crate Helper is what tells Crate your theme; without it, Crate uses Live's
+default dark theme. A theme you change during a session shows up after Live restarts.
+
 **One-click installs (Windows).** Also download `crate-helper.exe` from the release, put it
 somewhere it will stay, and double-click it once: it registers itself for `crate://` links.
-From then on **Install** and **Update** in the chart do the whole job. Run it with `--unregister`
-to remove it.
+From then on **Install** and **Update** in the chart do the whole job, and its windows follow
+your Live theme too. Run it with `--unregister` to remove it.
 
 ## What Crate Helper checks
 
@@ -71,9 +76,12 @@ request adding a line to [`data/seeds.json`](data/seeds.json).
   `data/seeds.json` and writes `data/catalog.json` plus a daily snapshot in `data/history/`
   (used for 7-day trends). `data/known.json` remembers every repository ever found, because
   GitHub code search is not deterministic.
-- `site/` is the static chart, with no framework. `npm run build` writes `dist/`.
+- `site/` is the static chart, with no framework. `npm run build` writes `dist/`. Inside Live
+  (`?live=1`) `site/live.css` restyles it with Live's look; the extension passes the theme colours
+  and the location of Live's fonts.
 - `extension/` is the Crate extension. It ships the site and a catalog snapshot.
-- `helper/` is Crate Helper, the `crate://` handler.
+- `helper/` is Crate Helper, the `crate://` handler. It also finds the current Live theme
+  (`helper/src/theme.ts`) and writes its colours where the extension can read them.
 - `.github/workflows/update.yml` crawls, commits and deploys to GitHub Pages every day.
 
 ```sh

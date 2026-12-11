@@ -10,7 +10,8 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { spawn, spawnSync } from "node:child_process";
-import { commit, CRATE_DIR, EXTENSIONS_DIR, prepare, writeInstalledList } from "./install.js";
+import { commit, CRATE_DIR, CRATE_STORAGE, EXTENSIONS_DIR, prepare, writeInstalledList } from "./install.js";
+import { writeTheme } from "./theme.js";
 import * as ui from "./dialog.js";
 import bundledCatalog from "../../data/catalog.json" with { type: "json" };
 
@@ -42,7 +43,7 @@ function log(msg: string) {
   if (QUIET) console.log(msg);
 }
 const say = { info: (t: string) => (QUIET ? log(t) : ui.info(TITLE, t)), fail: (t: string) => (QUIET ? log(`ERROR ${t}`) : ui.fail(TITLE, t)) };
-const ask = (t: string) => (QUIET ? (log(t), true) : ui.confirm(TITLE, t));
+const ask = (t: string) => (QUIET ? (log(t), true) : ui.confirm(TITLE, t, "Install", "Cancel"));
 
 // ------------------------------------------------------------------ link handler
 
@@ -88,6 +89,9 @@ function trustedAsset(e: Ext): Asset | null {
 
 /** Never fails loudly: the Crate extension calls this every time it opens. */
 function refresh() {
+  // Live's theme first: the Crate extension stops waiting as soon as installed.json changes.
+  try { log(`theme ${writeTheme(CRATE_STORAGE) ?? "not found"}`); }
+  catch (e) { log(`ERROR reading Live's theme: ${e instanceof Error ? e.message : e}`); }
   try { log(`listed ${writeInstalledList()} installed extensions`); }
   catch (e) { log(`ERROR listing installed: ${e instanceof Error ? e.message : e}`); }
 }

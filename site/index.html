@@ -9,6 +9,20 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="live.css">
+  <script>
+    // Inside Live (the Crate extension passes ?live=1): Live's look and the user's theme colours
+    // before the first paint, so the dialog never flashes the white web page.
+    (function () {
+      var q = new URLSearchParams(location.search), root = document.documentElement;
+      if (q.get("live") !== "1") return;
+      root.classList.add("in-live");
+      (q.get("theme") || "").split(",").forEach(function (pair) {
+        var m = /^([A-Za-z]{1,40}):([0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?)$/.exec(pair);
+        if (m) root.style.setProperty("--l-" + m[1], "#" + m[2]);
+      });
+    })();
+  </script>
 </head>
 <body>
   <a class="skip" href="#chart">Skip to the chart</a>

@@ -11,7 +11,7 @@ const watch = process.argv.includes("--watch");
 function copyStatic() {
   fs.mkdirSync(path.join(DIST, "fonts"), { recursive: true });
   fs.mkdirSync(path.join(DIST, "data"), { recursive: true });
-  for (const f of ["index.html", "styles.css", "favicon.svg"]) fs.copyFileSync(path.join(ROOT, "site", f), path.join(DIST, f));
+  for (const f of ["index.html", "styles.css", "live.css", "favicon.svg"]) fs.copyFileSync(path.join(ROOT, "site", f), path.join(DIST, f));
   const fonts = [
     ["@fontsource/anton/files/anton-latin-400-normal.woff2"],
     ...["400", "500", "600", "700"].map((w) => [`@fontsource/archivo/files/archivo-latin-${w}-normal.woff2`]),
