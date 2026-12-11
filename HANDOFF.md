@@ -118,14 +118,27 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
        fundo laranja + texto escuro, porque texto laranja sumia no cinza-claro. Essa correção entrou
        depois da tag: o `.ablx` da release foi reenviado com ela (a tag `v0.2.0` aponta para o commit
        anterior, só sem esse ajuste de CSS).
-     - **Falta:** refazer o GIF do README (`docs/crate-demo.gif`, ainda no visual antigo).
+     - **Falta:** refazer o GIF do README; ver "Pendente: refazer o GIF" em Divulgação.
   2. (r/ableton, Big_ifs) "O chart é bom, mas não quero esse app no meu sistema": desconfiança do Helper.
      Reforçar que é opcional, o caminho manual (.ablx) e, mais adiante, a assinatura de código.
 - **Próximos:** a partir de 16 dez, post semanal (Reddit: só r/abletonlive) com quem mais subiu; medir downloads da release por ~2 semanas.
   O selo "No. N no Crate" para autores fica para quando o Crate tiver downloads próprios
   (decisão do usuário).
-- Para refazer o GIF: marcar a versão do BBenCut instalado como 0.9.0, abrir o Crate (*Update*),
-  confirmar no Helper (*Restart Live*), reiniciar o Live (*Installed*).
+- **Pendente: refazer o GIF** `docs/crate-demo.gif` (ainda no visual antigo; o usuário pediu para
+  deixar para depois em 11 dez). Formato do atual: 5 quadros fixos de 3 s, 960×815, com faixa de
+  legenda numerada embaixo (1 menu → 2 Crate com *Update* → 3 confirmação do Helper → 4 *Restart
+  Live* → 5 *Installed*). Como fazer:
+  1. Marcar o BBenCut instalado como 0.9.0 **editando o `manifest.json` no lugar** (sem recriar o
+     arquivo, para a data da pasta não mudar; senão o Crate mostra *Restart Live* em vez de *Update*).
+  2. Rodar `pwsh scripts/record-live.ps1 -Dir <pasta>` em segundo plano: a cada ~1 s ele junta, via
+     `PrintWindow`, a janela do Live com as janelas por cima (menu, diálogo do Crate, Helper) e salva
+     um quadro quando a imagem muda. Screenshot e `CopyFromScreen` não funcionam no monitor do Live;
+     o diálogo WebView2 do Crate sai certo no `PrintWindow`. Testado em 11 dez.
+  3. O usuário opera o Live (eu não consigo clicar nele): menu → Crate → *Update* → *Install* no
+     Helper → reabrir o Crate (*Restart Live*) → reiniciar o Live → Crate (*Installed*).
+  4. Escolher um quadro por passo, recortar em volta do diálogo, **borrar o nome de usuário** no
+     caminho "Into:" da confirmação do Helper, montar com legendas (PIL ou ffmpeg) e voltar o BBenCut
+     a 1.0.0 se o fluxo não terminar.
 
 ## Lições do SDK (valem para qualquer extensão)
 
