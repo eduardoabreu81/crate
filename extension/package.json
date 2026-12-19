@@ -9,10 +9,10 @@
     "package": "tsx build.ts --production && ableton-extensions-cli package -i site"
   },
   "dependencies": {
-    "@ableton-extensions/sdk": "file:vendor/ableton-extensions-sdk-1.0.0-beta.1.tgz"
+    "@ableton-extensions/sdk": "file:vendor/ableton-extensions-sdk-1.0.0-beta.2.tgz"
   },
   "devDependencies": {
-    "@ableton-extensions/cli": "file:vendor/ableton-extensions-cli-1.0.0-beta.1.tgz",
+    "@ableton-extensions/cli": "file:vendor/ableton-extensions-cli-1.0.0-beta.2.tgz",
     "esbuild": "0.28.1",
     "tsx": "^4.19.0",
     "typescript": "^5.9.3",

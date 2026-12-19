@@ -165,3 +165,7 @@ Contexto de produto: `PRODUCT.md`. Direção visual: `.impeccable/surfaces/site-
 
 `../kit-forge`: o protótipo de fatiar loop em Drum Rack. Parado: o Live já faz isso nativamente
 ("Slice to New MIDI Track"). Serviu para mapear o SDK.
+- **SDK 1.0.0-beta.2 (18 dez):** a extensão usa o SDK e a CLI beta.2 (`extension/vendor/*.tgz`, fora
+  do git: copiar do zip do SDK). O `package` agora valida o `manifest.json` (versão `x.y.z`, nome e
+  autor sem espaço nas pontas). O Crate passa; tipos ok; `.ablx` gerado. O SDK pede Node ≥ 24.14.1 e o
+  Live 12 Beta traz 24.22.1. Ainda não rodado dentro do Live com o beta.2.
