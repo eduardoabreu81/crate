@@ -25,9 +25,6 @@
  "7g3n/chord-extension": [
   "package.json"
  ],
- "AliRahimlou/trackOrganizer": [
-  "tools/ableton-warp-probe/package.json"
- ],
  "Austin-Imbastari/yoink": [
   "package.json"
  ],
@@ -42,9 +39,6 @@
  ],
  "GiesN/syntrx-II-abelton-midi-extension": [
   "package.json"
- ],
- "Hirohito-Homma/AbletonGPT0.2": [
-  "extensions/AbletonGPT/package.json"
  ],
  "JefroB/Ableton-Arrangement-Coach": [
   "package.json"
@@ -73,9 +67,6 @@
  ],
  "SurrealMachines/song-sections": [
   "package.json"
- ],
- "Verbalize-public/qa-ableton-extension-sdk": [
-  "examples/starter-extension/package.json"
  ],
  "XTERMINATORAPPS/Ableton-Extensions-Python-SDK": [
   "bridge-app/package.json"
@@ -119,9 +110,6 @@
  "bencodec/BBenCut": [
   "package.json"
  ],
- "boostem/SuperBeatMakerRPG-Ableton-Extension": [
-  "package.json"
- ],
  "borel119/Beat-Inspector": [
   "beat-inspector-src/package.json"
  ],
@@ -130,9 +118,6 @@
   "packages/pull-from-sulion/package.json",
   "packages/send-arrangement/package.json",
   "packages/test-host/package.json"
- ],
- "cluuless/Stem-Export-Helper": [
-  "package.json"
  ],
  "danthompson41/Ableton-Extensions": [
   "mlr/package.json",
@@ -220,9 +205,6 @@
  "madisonrickert/ablevsep": [
   "package.json"
  ],
- "magicspon/typesynesthesia": [
-  "apps/codesong/live/package.json"
- ],
  "narusenia/humino": [
   "packages/extension/package.json"
  ],
@@ -242,9 +224,6 @@
   "package.json"
  ],
  "onsurbex/clean-silence-extension": [
-  "package.json"
- ],
- "parth166/unfold": [
   "package.json"
  ],
  "philtzjp/live-connector": [
@@ -304,9 +283,6 @@
  "the3asic/ableton-extensions-sdk-agent-skill": [
   "skills/ableton-extensions-sdk/assets/templates/minimal-extension/package.json"
  ],
- "thejadalmasri/motif_hack": [
-  "plugin/AbletonExtension/package.json"
- ],
  "ulm0/ableton-live-mcp": [
   "package.json"
  ],
@@ -320,13 +296,7 @@
  "wuritz/trueclip": [
   "package.json"
  ],
- "xmllint/ableton-cue-templates": [
-  "package.json"
- ],
  "xoravassi/Ableton-Live-to-GP5": [
   "extension/package.json"
- ],
- "yosshibox/auto-strings-generator": [
-  "package.json"
  ]
 }
