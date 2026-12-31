@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T12:48:46.591Z",
+ "generatedAt": "2026-12-31T13:04:17.153Z",
  "sources": {
   "github": 91,
   "seeds": 14
  },
- "trendSince": "2026-12-23",
+ "trendSince": "2026-12-24",
  "extensions": [
   {
    "id": "gh:bencodec/BBenCut",
@@ -16,7 +16,7 @@
    "url": "https://github.com/bencodec/BBenCut",
    "repo": "bencodec/BBenCut",
    "stars": 95,
-   "downloads": 4577,
+   "downloads": 4582,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -31,7 +31,7 @@
      "name": "BBenCut-1.0.0.ablx",
      "url": "https://github.com/bencodec/BBenCut/releases/download/1.0.0/BBenCut-1.0.0.ablx",
      "size": 4053893,
-     "downloads": 4577,
+     "downloads": 4582,
      "tag": "1.0.0",
      "publishedAt": "2026-05-26T17:23:00Z"
     }
@@ -44,7 +44,7 @@
     "ableton",
     "ableton-extensions"
    ],
-   "trend7d": 52
+   "trend7d": 48
   },
   {
    "id": "gh:olilarkin/paulstretch-for-live",
@@ -56,7 +56,7 @@
    "url": "https://github.com/olilarkin/paulstretch-for-live",
    "repo": "olilarkin/paulstretch-for-live",
    "stars": 113,
-   "downloads": 3706,
+   "downloads": 3708,
    "license": "GPL-2.0",
    "openSource": true,
    "price": "free",
@@ -71,7 +71,7 @@
      "name": "Paulstretch-1.1.0.ablx",
      "url": "https://github.com/olilarkin/paulstretch-for-live/releases/download/v1.1.0-rc.2/Paulstretch-1.1.0.ablx",
      "size": 661358,
-     "downloads": 657,
+     "downloads": 658,
      "tag": "v1.1.0-rc.2",
      "publishedAt": "2026-07-02T12:00:47Z"
     },
@@ -87,7 +87,7 @@
      "name": "Paulstretch-1.0.0.ablx",
      "url": "https://github.com/olilarkin/paulstretch-for-live/releases/download/v1.0.0/Paulstretch-1.0.0.ablx",
      "size": 615295,
-     "downloads": 2839,
+     "downloads": 2840,
      "tag": "v1.0.0",
      "publishedAt": "2026-06-01T23:02:23Z"
     }
@@ -102,7 +102,7 @@
     "timestretch",
     "wasm"
    ],
-   "trend7d": 30
+   "trend7d": 28
   },
   {
    "id": "gh:Austin-Imbastari/yoink",
@@ -114,7 +114,7 @@
    "url": "https://github.com/Austin-Imbastari/yoink",
    "repo": "Austin-Imbastari/yoink",
    "stars": 23,
-   "downloads": 1586,
+   "downloads": 1589,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -130,7 +130,7 @@
      "name": "yt-ableton-1.4.0.ablx",
      "url": "https://github.com/Austin-Imbastari/yoink/releases/download/v1.4.0/yt-ableton-1.4.0.ablx",
      "size": 20366,
-     "downloads": 589,
+     "downloads": 592,
      "tag": "v1.4.0",
      "publishedAt": "2026-09-14T08:50:23Z"
     },
@@ -171,7 +171,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/Austin-Imbastari/yoink",
-   "trend7d": 33
+   "trend7d": 29
   },
   {
    "id": "gh:federico-pepe/ableton-live-extensions",
@@ -183,7 +183,7 @@
    "url": "https://github.com/federico-pepe/ableton-live-extensions",
    "repo": "federico-pepe/ableton-live-extensions",
    "stars": 174,
-   "downloads": 1512,
+   "downloads": 1518,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -191,7 +191,7 @@
     "Audio",
     "MIDI"
    ],
-   "updatedAt": "2026-12-23T07:39:45Z",
+   "updatedAt": "2026-12-31T08:17:53Z",
    "createdAt": "2026-05-27T09:46:09Z",
    "latestVersion": "spotify-basic-pitch",
    "assets": [
@@ -199,7 +199,7 @@
      "name": "Basic-Pitch-1.0.3.ablx",
      "url": "https://github.com/federico-pepe/ableton-live-extensions/releases/download/spotify-basic-pitch/Basic-Pitch-1.0.3.ablx",
      "size": 4422579,
-     "downloads": 1045,
+     "downloads": 1049,
      "tag": "spotify-basic-pitch",
      "publishedAt": "2026-06-28T10:23:50Z"
     },
@@ -207,7 +207,7 @@
      "name": "Freesound-Sampler-1.1.3.ablx",
      "url": "https://github.com/federico-pepe/ableton-live-extensions/releases/download/freesound-sampler/Freesound-Sampler-1.1.3.ablx",
      "size": 24517,
-     "downloads": 467,
+     "downloads": 469,
      "tag": "freesound-sampler",
      "publishedAt": "2026-06-15T21:05:18Z"
     }
@@ -247,7 +247,7 @@
     "ableton",
     "ableton-extensions"
    ],
-   "trend7d": 37
+   "trend7d": 39
   },
   {
    "id": "gh:madisonrickert/ablevsep",
@@ -259,7 +259,7 @@
    "url": "https://github.com/madisonrickert/ablevsep",
    "repo": "madisonrickert/ablevsep",
    "stars": 65,
-   "downloads": 1195,
+   "downloads": 1198,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -275,7 +275,7 @@
      "name": "AbleVSEP-1.2.0.ablx",
      "url": "https://github.com/madisonrickert/ablevsep/releases/download/v1.2.0/AbleVSEP-1.2.0.ablx",
      "size": 23774,
-     "downloads": 666,
+     "downloads": 669,
      "tag": "v1.2.0",
      "publishedAt": "2026-07-13T18:21:21Z"
     },
@@ -338,7 +338,7 @@
    "url": "https://github.com/CarsonKompon/ableton-audio-separator",
    "repo": "CarsonKompon/ableton-audio-separator",
    "stars": 22,
-   "downloads": 1158,
+   "downloads": 1161,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -353,7 +353,7 @@
      "name": "Audio-Separator-1.2.0.ablx",
      "url": "https://github.com/CarsonKompon/ableton-audio-separator/releases/download/v1.2.0/Audio-Separator-1.2.0.ablx",
      "size": 15537,
-     "downloads": 811,
+     "downloads": 814,
      "tag": "v1.2.0",
      "publishedAt": "2026-06-09T20:47:15Z"
     },
@@ -394,7 +394,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/CarsonKompon/ableton-audio-separator",
-   "trend7d": 15
+   "trend7d": 18
   },
   {
    "id": "gh:ancientplaces/bbc-sound-effects-ableton",
@@ -431,7 +431,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/ancientplaces/bbc-sound-effects-ableton",
-   "trend7d": 11
+   "trend7d": 9
   },
   {
    "id": "gh:dnvsfn/ableton-midnight-tools",
@@ -443,7 +443,7 @@
    "url": "https://github.com/dnvsfn/ableton-midnight-tools",
    "repo": "dnvsfn/ableton-midnight-tools",
    "stars": 16,
-   "downloads": 950,
+   "downloads": 952,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -459,7 +459,7 @@
      "name": "Midnight-Tools-0.2.0.ablx",
      "url": "https://github.com/dnvsfn/ableton-midnight-tools/releases/download/v0.2.0/Midnight-Tools-0.2.0.ablx",
      "size": 25887,
-     "downloads": 567,
+     "downloads": 569,
      "tag": "v0.2.0",
      "publishedAt": "2026-06-09T23:04:08Z"
     },
@@ -486,7 +486,7 @@
     "music-theory",
     "typescript"
    ],
-   "trend7d": 23
+   "trend7d": 19
   },
   {
    "id": "gh:robclouth/noise-canvas",
@@ -497,8 +497,8 @@
    "getUrl": "https://github.com/robclouth/noise-canvas/releases/download/v1.0.3/noise-canvas.ablx",
    "url": "https://github.com/robclouth/noise-canvas",
    "repo": "robclouth/noise-canvas",
-   "stars": 346,
-   "downloads": 805,
+   "stars": 347,
+   "downloads": 810,
    "license": "AGPL-3.0",
    "openSource": true,
    "price": "free",
@@ -513,7 +513,7 @@
      "name": "noise-canvas.ablx",
      "url": "https://github.com/robclouth/noise-canvas/releases/download/v1.0.3/noise-canvas.ablx",
      "size": 37622081,
-     "downloads": 727,
+     "downloads": 732,
      "tag": "v1.0.3",
      "publishedAt": "2026-08-24T10:20:48Z"
     },
@@ -562,7 +562,7 @@
     "typescript",
     "webgl"
    ],
-   "trend7d": 16
+   "trend7d": 19
   },
   {
    "id": "gh:idriss-sernn/samplebrain-live",
@@ -630,7 +630,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/idriss-sernn/samplebrain-live",
-   "trend7d": 12
+   "trend7d": 10
   },
   {
    "id": "gh:itscloverdale/ableton-device-manager",
@@ -642,7 +642,7 @@
    "url": "https://github.com/itscloverdale/ableton-device-manager",
    "repo": "itscloverdale/ableton-device-manager",
    "stars": 15,
-   "downloads": 785,
+   "downloads": 786,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -657,7 +657,7 @@
      "name": "Device-Manager-1.0.0.ablx",
      "url": "https://github.com/itscloverdale/ableton-device-manager/releases/download/v1.0.0/Device-Manager-1.0.0.ablx",
      "size": 7995,
-     "downloads": 785,
+     "downloads": 786,
      "tag": "v1.0.0",
      "publishedAt": "2026-06-04T01:05:30Z"
     }
@@ -678,7 +678,7 @@
    "url": "https://github.com/madisonrickert/ableton-sheet-music-extension",
    "repo": "madisonrickert/ableton-sheet-music-extension",
    "stars": 47,
-   "downloads": 739,
+   "downloads": 740,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -694,7 +694,7 @@
      "name": "Sheet-Music-1.2.0.ablx",
      "url": "https://github.com/madisonrickert/ableton-sheet-music-extension/releases/download/v1.2.0/Sheet-Music-1.2.0.ablx",
      "size": 603532,
-     "downloads": 446,
+     "downloads": 447,
      "tag": "v1.2.0",
      "publishedAt": "2026-07-13T18:21:26Z"
     },
@@ -740,7 +740,7 @@
     "transposition",
     "typescript"
    ],
-   "trend7d": 23
+   "trend7d": 19
   },
   {
    "id": "gh:hueypeard/akstretch",
@@ -776,7 +776,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/hueypeard/akstretch",
-   "trend7d": 4
+   "trend7d": 3
   },
   {
    "id": "gh:kennethreitz/ableton-pytheory",
@@ -788,7 +788,7 @@
    "url": "https://github.com/kennethreitz/ableton-pytheory",
    "repo": "kennethreitz/ableton-pytheory",
    "stars": 33,
-   "downloads": 667,
+   "downloads": 668,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -804,7 +804,7 @@
      "name": "pytheory-0.5.0.ablx",
      "url": "https://github.com/kennethreitz/ableton-pytheory/releases/download/v0.5.0/pytheory-0.5.0.ablx",
      "size": 23632136,
-     "downloads": 77,
+     "downloads": 78,
      "tag": "v0.5.0",
      "publishedAt": "2026-11-27T07:57:00Z"
     },
@@ -845,7 +845,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/kennethreitz/ableton-pytheory",
-   "trend7d": 16
+   "trend7d": 14
   },
   {
    "id": "gh:ramonsesma/live-studio",
@@ -857,7 +857,7 @@
    "url": "https://github.com/ramonsesma/live-studio",
    "repo": "ramonsesma/live-studio",
    "stars": 22,
-   "downloads": 590,
+   "downloads": 592,
    "license": "NOASSERTION",
    "openSource": false,
    "price": "free",
@@ -873,7 +873,7 @@
      "name": "live-studio.ablx",
      "url": "https://github.com/ramonsesma/live-studio/releases/download/v1.2.2/live-studio.ablx",
      "size": 466778,
-     "downloads": 455,
+     "downloads": 456,
      "tag": "v1.2.2",
      "publishedAt": "2026-07-09T02:38:37Z"
     },
@@ -889,7 +889,7 @@
      "name": "live-studio.ablx",
      "url": "https://github.com/ramonsesma/live-studio/releases/download/v1.2.0/live-studio.ablx",
      "size": 461333,
-     "downloads": 50,
+     "downloads": 51,
      "tag": "v1.2.0",
      "publishedAt": "2026-07-08T20:20:10Z"
     },
@@ -924,7 +924,7 @@
     "music-production",
     "typescript"
    ],
-   "trend7d": 14
+   "trend7d": 13
   },
   {
    "id": "gh:onsurbex/clean-silence-extension",
@@ -936,7 +936,7 @@
    "url": "https://github.com/onsurbex/clean-silence-extension",
    "repo": "onsurbex/clean-silence-extension",
    "stars": 6,
-   "downloads": 568,
+   "downloads": 574,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -952,7 +952,7 @@
      "name": "clean-silence.ablx",
      "url": "https://github.com/onsurbex/clean-silence-extension/releases/download/beta/clean-silence.ablx",
      "size": 3444913,
-     "downloads": 568,
+     "downloads": 574,
      "tag": "beta",
      "publishedAt": "2026-06-07T22:32:43Z"
     }
@@ -961,7 +961,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/onsurbex/clean-silence-extension",
-   "trend7d": 23
+   "trend7d": 21
   },
   {
    "id": "gh:saarsena/theory-aide",
@@ -973,7 +973,7 @@
    "url": "https://github.com/saarsena/theory-aide",
    "repo": "saarsena/theory-aide",
    "stars": 15,
-   "downloads": 553,
+   "downloads": 554,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -988,7 +988,7 @@
      "name": "Theory-Aide-0.2.1.ablx",
      "url": "https://github.com/saarsena/theory-aide/releases/download/v0.2.1/Theory-Aide-0.2.1.ablx",
      "size": 96490,
-     "downloads": 268,
+     "downloads": 269,
      "tag": "v0.2.1",
      "publishedAt": "2026-07-04T18:11:20Z"
     },
@@ -1077,14 +1077,14 @@
    "url": "https://github.com/freddyzhangxu/aibleton",
    "repo": "freddyzhangxu/aibleton",
    "stars": 23,
-   "downloads": 455,
+   "downloads": 461,
    "license": "MIT",
    "openSource": true,
    "price": "free",
    "categories": [
     "AI"
    ],
-   "updatedAt": "2026-12-21T08:30:02Z",
+   "updatedAt": "2026-12-31T08:33:05Z",
    "createdAt": "2026-08-22T13:03:47Z",
    "latestVersion": "v1.0.1",
    "assets": [
@@ -1092,7 +1092,7 @@
      "name": "AIbleton-1.0.1.ablx",
      "url": "https://github.com/freddyzhangxu/aibleton/releases/download/v1.0.1/AIbleton-1.0.1.ablx",
      "size": 686892,
-     "downloads": 27,
+     "downloads": 31,
      "tag": "v1.0.1",
      "publishedAt": "2026-12-21T08:30:39Z"
     },
@@ -1116,7 +1116,7 @@
      "name": "AIbleton-0.9.22.ablx",
      "url": "https://github.com/freddyzhangxu/aibleton/releases/download/v0.9.22/AIbleton-0.9.22.ablx",
      "size": 647636,
-     "downloads": 41,
+     "downloads": 42,
      "tag": "v0.9.22",
      "publishedAt": "2026-11-05T13:03:48Z"
     },
@@ -1133,7 +1133,7 @@
     "AIbleton/package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/freddyzhangxu/aibleton",
-   "trend7d": 38
+   "trend7d": 40
   },
   {
    "id": "gh:seathasky/Repeat-It",
@@ -1202,7 +1202,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/seathasky/Repeat-It",
-   "trend7d": 8
+   "trend7d": 6
   },
   {
    "id": "gh:ava-gunn/harmony-track",
@@ -1275,7 +1275,7 @@
    "url": "https://github.com/ocmrz/ableton-online-audio-extension",
    "repo": "ocmrz/ableton-online-audio-extension",
    "stars": 6,
-   "downloads": 371,
+   "downloads": 373,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -1291,7 +1291,7 @@
      "name": "Online-Audio.ablx",
      "url": "https://github.com/ocmrz/ableton-online-audio-extension/releases/download/v0.5.0/Online-Audio.ablx",
      "size": 114661,
-     "downloads": 267,
+     "downloads": 269,
      "tag": "v0.5.0",
      "publishedAt": "2026-07-27T02:56:07Z"
     },
@@ -1341,7 +1341,7 @@
     "youtube",
     "youtube-music"
    ],
-   "trend7d": 6
+   "trend7d": 7
   },
   {
    "id": "gh:saarsena/melodic_generator",
@@ -1353,7 +1353,7 @@
    "url": "https://github.com/saarsena/melodic_generator",
    "repo": "saarsena/melodic_generator",
    "stars": 3,
-   "downloads": 311,
+   "downloads": 312,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -1369,7 +1369,7 @@
      "name": "Melody-Generator-0.5.0.ablx",
      "url": "https://github.com/saarsena/melodic_generator/releases/download/v0.5.0/Melody-Generator-0.5.0.ablx",
      "size": 45716,
-     "downloads": 159,
+     "downloads": 160,
      "tag": "v0.5.0",
      "publishedAt": "2026-08-08T13:01:14Z"
     },
@@ -1398,7 +1398,7 @@
    "url": "https://github.com/wuritz/trueclip",
    "repo": "wuritz/trueclip",
    "stars": 7,
-   "downloads": 303,
+   "downloads": 304,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -1414,7 +1414,7 @@
      "name": "TrueClip-1.3.0.ablx",
      "url": "https://github.com/wuritz/trueclip/releases/download/v1.3.0/TrueClip-1.3.0.ablx",
      "size": 7143,
-     "downloads": 209,
+     "downloads": 210,
      "tag": "v1.3.0",
      "publishedAt": "2026-06-24T18:23:27Z"
     },
@@ -1458,7 +1458,7 @@
     "stem-preparation",
     "stems"
    ],
-   "trend7d": 5
+   "trend7d": 4
   },
   {
    "id": "gh:borel119/Beat-Inspector",
@@ -1563,7 +1563,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/EazyTom/elevenlabs-ableton",
-   "trend7d": 5
+   "trend7d": 3
   },
   {
    "id": "gh:saarsena/modal_explorer",
@@ -1575,7 +1575,7 @@
    "url": "https://github.com/saarsena/modal_explorer",
    "repo": "saarsena/modal_explorer",
    "stars": 5,
-   "downloads": 260,
+   "downloads": 262,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -1590,7 +1590,7 @@
      "name": "Composition-Aide-0.2.0.ablx",
      "url": "https://github.com/saarsena/modal_explorer/releases/download/v0.2.0/Composition-Aide-0.2.0.ablx",
      "size": 144857,
-     "downloads": 249,
+     "downloads": 251,
      "tag": "v0.2.0",
      "publishedAt": "2026-06-10T11:28:47Z"
     },
@@ -1655,7 +1655,7 @@
    "url": "https://github.com/superhighfives/music",
    "repo": "superhighfives/music",
    "stars": 0,
-   "downloads": 242,
+   "downloads": 243,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -1671,7 +1671,7 @@
      "name": "ambient-1.0.1.ablx",
      "url": "https://github.com/superhighfives/music/releases/download/ableton/ambient-1.0.1/ambient-1.0.1.ablx",
      "size": 20017,
-     "downloads": 37,
+     "downloads": 38,
      "tag": "ableton/ambient-1.0.1",
      "publishedAt": "2026-12-12T08:06:00Z"
     },
@@ -1726,7 +1726,7 @@
     "music",
     "production"
    ],
-   "trend7d": 32
+   "trend7d": 27
   },
   {
    "id": "gh:exit-only/xo-extensions",
@@ -1738,7 +1738,7 @@
    "url": "https://github.com/exit-only/xo-extensions",
    "repo": "exit-only/xo-extensions",
    "stars": 14,
-   "downloads": 239,
+   "downloads": 240,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -1753,7 +1753,7 @@
      "name": "xo-1.1.0.ablx",
      "url": "https://github.com/exit-only/xo-extensions/releases/download/v1.1.0/xo-1.1.0.ablx",
      "size": 5576,
-     "downloads": 157,
+     "downloads": 158,
      "tag": "v1.1.0",
      "publishedAt": "2026-06-06T16:07:06Z"
     },
@@ -1778,7 +1778,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/exit-only/xo-extensions",
-   "trend7d": 2
+   "trend7d": 3
   },
   {
    "id": "gh:kawana77b/midi-bpm-shift",
@@ -1790,7 +1790,7 @@
    "url": "https://github.com/kawana77b/midi-bpm-shift",
    "repo": "kawana77b/midi-bpm-shift",
    "stars": 3,
-   "downloads": 185,
+   "downloads": 186,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -1805,7 +1805,7 @@
      "name": "MIDI-BPM-Shift-1.0.0.ablx",
      "url": "https://github.com/kawana77b/midi-bpm-shift/releases/download/v1.0.0/MIDI-BPM-Shift-1.0.0.ablx",
      "size": 177540,
-     "downloads": 185,
+     "downloads": 186,
      "tag": "v1.0.0",
      "publishedAt": "2026-06-14T18:17:51Z"
     }
@@ -1854,7 +1854,54 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/jameeker/vst-inv",
-   "trend7d": 6
+   "trend7d": 5
+  },
+  {
+   "id": "gh:NurMarvin/ableton-kick-tuner",
+   "name": "Marvin's Kick Tuner",
+   "author": "Marvin Witt",
+   "description": "Ableton Live Extension to easily pitch the tail of Hard Dance kicks to match the note progression of a MIDI clip.",
+   "source": "github",
+   "getUrl": "https://github.com/NurMarvin/ableton-kick-tuner/releases/download/0.0.1/Kick-Tuner-0.0.1.ablx",
+   "url": "https://github.com/NurMarvin/ableton-kick-tuner",
+   "repo": "NurMarvin/ableton-kick-tuner",
+   "stars": 0,
+   "downloads": 164,
+   "license": "OSL-3.0",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "MIDI"
+   ],
+   "updatedAt": "2026-06-02T20:02:16Z",
+   "createdAt": "2026-06-02T19:31:29Z",
+   "latestVersion": "0.0.1",
+   "assets": [
+    {
+     "name": "Kick-Tuner-0.0.1.ablx",
+     "url": "https://github.com/NurMarvin/ableton-kick-tuner/releases/download/0.0.1/Kick-Tuner-0.0.1.ablx",
+     "size": 10337,
+     "downloads": 164,
+     "tag": "0.0.1",
+     "publishedAt": "2026-06-02T20:02:17Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/NurMarvin/ableton-kick-tuner",
+   "topics": [
+    "ableton",
+    "dance",
+    "extension",
+    "frenchcore",
+    "hard",
+    "hardcore",
+    "hardstyle",
+    "techno"
+   ],
+   "trend7d": 5
   },
   {
    "id": "gh:kawana77b/live-notes-mill",
@@ -1898,53 +1945,6 @@
    "trend7d": 5
   },
   {
-   "id": "gh:NurMarvin/ableton-kick-tuner",
-   "name": "Marvin's Kick Tuner",
-   "author": "Marvin Witt",
-   "description": "Ableton Live Extension to easily pitch the tail of Hard Dance kicks to match the note progression of a MIDI clip.",
-   "source": "github",
-   "getUrl": "https://github.com/NurMarvin/ableton-kick-tuner/releases/download/0.0.1/Kick-Tuner-0.0.1.ablx",
-   "url": "https://github.com/NurMarvin/ableton-kick-tuner",
-   "repo": "NurMarvin/ableton-kick-tuner",
-   "stars": 0,
-   "downloads": 163,
-   "license": "OSL-3.0",
-   "openSource": true,
-   "price": "free",
-   "categories": [
-    "Audio",
-    "MIDI"
-   ],
-   "updatedAt": "2026-06-02T20:02:16Z",
-   "createdAt": "2026-06-02T19:31:29Z",
-   "latestVersion": "0.0.1",
-   "assets": [
-    {
-     "name": "Kick-Tuner-0.0.1.ablx",
-     "url": "https://github.com/NurMarvin/ableton-kick-tuner/releases/download/0.0.1/Kick-Tuner-0.0.1.ablx",
-     "size": 10337,
-     "downloads": 163,
-     "tag": "0.0.1",
-     "publishedAt": "2026-06-02T20:02:17Z"
-    }
-   ],
-   "pkgPaths": [
-    "package.json"
-   ],
-   "image": "https://opengraph.githubassets.com/1/NurMarvin/ableton-kick-tuner",
-   "topics": [
-    "ableton",
-    "dance",
-    "extension",
-    "frenchcore",
-    "hard",
-    "hardcore",
-    "hardstyle",
-    "techno"
-   ],
-   "trend7d": 7
-  },
-  {
    "id": "gh:dnvsfn/ableton-breakdowns",
    "name": "Breakdowns",
    "author": "E. T. Carter",
@@ -1954,7 +1954,7 @@
    "url": "https://github.com/dnvsfn/ableton-breakdowns",
    "repo": "dnvsfn/ableton-breakdowns",
    "stars": 9,
-   "downloads": 154,
+   "downloads": 155,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -1970,7 +1970,7 @@
      "name": "Breakdowns-0.1.0.ablx",
      "url": "https://github.com/dnvsfn/ableton-breakdowns/releases/download/v0.1.0/Breakdowns-0.1.0.ablx",
      "size": 24731,
-     "downloads": 154,
+     "downloads": 155,
      "tag": "v0.1.0",
      "publishedAt": "2026-07-01T00:45:16Z"
     }
@@ -2002,14 +2002,14 @@
    "url": "https://github.com/MarvinHauke/cmdAbl",
    "repo": "MarvinHauke/cmdAbl",
    "stars": 5,
-   "downloads": 151,
+   "downloads": 152,
    "license": "MIT",
    "openSource": true,
    "price": "free",
    "categories": [
     "Workflow"
    ],
-   "updatedAt": "2026-12-30T11:52:16Z",
+   "updatedAt": "2026-12-31T12:18:35Z",
    "createdAt": "2026-06-03T12:23:30Z",
    "latestVersion": "v0.1.8",
    "assets": [
@@ -2017,7 +2017,7 @@
      "name": "cmdabl-0.1.8.ablx",
      "url": "https://github.com/MarvinHauke/cmdAbl/releases/download/v0.1.8/cmdabl-0.1.8.ablx",
      "size": 269490,
-     "downloads": 60,
+     "downloads": 61,
      "tag": "v0.1.8",
      "publishedAt": "2026-11-12T23:40:27Z"
     },
@@ -2070,7 +2070,7 @@
    "url": "https://github.com/SamKuler/live-smith",
    "repo": "SamKuler/live-smith",
    "stars": 11,
-   "downloads": 129,
+   "downloads": 132,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -2085,7 +2085,7 @@
      "name": "Live-Smith-0.5.1.ablx",
      "url": "https://github.com/SamKuler/live-smith/releases/download/v0.5.1/Live-Smith-0.5.1.ablx",
      "size": 9511628,
-     "downloads": 16,
+     "downloads": 18,
      "tag": "v0.5.1",
      "publishedAt": "2026-12-19T07:59:53Z"
     },
@@ -2109,7 +2109,7 @@
      "name": "Live-Smith-0.3.0.ablx",
      "url": "https://github.com/SamKuler/live-smith/releases/download/v0.3.0/Live-Smith-0.3.0.ablx",
      "size": 2974256,
-     "downloads": 50,
+     "downloads": 51,
      "tag": "v0.3.0",
      "publishedAt": "2026-10-02T16:38:55Z"
     },
@@ -2135,7 +2135,7 @@
     "music-notation",
     "score-editor"
    ],
-   "trend7d": 12
+   "trend7d": 14
   },
   {
    "id": "gh:ntworm/rc-surface",
@@ -2146,8 +2146,8 @@
    "getUrl": "https://github.com/ntworm/rc-surface/releases/download/v2.1.2/RC-Surface-2.1.2.ablx",
    "url": "https://github.com/ntworm/rc-surface",
    "repo": "ntworm/rc-surface",
-   "stars": 25,
-   "downloads": 122,
+   "stars": 26,
+   "downloads": 124,
    "license": "NOASSERTION",
    "openSource": false,
    "price": "free",
@@ -2163,7 +2163,7 @@
      "name": "RC-Surface-2.1.2.ablx",
      "url": "https://github.com/ntworm/rc-surface/releases/download/v2.1.2/RC-Surface-2.1.2.ablx",
      "size": 14027747,
-     "downloads": 6,
+     "downloads": 8,
      "tag": "v2.1.2",
      "publishedAt": "2026-12-24T15:02:51Z"
     },
@@ -2218,7 +2218,59 @@
     "typescript",
     "webaudio"
    ],
-   "trend7d": 9
+   "trend7d": 11
+  },
+  {
+   "id": "gh:ulm0/ableton-live-mcp",
+   "name": "Ableton Live MCP",
+   "author": "ulm0",
+   "description": "MCP server for Ableton Live 12, embedded in a Live Extension (official Extensions SDK)",
+   "source": "github",
+   "getUrl": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.1.0/Ableton-Live-MCP-1.1.0.ablx",
+   "url": "https://github.com/ulm0/ableton-live-mcp",
+   "repo": "ulm0/ableton-live-mcp",
+   "stars": 8,
+   "downloads": 121,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "AI"
+   ],
+   "updatedAt": "2026-12-30T14:35:12Z",
+   "createdAt": "2026-08-24T20:37:13Z",
+   "latestVersion": "v1.1.0",
+   "assets": [
+    {
+     "name": "Ableton-Live-MCP-1.1.0.ablx",
+     "url": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.1.0/Ableton-Live-MCP-1.1.0.ablx",
+     "size": 268488,
+     "downloads": 120,
+     "tag": "v1.1.0",
+     "publishedAt": "2026-12-06T04:02:17Z"
+    },
+    {
+     "name": "Ableton-Live-MCP-1.0.0.ablx",
+     "url": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.0.0/Ableton-Live-MCP-1.0.0.ablx",
+     "size": 268484,
+     "downloads": 1,
+     "tag": "v1.0.0",
+     "publishedAt": "2026-12-06T03:50:49Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/ulm0/ableton-live-mcp",
+   "topics": [
+    "ableton",
+    "ableton-live",
+    "claude",
+    "claude-code",
+    "mcp",
+    "skills"
+   ],
+   "trend7d": 36
   },
   {
    "id": "gh:Kory111111111111111111/yt-dlp-for-ableton",
@@ -2305,58 +2357,6 @@
    ],
    "image": "https://opengraph.githubassets.com/1/Kory111111111111111111/yt-dlp-for-ableton",
    "trend7d": 1
-  },
-  {
-   "id": "gh:ulm0/ableton-live-mcp",
-   "name": "Ableton Live MCP",
-   "author": "ulm0",
-   "description": "MCP server for Ableton Live 12, embedded in a Live Extension (official Extensions SDK)",
-   "source": "github",
-   "getUrl": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.1.0/Ableton-Live-MCP-1.1.0.ablx",
-   "url": "https://github.com/ulm0/ableton-live-mcp",
-   "repo": "ulm0/ableton-live-mcp",
-   "stars": 8,
-   "downloads": 117,
-   "license": "MIT",
-   "openSource": true,
-   "price": "free",
-   "categories": [
-    "AI"
-   ],
-   "updatedAt": "2026-12-29T23:39:52Z",
-   "createdAt": "2026-08-24T20:37:13Z",
-   "latestVersion": "v1.1.0",
-   "assets": [
-    {
-     "name": "Ableton-Live-MCP-1.1.0.ablx",
-     "url": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.1.0/Ableton-Live-MCP-1.1.0.ablx",
-     "size": 268488,
-     "downloads": 116,
-     "tag": "v1.1.0",
-     "publishedAt": "2026-12-06T04:02:17Z"
-    },
-    {
-     "name": "Ableton-Live-MCP-1.0.0.ablx",
-     "url": "https://github.com/ulm0/ableton-live-mcp/releases/download/v1.0.0/Ableton-Live-MCP-1.0.0.ablx",
-     "size": 268484,
-     "downloads": 1,
-     "tag": "v1.0.0",
-     "publishedAt": "2026-12-06T03:50:49Z"
-    }
-   ],
-   "pkgPaths": [
-    "package.json"
-   ],
-   "image": "https://opengraph.githubassets.com/1/ulm0/ableton-live-mcp",
-   "topics": [
-    "ableton",
-    "ableton-live",
-    "claude",
-    "claude-code",
-    "mcp",
-    "skills"
-   ],
-   "trend7d": 37
   },
   {
    "id": "gh:ava-gunn/minilogue-viewer",
@@ -2521,7 +2521,7 @@
    "url": "https://github.com/SurrealMachines/song-sections",
    "repo": "SurrealMachines/song-sections",
    "stars": 5,
-   "downloads": 88,
+   "downloads": 90,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -2537,7 +2537,7 @@
      "name": "song-sections-1.0.7.ablx",
      "url": "https://github.com/SurrealMachines/song-sections/releases/download/v1.0.7/song-sections-1.0.7.ablx",
      "size": 26673412,
-     "downloads": 47,
+     "downloads": 49,
      "tag": "v1.0.7",
      "publishedAt": "2026-11-14T16:35:47Z"
     },
@@ -2554,7 +2554,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/SurrealMachines/song-sections",
-   "trend7d": 11
+   "trend7d": 10
   },
   {
    "id": "gh:dnvsfn/ableton-pocket-operations",
@@ -2601,7 +2601,7 @@
     "music-production",
     "typescript"
    ],
-   "trend7d": 6
+   "trend7d": 3
   },
   {
    "id": "gh:withpica/pica-ableton-extension",
@@ -2613,7 +2613,7 @@
    "url": "https://github.com/withpica/pica-ableton-extension",
    "repo": "withpica/pica-ableton-extension",
    "stars": 2,
-   "downloads": 81,
+   "downloads": 82,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -2660,7 +2660,7 @@
      "name": "pica.ablx",
      "url": "https://github.com/withpica/pica-ableton-extension/releases/download/v0.10.5/pica.ablx",
      "size": 32312,
-     "downloads": 43,
+     "downloads": 44,
      "tag": "v0.10.5",
      "publishedAt": "2026-10-31T03:57:43Z"
     }
@@ -2669,7 +2669,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/withpica/pica-ableton-extension",
-   "trend7d": 4
+   "trend7d": 5
   },
   {
    "id": "gh:jhurlbut/live-clip-tools",
@@ -2737,7 +2737,7 @@
     "arrangement-to-session/package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/jhurlbut/live-clip-tools",
-   "trend7d": 9
+   "trend7d": 8
   },
   {
    "id": "gh:fugazi/project-snapshot",
@@ -2774,7 +2774,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/fugazi/project-snapshot",
-   "trend7d": 3
+   "trend7d": 2
   },
   {
    "id": "gh:alex-boulanger/serein-devices-isobare",
@@ -2786,7 +2786,7 @@
    "url": "https://github.com/alex-boulanger/serein-devices-isobare",
    "repo": "alex-boulanger/serein-devices-isobare",
    "stars": 0,
-   "downloads": 58,
+   "downloads": 59,
    "license": "Apache-2.0",
    "openSource": true,
    "price": "free",
@@ -2801,7 +2801,7 @@
      "name": "Isobare-1.0.0.ablx",
      "url": "https://github.com/alex-boulanger/serein-devices-isobare/releases/download/v1.0.0/Isobare-1.0.0.ablx",
      "size": 61767,
-     "downloads": 43,
+     "downloads": 44,
      "tag": "v1.0.0",
      "publishedAt": "2026-08-17T09:07:25Z"
     },
@@ -2899,6 +2899,58 @@
    "trend7d": 1
   },
   {
+   "id": "gh:eduardoabreu81/crate",
+   "name": "Crate",
+   "author": "Eduardo Abreu",
+   "description": "Unofficial, auto-crawled chart of Ableton Live extensions, plus a Live extension that opens it inside Live",
+   "source": "github",
+   "getUrl": "https://github.com/eduardoabreu81/crate/releases/download/v0.2.0/Crate-0.2.0.ablx",
+   "url": "https://github.com/eduardoabreu81/crate",
+   "repo": "eduardoabreu81/crate",
+   "stars": 3,
+   "downloads": 52,
+   "license": null,
+   "openSource": false,
+   "price": "free",
+   "categories": [
+    "Workflow"
+   ],
+   "updatedAt": "2026-12-30T12:48:47Z",
+   "createdAt": "2026-12-10T19:11:20Z",
+   "latestVersion": "v0.2.0",
+   "assets": [
+    {
+     "name": "Crate-0.2.0.ablx",
+     "url": "https://github.com/eduardoabreu81/crate/releases/download/v0.2.0/Crate-0.2.0.ablx",
+     "size": 123071,
+     "downloads": 37,
+     "tag": "v0.2.0",
+     "publishedAt": "2026-12-11T17:32:21Z"
+    },
+    {
+     "name": "Crate-0.1.0.ablx",
+     "url": "https://github.com/eduardoabreu81/crate/releases/download/v0.1.0/Crate-0.1.0.ablx",
+     "size": 118031,
+     "downloads": 15,
+     "tag": "v0.1.0",
+     "publishedAt": "2026-12-10T19:21:16Z"
+    }
+   ],
+   "pkgPaths": [
+    "extension/package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/eduardoabreu81/crate",
+   "topics": [
+    "ableton",
+    "ableton-extensions",
+    "ableton-live",
+    "ableton-live-12",
+    "daw",
+    "music-production"
+   ],
+   "trend7d": 10
+  },
+  {
    "id": "gh:adriananders/ableton-polyend-tracker-pattern-converter",
    "name": "Polyend Tracker Pattern Converter",
    "author": "Adrian Anders",
@@ -2948,59 +3000,7 @@
     "src/extension/package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/adriananders/ableton-polyend-tracker-pattern-converter",
-   "trend7d": 2
-  },
-  {
-   "id": "gh:eduardoabreu81/crate",
-   "name": "Crate",
-   "author": "Eduardo Abreu",
-   "description": "Unofficial, auto-crawled chart of Ableton Live extensions, plus a Live extension that opens it inside Live",
-   "source": "github",
-   "getUrl": "https://github.com/eduardoabreu81/crate/releases/download/v0.2.0/Crate-0.2.0.ablx",
-   "url": "https://github.com/eduardoabreu81/crate",
-   "repo": "eduardoabreu81/crate",
-   "stars": 3,
-   "downloads": 51,
-   "license": null,
-   "openSource": false,
-   "price": "free",
-   "categories": [
-    "Workflow"
-   ],
-   "updatedAt": "2026-12-29T13:30:23Z",
-   "createdAt": "2026-12-10T19:11:20Z",
-   "latestVersion": "v0.2.0",
-   "assets": [
-    {
-     "name": "Crate-0.2.0.ablx",
-     "url": "https://github.com/eduardoabreu81/crate/releases/download/v0.2.0/Crate-0.2.0.ablx",
-     "size": 123071,
-     "downloads": 36,
-     "tag": "v0.2.0",
-     "publishedAt": "2026-12-11T17:32:21Z"
-    },
-    {
-     "name": "Crate-0.1.0.ablx",
-     "url": "https://github.com/eduardoabreu81/crate/releases/download/v0.1.0/Crate-0.1.0.ablx",
-     "size": 118031,
-     "downloads": 15,
-     "tag": "v0.1.0",
-     "publishedAt": "2026-12-10T19:21:16Z"
-    }
-   ],
-   "pkgPaths": [
-    "extension/package.json"
-   ],
-   "image": "https://opengraph.githubassets.com/1/eduardoabreu81/crate",
-   "topics": [
-    "ableton",
-    "ableton-extensions",
-    "ableton-live",
-    "ableton-live-12",
-    "daw",
-    "music-production"
-   ],
-   "trend7d": 10
+   "trend7d": 1
   },
   {
    "id": "gh:xoravassi/Ableton-Live-to-GP5",
@@ -3091,7 +3091,7 @@
    "url": "https://github.com/jasper-zheng/ableton-sdk-mcp",
    "repo": "jasper-zheng/ableton-sdk-mcp",
    "stars": 21,
-   "downloads": 45,
+   "downloads": 46,
    "license": null,
    "openSource": false,
    "price": "free",
@@ -3106,7 +3106,7 @@
      "name": "ableton-agent-kernel-0.0.1.ablx",
      "url": "https://github.com/jasper-zheng/ableton-sdk-mcp/releases/download/v0.0.1/ableton-agent-kernel-0.0.1.ablx",
      "size": 84881,
-     "downloads": 45,
+     "downloads": 46,
      "tag": "v0.0.1",
      "publishedAt": "2026-06-07T10:13:08Z"
     }
@@ -3115,7 +3115,62 @@
     "kernel/package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/jasper-zheng/ableton-sdk-mcp",
-   "trend7d": 2
+   "trend7d": 3
+  },
+  {
+   "id": "gh:samarthmahendraneu/cadence-live",
+   "name": "Cadence",
+   "author": "Samarth Mahendra",
+   "description": "Native AI studio for Ableton Live 12 that builds, hears, and refines real DAW sessions - Web Studio, live audio listening, sampled kits, FX chains & Loopback MCP.",
+   "source": "github",
+   "getUrl": "https://github.com/samarthmahendraneu/cadence-live/releases/download/v2.0.0/Cadence-2.0.0.ablx",
+   "url": "https://github.com/samarthmahendraneu/cadence-live",
+   "repo": "samarthmahendraneu/cadence-live",
+   "stars": 15,
+   "downloads": 39,
+   "license": "MIT",
+   "openSource": true,
+   "price": "free",
+   "categories": [
+    "Audio",
+    "AI"
+   ],
+   "updatedAt": "2026-12-26T01:32:40Z",
+   "createdAt": "2026-06-08T00:14:13Z",
+   "latestVersion": "v2.0.0",
+   "assets": [
+    {
+     "name": "Cadence-2.0.0.ablx",
+     "url": "https://github.com/samarthmahendraneu/cadence-live/releases/download/v2.0.0/Cadence-2.0.0.ablx",
+     "size": 137286,
+     "downloads": 39,
+     "tag": "v2.0.0",
+     "publishedAt": "2026-12-12T16:16:40Z"
+    }
+   ],
+   "pkgPaths": [
+    "package.json"
+   ],
+   "image": "https://opengraph.githubassets.com/1/samarthmahendraneu/cadence-live",
+   "topics": [
+    "ableton",
+    "ableton-ai",
+    "ableton-live",
+    "ableton-live-12",
+    "ableton-live-plugins",
+    "ai-music",
+    "audio-ai",
+    "claude-code",
+    "daw",
+    "mcp",
+    "mcp-server",
+    "multimodal-ai",
+    "music-production",
+    "open-source-audio",
+    "osc",
+    "typescript"
+   ],
+   "trend7d": 12
   },
   {
    "id": "gh:higedance/pictLense",
@@ -3160,62 +3215,7 @@
     "memo",
     "photo"
    ],
-   "trend7d": 3
-  },
-  {
-   "id": "gh:samarthmahendraneu/cadence-live",
-   "name": "Cadence",
-   "author": "Samarth Mahendra",
-   "description": "Native AI studio for Ableton Live 12 that builds, hears, and refines real DAW sessions - Web Studio, live audio listening, sampled kits, FX chains & Loopback MCP.",
-   "source": "github",
-   "getUrl": "https://github.com/samarthmahendraneu/cadence-live/releases/download/v2.0.0/Cadence-2.0.0.ablx",
-   "url": "https://github.com/samarthmahendraneu/cadence-live",
-   "repo": "samarthmahendraneu/cadence-live",
-   "stars": 15,
-   "downloads": 38,
-   "license": "MIT",
-   "openSource": true,
-   "price": "free",
-   "categories": [
-    "Audio",
-    "AI"
-   ],
-   "updatedAt": "2026-12-26T01:32:40Z",
-   "createdAt": "2026-06-08T00:14:13Z",
-   "latestVersion": "v2.0.0",
-   "assets": [
-    {
-     "name": "Cadence-2.0.0.ablx",
-     "url": "https://github.com/samarthmahendraneu/cadence-live/releases/download/v2.0.0/Cadence-2.0.0.ablx",
-     "size": 137286,
-     "downloads": 38,
-     "tag": "v2.0.0",
-     "publishedAt": "2026-12-12T16:16:40Z"
-    }
-   ],
-   "pkgPaths": [
-    "package.json"
-   ],
-   "image": "https://opengraph.githubassets.com/1/samarthmahendraneu/cadence-live",
-   "topics": [
-    "ableton",
-    "ableton-ai",
-    "ableton-live",
-    "ableton-live-12",
-    "ableton-live-plugins",
-    "ai-music",
-    "audio-ai",
-    "claude-code",
-    "daw",
-    "mcp",
-    "mcp-server",
-    "multimodal-ai",
-    "music-production",
-    "open-source-audio",
-    "osc",
-    "typescript"
-   ],
-   "trend7d": 14
+   "trend7d": 2
   },
   {
    "id": "gh:narusenia/humino",
@@ -3227,7 +3227,7 @@
    "url": "https://github.com/narusenia/humino",
    "repo": "narusenia/humino",
    "stars": 0,
-   "downloads": 35,
+   "downloads": 38,
    "license": "MIT",
    "openSource": true,
    "price": "free",
@@ -3243,7 +3243,7 @@
      "name": "humino.ablx",
      "url": "https://github.com/narusenia/humino/releases/download/v0.3.0/humino.ablx",
      "size": 485946,
-     "downloads": 32,
+     "downloads": 35,
      "tag": "v0.3.0",
      "publishedAt": "2026-11-19T04:52:16Z"
     },
@@ -3268,7 +3268,7 @@
     "packages/extension/package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/narusenia/humino",
-   "trend7d": 6
+   "trend7d": 8
   },
   {
    "id": "gh:atishm/pluginhell-ableton",
@@ -3304,7 +3304,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/atishm/pluginhell-ableton",
-   "trend7d": 6
+   "trend7d": 4
   },
   {
    "id": "gh:songdsp/live-to-wwise",
@@ -3377,7 +3377,7 @@
     "package.json"
    ],
    "image": "https://opengraph.githubassets.com/1/MusicProWorkshop/ableton-clip-twins",
-   "trend7d": 5
+   "trend7d": 4
   },
   {
    "id": "gh:valenfys/strudel-live",
